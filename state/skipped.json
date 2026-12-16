@@ -778,5 +778,15 @@
   "confidence": 15,
   "ai_view": "Minor consumer product launch, immaterial to a large company.",
   "why": "AI: Minor consumer product launch, immaterial to a large company."
+ },
+ {
+  "t": "2026-12-16T17:08:31+00:00",
+  "symbol": "STLA",
+  "headline": "Stellantis Delays Payments to Suppliers",
+  "url": "https://www.marketscreener.com/news/stellantis-said-to-delay-payments-to-several-suppliers-ce7850dcdb8cfe22",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip.",
+  "why": "AI: Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip."
  }
 ]

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T17:03:55+00:00",
+ "generated": "2026-12-16T17:08:35+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-16T17:03:55+00:00",
-  "last_run": "2026-12-16T17:03:45+00:00",
+  "last_success": "2026-12-16T17:08:35+00:00",
+  "last_run": "2026-12-16T17:08:30+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.0,
-  "spy_pct": 0.441,
+  "spy_pct": 0.499,
   "day_pct": 0.0,
-  "spy_now": 692.55,
+  "spy_now": 692.86,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 78,
+ "skipped_total": 79,
  "history": [],
  "spy": [
   {
@@ -82,7 +82,7 @@
   },
   {
    "t": "2026-12-16T17:00:00Z",
-   "pct": 0.418
+   "pct": 0.498
   }
  ],
  "positions": [],
@@ -867,11 +867,21 @@
    "confidence": 15,
    "ai_view": "Minor consumer product launch, immaterial to a large company.",
    "why": "AI: Minor consumer product launch, immaterial to a large company."
+  },
+  {
+   "t": "2026-12-16T17:08:31+00:00",
+   "symbol": "STLA",
+   "headline": "Stellantis Delays Payments to Suppliers",
+   "url": "https://www.marketscreener.com/news/stellantis-said-to-delay-payments-to-several-suppliers-ce7850dcdb8cfe22",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip.",
+   "why": "AI: Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip."
   }
  ],
  "trust": {},
  "costs": {
-  "2026-12-16": 0.1946
+  "2026-12-16": 0.2016
  },
  "events": [
   {
