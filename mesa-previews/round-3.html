@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Anchorline design preview, round 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700&display=swap">
+<style>
+:root{--ink:#fbf5f2;--muted:#d3c6c8;--panel:rgba(255,255,255,.07);--raise:rgba(255,255,255,.11);--line:rgba(255,255,255,.2);--orange:#ff6f3c;--on-orange:#24100a;--purple:#b65ce6;--gain:#ff9a6e;--loss:#dba6f7}
+*,::before,::after{box-sizing:border-box}
+body{margin:0;background:#171728;color:var(--ink);font:500 17px/1.4 Urbanist,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,p,ul{margin:0;padding:0;font-size:inherit;font-weight:inherit}ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+a{color:inherit;text-underline-offset:4px}
+svg{display:block;max-width:100%}
+svg text{font-size:15px;fill:var(--muted)}svg .hi{fill:var(--ink);font-weight:600}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.gain{color:var(--gain)}.loss{color:var(--loss)}.muted{color:var(--muted)}
+.app{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:12px;min-height:100vh;background:linear-gradient(155deg,#472b2a 0%,#33232e 34%,#151d38 68%,#101a36 100%)}
+.rail{background:var(--panel);border-radius:28px;padding:24px 0;display:flex;flex-direction:column;align-items:center;gap:32px}
+.rail>strong{font-size:30px;line-height:1;font-weight:700;color:var(--orange)}
+.rail nav{display:grid;gap:16px}
+.rail button{display:grid;justify-items:center;gap:6px;font-size:15px;color:var(--muted);width:88px}
+.rail button span{display:grid;place-items:center;width:48px;height:48px;border-radius:50%}
+.rail button:hover span{background:var(--raise)}
+.rail button[aria-pressed=true]{color:var(--ink);font-weight:600}
+.rail button[aria-pressed=true] span{background:var(--orange);color:var(--on-orange)}
+.main{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-content:start}
+.main>section{background:var(--panel);border-radius:24px;padding:24px;min-width:0}
+.s12{grid-column:span 12}.s8{grid-column:span 8}.s7{grid-column:span 7}.s6{grid-column:span 6}.s5{grid-column:span 5}.s4{grid-column:span 4}.s3{grid-column:span 3}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:4px 20px;flex-wrap:wrap;margin-bottom:16px}
+h2,.name{font-size:22px;font-weight:600;line-height:1.25}
+.big{font-size:40px;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+
+.cols{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));height:300px}
+.cols::before{content:"";position:absolute;left:0;right:0;top:var(--z);border-top:2px dashed var(--line)}
+.cols button{position:relative;border-left:1px dashed rgba(255,255,255,.12)}
+.cols button:first-child{border:0}
+.cols i{position:absolute;left:50%;width:min(56px,72%);transform:translateX(-50%);border-radius:28px}
+.cols .up i{background:linear-gradient(to top,rgba(255,111,60,.18),var(--orange) 85%)}
+.cols .dn i{background:linear-gradient(to bottom,rgba(182,92,230,.18),var(--purple) 85%)}
+.cols .up[aria-pressed=true] i{background:var(--orange)}.cols .dn[aria-pressed=true] i{background:var(--purple)}
+.cols [aria-pressed=true]::after{content:"";position:absolute;left:50%;top:var(--z);width:26px;height:26px;margin:-12px 0 0 -13px;border-radius:50%;background:#fff;border:5px solid #33232e}
+.cols button:hover i{filter:brightness(1.15)}
+.cols b{position:absolute;left:0;right:0;text-align:center;font-weight:600;font-size:16px}
+.names{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));text-align:center;font-size:15px;color:var(--muted)}
+.when{display:grid;grid-template-columns:5fr 4fr;gap:12px;margin-top:12px;text-align:center;font-size:15px}
+.when span{border-top:2px solid var(--line);padding-top:6px}
+
+.card{background:var(--orange);color:var(--on-orange);border-radius:20px;padding:24px}
+.card h1{font-size:72px;font-weight:700;line-height:1;letter-spacing:-.03em}
+.card>p{font-size:20px;font-weight:600;margin:8px 0 28px}
+.vs{display:grid;gap:10px;font-weight:600}
+.vs div{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center}
+.vs i{display:block;height:36px;border-radius:18px;background:#24100a;color:#fff;font-style:normal;padding:6px 16px;white-space:nowrap}
+.vs div+div i{background:#ffc4ab;color:#24100a}
+.acts{display:flex;justify-content:space-around;margin-top:24px;text-align:center}
+.acts a{display:grid;justify-items:center;gap:8px;text-decoration:none}
+.acts a span{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--raise)}
+.acts a:hover span{background:var(--orange);color:var(--on-orange)}
+
+.plot{position:relative}.plot svg{width:100%;overflow:visible}
+.tip{position:absolute;top:0;pointer-events:none;background:#fbf5f2;color:#24100a;padding:8px 14px;border-radius:14px;font-size:15px;white-space:nowrap}
+.ok{display:flex;gap:10px;align-items:center;font-weight:600}
+.ok span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--orange);color:var(--on-orange)}.ok .ic{width:18px;height:18px;stroke-width:3}
+.main>section:has(.rings){display:flex;flex-direction:column}.rings{margin:auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;text-align:center;line-height:1.3}
+.rings svg{width:100%;max-width:120px;margin:0 auto 10px}.rings text{font-size:24px;font-weight:600;fill:var(--ink)}
+.dots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:240px;margin:20px auto 0}
+.dots i{aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.35)}.dots i.on{background:var(--orange);border-color:var(--orange)}
+.stack{display:grid;gap:12px;grid-auto-rows:1fr;background:none!important;padding:0!important}
+.stack>div{background:var(--panel);border-radius:24px;padding:24px}
+.fill{height:20px;border-radius:10px;background:var(--raise);margin-top:16px;overflow:hidden}.fill i{display:block;height:100%;border-radius:10px;background:var(--orange)}
+.path{display:flex;align-items:center;margin-top:16px}
+.path span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--raise);flex:none}
+.path span:last-child{background:var(--orange);color:var(--on-orange)}
+.path::before{content:none}.path i{flex:1;height:2px;background:var(--orange)}
+.tank{display:flex;flex-direction:column;gap:6px;height:320px;margin-top:16px;font-size:20px;font-weight:600}.tank div{display:grid;place-items:center;border-radius:20px;background:var(--raise)}.tank .on{background:var(--orange);color:var(--on-orange)}
+.share{display:grid;place-items:center;height:100%}.share svg{width:100%;max-width:340px}
+.share text{font-size:17px}.share .v{font-size:40px;font-weight:600;fill:var(--ink)}
+
+.bar{background:#fff;color:#222;padding:12px 20px;font:400 14px/1.4 system-ui,sans-serif;display:flex;gap:4px 16px;flex-wrap:wrap}
+.phone{padding:40px 20px 60px;background:#fff;color:#222;font:400 14px/1.4 system-ui,sans-serif}
+.phone iframe{display:block;width:377px;max-width:100%;height:780px;border:1px solid #999;margin-top:12px}
+
+@media(max-width:1100px){.main>section{grid-column:1/-1}.stack{grid-template-columns:1fr 1fr}.dots{grid-template-columns:repeat(10,minmax(0,1fr));max-width:none}}
+@media(max-width:639px){
+ .app{grid-template-columns:minmax(0,1fr);padding:8px;gap:8px}.main{gap:8px}
+ .rail{flex-direction:row;justify-content:space-between;padding:10px 16px;border-radius:24px;gap:8px}
+ .rail nav{display:flex;gap:0}.rail button{width:76px;font-size:14px;gap:2px}.rail button span{width:40px;height:40px}
+ .main>section{padding:20px 16px}.stack{grid-template-columns:minmax(0,1fr);gap:8px}.stack>div{padding:20px 16px}
+ .cols{height:260px;margin:0 -8px}.cols b{font-size:13px}.names{display:none}.when{margin:12px -8px 0}
+ .rings{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.card h1{font-size:64px}
+}
+</style>
+</head>
+<body><div id="app"></div>
+<script>
+(() => {
+const q = new URLSearchParams(location.search), phone = q.has('phone');
+const views = {karthik:'Karthik',family:'Family',anand:'Mr Anand'};
+let view = views[q.get('v')] ? q.get('v') : 'karthik', sel = 0;
+
+// Invented companies, news and prices, for judging the design only.
+const T = [
+ ['Halvern Medical','Raised its own forecast',4992.00,62.40,.0401,.0030,1],
+ ['Orrin Biologics','Treatment cleared early',4968.50,38.22,.0262,.0030,1],
+ ['Cardell Freight','Won a three-year contract',4981.20,71.16,-.0184,.0022,1],
+ ['Tessaly Software','Results beat the forecast',4975.60,124.39,.0112,.0025,1],
+ ['Brightmoor Foods','Large share buyback',4950.40,30.94,-.0046,.0018,1],
+ ['Norwell Instruments','Raised its profit guidance',5010.30,88.68,.0193,.0012,0],
+ ['Pellgrove Energy','Signed a ten-year supply deal',4996.00,49.96,-.0071,.0012,0],
+ ['Ashlock Retail','Holiday sales ahead of plan',5002.80,41.69,.0080,.0009,0],
+ ['Verran Robotics','Signed takeover offer',5020.10,57.05,.0230,.0012,0],
+].map(([n,r,amt,buy,ret,mkt,sold]) => ({n,r,amt,buy,ret,mkt,sold,pnl:amt*ret}));
+const open = T.filter(t => !t.sold), done = T.filter(t => t.sold);
+const total = T.reduce((x,t) => x+t.pnl,0), market = 310, value = 100000+total;
+const inv = open.reduce((x,t) => x+t.amt+t.pnl,0)/value;
+const us = [0,24,61,48,92,118,131,154,219,262,241,318,377,429,total];
+const mk = [0,38,55,21,64,102,120,141,168,149,203,236,251,288,market];
+const hrs = ['8:30 pm','9:30 pm','10:30 pm','11:30 pm','12:30 am','1:30 am','close'];
+const when = ['Start',...hrs.map(h => 'Monday, '+h),...hrs.map(h => 'Tuesday, '+h)];
+const money = (v,d=0) => (v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sign = (v,d=0) => (v>0?'+':'')+money(v,d);
+const cls = v => v<0?'loss':'gain';
+const ic = p => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+const I = {
+ karthik:ic('<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>'),
+ family:ic('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 5a3.5 3.5 0 010 6.5M18 14.500c2.300.8 3.500 2.700 3.500 5.500"/>'),
+ anand:ic('<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V5a1 1 0 011-1h6a1 1 0 011 1v3M3 13h18"/>'),
+ rule:ic('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>'),
+ stop:ic('<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>'),
+ mail:ic('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/>'),
+ shield:ic('<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/>'),
+ tick:ic('<path d="M5 12.500l4.500 4.500L19 7.500"/>')
+};
+const ok = `<p class="ok"><span>${I.tick}</span>Inside every limit</p>`;
+const limits = [['Biggest stock','5.1%',.51,'10%'],['Stocks held',open.length,open.length/12,'12'],['Buys last night',4,4/6,'6'],['Money invested',Math.round(inv*100)+'%',inv/.75,'75%']];
+const press = i => `data-pick="${i}" aria-pressed="${i===sel}"`;
+
+const trades = () => { const hi = Math.max(...T.map(t => t.pnl)), lo = -Math.min(...T.map(t => t.pnl)), H = phone||innerWidth<640 ? 260 : 300, k = (H-60)/(hi+lo), z = 30+hi*k;
+ return `<section class="s8"><div class="head"><div><h2>Portfolio</h2><p class="big">${money(value,2)}</p></div><p class="muted">Each bar is a trade. Tap one.</p></div><div class="cols" style="--z:${z}px">${T.map((t,i) => { const h = Math.abs(t.pnl)*k, up = t.pnl>=0; return `<button class="${up?'up':'dn'}" ${press(i)} aria-label="${t.n}, ${sign(t.pnl)}, ${t.sold?'sold':'selling tonight'}"><i style="top:${up?z-h:z}px;height:${h}px"></i><b style="top:${up?z-h-25:z+h+4}px">${sign(t.pnl)}</b></button>`; }).join('')}</div><div class="names" aria-hidden="true">${T.map(t => `<span>${t.n.split(' ')[0]}</span>`).join('')}</div><div class="when"><span>Sold</span><span>Selling tonight</span></div></section>`; };
+const result = (a,b,extra='') => `<section class="s4"><div class="card" ${extra?"":'style="height:100%;display:flex;flex-direction:column;justify-content:space-between"'}><h1>${sign(a)}</h1><p>${money(a-b)} ahead of the market</p><div class="vs"><div><span>Us</span><i style="width:100%">${sign(a)}</i></div><div><span>Market</span><i style="width:${b/a*100}%">${sign(b)}</i></div></div></div>${extra}</section>`;
+const acts = `<div class="acts"><a href="#" data-sample><span>${I.rule}</span>Change a rule</a><a href="#" data-sample><span>${I.stop}</span>Stop trading</a></div>`;
+const race = (c,f=1) => `<section class="${c}"><div class="head"><h2>Us against the market</h2></div><div class="plot" data-race="${f}" tabindex="0" role="img" aria-label="Us ${sign(total*f)}, US market ${sign(market*f)}. Use the arrow keys to read each point."></div></section>`;
+const one = t => `<section class="s5" id="one"><div class="head"><div><p class="name">${t.n}</p><p>${t.r}. <a href="#" data-sample>See the news</a></p></div><p class="name ${cls(t.pnl)}">${sign(t.pnl)}</p></div><div class="plot" data-trade role="img" aria-label="${t.n}: bought at ${money(t.buy,2)}, ${t.sold?'sold at':'now'} ${money(t.buy*(1+t.ret),2)}. Market move over the same time ${(t.mkt*100).toFixed(2)}%."></div></section>`;
+const safe = c => `<section class="${c}"><div class="head"><h2>Is it safe?</h2>${ok}</div><div class="rings">${limits.map(([l,v,f,m]) => `<div><svg viewBox="0 0 120 120" role="img" aria-label="${l}: ${v} of ${m} allowed"><circle cx="60" cy="60" r="51" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="12"/><circle cx="60" cy="60" r="51" fill="none" stroke="var(--orange)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${f*320.4} 320.4" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle">${v}</text></svg><p>${l}</p><p class="muted">Limit ${m}</p></div>`).join('')}</div></section>`;
+const goal = c => `<section class="${c}"><h2>${done.length} of 20 trades done</h2><p class="muted">${open.length} sell tonight</p><div class="dots" role="img" aria-label="${done.length} of 20 trades completed">${Array.from({length:20},(_,i) => `<i class="${i<done.length?'on':''}"></i>`).join('')}</div></section>`;
+const side = `<section class="s3 stack"><div><h2>Cost last night: $0.38</h2><div class="fill" role="img" aria-label="$0.38 of the $3.00 nightly limit"><i style="width:${.38/3*100}%"></i></div><p class="muted" style="margin-top:8px">Limit $3.00</p></div><div><h2>Your rule: no banks</h2><div class="path" role="img" aria-label="Email received, sender checked, rule live"><span>${I.mail}</span><i></i><span>${I.shield}</span><i></i><span>${I.tick}</span></div><p class="muted" style="margin-top:8px">Live since Tuesday, 9:21 pm</p></div></section>`;
+const share = () => { const n = 14, c = 2*Math.PI*100, g = 5; return `<section class="s4"><div class="share"><svg viewBox="0 0 260 260" role="img" aria-label="One of 14 equal shares, worth ${money(value/14,2)}">${Array.from({length:n},(_,i) => `<circle cx="130" cy="130" r="100" fill="none" stroke="${i?'rgba(255,255,255,.2)':'var(--orange)'}" stroke-width="${i?24:36}" stroke-dasharray="${c/n-g} ${c-c/n+g}" transform="rotate(${-90+i*360/n} 130 130)"/>`).join('')}<text x="130" y="120" text-anchor="middle">Your share</text><text class="v" x="130" y="158" text-anchor="middle">${money(value/14)}</text></svg><p class="muted" style="text-align:center">Example: 14 equal shares of $7,142.86</p></div></section>`; };
+const where = `<section class="s4"><h2>Where your money is</h2><div class="tank" role="img" aria-label="${money(value/14*(1-inv))} in cash, ${money(value/14*inv)} in stocks"><div style="flex:${1-inv}">${money(value/14*(1-inv))} in cash</div><div class="on" style="flex:${inv}">${money(value/14*inv)} in stocks</div></div></section>`;
+
+const V = {
+ karthik: () => trades()+result(total,market,acts)+one(T[sel])+race('s7')+safe('s6')+goal('s3')+side,
+ family: () => share()+result(total/14,market/14)+where+race('s12',1/14),
+ anand: () => result(total,market)+race('s8')+safe('s8')+goal('s4')
+};
+
+function drawRace(el){
+ const f = +el.dataset.race, w = el.clientWidth, h = 250, L = 4, R = 66, top = 14, B = 30, n = us.length-1, max = 510;
+ const x = i => L+(w-L-R)*i/n, y = v => top+(h-top-B)*(1-v/max), line = a => a.map((v,i) => (i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+ el.innerHTML = `<svg height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff6f3c" stop-opacity=".55"/><stop offset="1" stop-color="#b65ce6" stop-opacity=".06"/></linearGradient></defs><path d="${line(us)}L${x(n)} ${y(0)}L${x(0)} ${y(0)}Z" fill="url(#g)"/><path d="M${L} ${y(0)}H${w-R}" stroke="rgba(255,255,255,.25)"/><path d="${line(mk)}" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="5 5"/><path d="${line(us)}" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linejoin="round"/><circle cx="${x(n)}" cy="${y(total)}" r="6" fill="#fff" stroke="var(--orange)" stroke-width="3"/><text class="hi" x="${x(n)+12}" y="${y(total)+5}">Us</text><text x="${x(n)+10}" y="${y(market)+5}">Market</text><text x="${x(0)}" y="${h-6}">Monday</text><text x="${x(7)}" y="${h-6}">Tuesday</text><path class="cur" stroke="#fff" opacity=".6"/></svg><div class="tip" hidden></div>`;
+ const c = el.querySelector('.cur'), tip = el.querySelector('.tip'); let at = n;
+ const show = i => { at = Math.max(0,Math.min(n,i)); c.setAttribute('d',`M${x(at)} ${top}V${h-B}`); tip.hidden = false;
+  tip.innerHTML = `${when[at]}<br><strong>${sign(us[at]*f)}</strong> us<br><strong>${sign(mk[at]*f)}</strong> market`;
+  tip.style.left = Math.max(0,x(at)>w/2 ? x(at)-tip.offsetWidth-12 : x(at)+12)+'px'; };
+ const hide = () => { c.removeAttribute('d'); tip.hidden = true; };
+ el.onpointermove = e => show(Math.round((e.clientX-el.getBoundingClientRect().left-L)/(w-L-R)*n));
+ el.onpointerleave = el.onblur = hide; el.onfocus = () => show(at);
+ el.onkeydown = e => { const d = {ArrowLeft:-1,ArrowRight:1}[e.key]; if (d) { e.preventDefault(); show(at+d); } };
+}
+function drawTrade(el){
+ const t = T[sel], w = el.clientWidth, h = 250, N = 24, news = 3, buy = 6, s = Math.max(Math.abs(t.ret),.01);
+ const wob = i => Math.sin(i*1.9+sel)*.5+Math.sin(i*3.1+sel*2)*.3;
+ const v = Array.from({length:N+1},(_,i) => i<=buy ? (i===buy?0:(wob(i)*.12-(i<news?.22:.1))*s) : (f => t.ret*f**.7+wob(i)*.28*s*Math.sin(Math.PI*f))((i-buy)/(N-buy)));
+ const lo = Math.min(...v,0), hi = Math.max(...v,t.mkt), x = i => 10+(w-20)*i/N, y = p => 44+(h-92)*(hi-p)/(hi-lo);
+ const line = (a,b) => v.slice(a,b+1).map((p,i) => (i?'L':'M')+x(a+i).toFixed(1)+' '+y(p).toFixed(1)).join('');
+ const col = `var(--${t.pnl<0?'purple':'orange'})`, dot = (i,f) => `<circle cx="${x(i)}" cy="${y(v[i])}" r="7" fill="${f}" stroke="#fff" stroke-width="2"/>`;
+ el.innerHTML = `<svg height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="M${x(news)} 26V${y(v[news])}M${x(buy)} ${y(0)}V${h-28}" stroke="rgba(255,255,255,.3)" stroke-width="2"/><path d="M${x(buy)} ${y(0)}L${x(N)} ${y(t.mkt)}" stroke="var(--muted)" stroke-width="2" stroke-dasharray="5 5"/><path d="${line(0,buy)}" fill="none" stroke="var(--muted)" stroke-width="3"/><path d="${line(buy,N)}" fill="none" stroke="${col}" stroke-width="4" stroke-linejoin="round"/>${dot(news,'#33232e')}${dot(buy,'#33232e')}${dot(N,col)}<text x="${w-20}" y="${y(t.mkt)+(t.pnl<0?-10:22)}" text-anchor="end">Market</text><text x="${x(news)}" y="18" text-anchor="middle">News</text><text class="hi" x="${Math.max(x(buy),62)}" y="${h-8}" text-anchor="middle">Bought ${money(t.buy,2)}</text><text class="hi" x="${w-4}" y="${t.pnl<0?h-8:18}" text-anchor="end">${t.sold?'Sold':'Now'} ${money(t.buy*(1+t.ret),2)}</text></svg>`;
+}
+const plots = () => { document.querySelectorAll('[data-race]').forEach(drawRace); document.querySelectorAll('[data-trade]').forEach(drawTrade); };
+function render(){
+ document.getElementById('app').innerHTML = (phone?'':'<div class="bar"><strong>Round 3</strong><span>D, in the style of your screenshot. Companies, news and prices are invented.</span></div>')
+ +`<div class="app"><header class="rail"><strong role="img" aria-label="Anchorline">A</strong><nav aria-label="Views">${Object.entries(views).map(([k,l]) => `<button data-view="${k}" aria-pressed="${k===view}"><span>${I[k]}</span>${l}</button>`).join('')}</nav></header><main class="main" aria-label="${views[view]}">${V[view]()}<p class="muted s12" style="padding:4px 12px">Updated 7:13 pm, 16 Dec</p></main></div>`
+ +(phone?'':`<div class="phone"><strong>On a phone</strong><iframe title="${views[view]} at phone width" src="?v=${view}&phone=1"></iframe></div>`);
+ plots();
+}
+document.addEventListener('click', e => {
+ if (e.target.closest('[data-sample]')) return e.preventDefault();
+ const b = e.target.closest('button'); if (!b) return;
+ if (b.dataset.view) { view = b.dataset.view; history.replaceState(null,'','?v='+view+(phone?'&phone=1':'')); render(); scrollTo(0,0); document.querySelector(`[data-view="${view}"]`).focus(); }
+ if (b.dataset.pick) { const top = scrollY; sel = +b.dataset.pick; render(); scrollTo(0,top); document.querySelector(`[data-pick="${sel}"]`).focus({preventScroll:true});
+  const o = document.getElementById('one'), r = o.getBoundingClientRect(); if (r.top<0 || r.top>innerHeight-320) o.scrollIntoView({block:'center'}); }
+});
+let lastW = innerWidth;
+addEventListener('resize', () => { if (innerWidth!==lastW) { lastW = innerWidth; render(); } });
+render(); document.fonts.ready.then(plots);
+})();
+</script>
+</body>
+</html>

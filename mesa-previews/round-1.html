@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Anchorline design previews</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;500;600&family=Host+Grotesk:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);font-variant-numeric:tabular-nums}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.gain{color:var(--gain)}.loss{color:var(--loss)}
+.muted{color:var(--muted)}
+p{text-wrap:pretty}
+.num{text-align:right;white-space:nowrap}
+
+/* preview frame, not part of any design */
+.bar{background:#fff;color:#222;border-bottom:1px solid #ccc;padding:12px 20px;display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap;font:400 14px/1.4 system-ui,sans-serif}
+.bar button{border:1px solid #767676;border-radius:4px;padding:8px 12px;color:#222}
+.bar button[aria-pressed=true]{background:#222;color:#fff}
+.phone{padding:40px 20px 60px;background:#fff;color:#222;font:400 14px/1.4 system-ui,sans-serif}
+.phone iframe{display:block;width:377px;max-width:100%;height:780px;border:1px solid #999;margin-top:12px}
+
+/* shared chart */
+.chart{position:relative}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart text{font-size:13px;fill:var(--chart-muted)}
+.tip{position:absolute;top:0;pointer-events:none;background:var(--tip);color:var(--tip-ink);padding:8px 12px;font-size:14px;line-height:1.5;white-space:nowrap;border-radius:var(--r)}
+.key{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--chart-muted);margin-bottom:12px}
+.key svg{vertical-align:middle;margin-right:8px}
+
+/* A: The ledger */
+.A{--bg:#f7f9fa;--surface:#ecf0f2;--ink:#1f3038;--muted:#55636a;--link:#0d7480;--line:#cbd4d8;--gain:#0b6e4f;--loss:#b3261e;--series:#0d7480;--chart-muted:#55636a;--tip:#1f3038;--tip-ink:#fff;--r:2px;--body:"IBM Plex Sans",sans-serif}
+.A .page{max-width:1280px;margin:auto;padding:0 32px 64px}
+.A header{display:flex;justify-content:space-between;gap:8px 32px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--ink)}
+.A header ul{display:flex;gap:24px}
+.A header [aria-current]{font-weight:600;text-decoration:underline;text-underline-offset:6px}
+.A .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;padding:32px 0}
+.A h1{font-size:32px;line-height:1.2;font-weight:500;letter-spacing:-.01em;margin-bottom:12px}
+.A .facts{margin-top:24px;border-top:1px solid var(--line)}
+.A .facts div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line)}
+.A .facts dd{font-weight:500;text-align:right}
+.A h2{font-size:20px;font-weight:600;margin-bottom:12px}
+.A table{width:100%;border-collapse:collapse}
+.A th{text-align:left;font-weight:500;font-size:14px;color:var(--muted);padding:8px 12px 8px 0;border-bottom:1px solid var(--ink)}
+.A th.num{text-align:right}
+.A td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.A td button{font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.A .detail td{background:var(--surface);padding:20px}
+.A .trace{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px}
+.A .trace h3{font-size:14px;font-weight:600;margin-bottom:4px}
+.A .trace p{font-size:15px}
+
+/* B: The case file */
+.B{--bg:#fff;--ink:#0F1B3D;--muted:#55607d;--link:#0F1B3D;--line:#d5d9e5;--gain:#0B7A4B;--loss:#B42318;--series:#FF3EA5;--chart-muted:#B9C3E0;--tip:#fff;--tip-ink:#0F1B3D;--r:8px;--body:"Hanken Grotesk",sans-serif}
+.B .wrap{max-width:1200px;margin:auto;padding:0 40px}
+.B .band{background:#0F1B3D;color:#fff;--link:#fff;padding-bottom:48px}
+.B header{display:flex;justify-content:space-between;gap:8px 32px;flex-wrap:wrap;padding:24px 0 56px;color:#B9C3E0}
+.B header ul{display:flex;gap:24px}
+.B header [aria-current]{color:#fff;font-weight:600}
+.B .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end}
+.B h1{font:400 48px/1.1 Newsreader,serif;letter-spacing:-.02em;text-wrap:balance}
+.B h1 em{font-style:normal;color:#FF3EA5}
+.B .hero p{color:#B9C3E0;margin-top:20px;font-size:17px;max-width:52ch}
+.B h2{font:400 32px/1.2 Newsreader,serif;letter-spacing:-.01em}
+.B .story{padding:56px 0 48px}
+.B .story>p{color:var(--muted);margin-top:8px}
+.B .trace{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:36px;border-top:2px solid var(--ink)}
+.B .trace li{position:relative;padding-top:20px}
+.B .trace li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.B .trace h3{font-size:14px;font-weight:500;color:var(--muted);margin-bottom:8px}
+.B .trace p{font-size:16px}
+.B .lower{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:64px;padding:8px 0 72px}
+.B .lower h2{font-size:24px;margin-bottom:16px}
+.B .pick button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;width:100%;padding:12px;border-top:1px solid var(--line)}
+.B .pick button:hover{background:#f3f4f8}
+.B .pick button[aria-pressed=true]{background:#0F1B3D;color:#fff;--muted:#B9C3E0;--gain:#5FD7A0;--loss:#FF9B8F;border-radius:8px}
+.B .pick strong{font-weight:600}
+.B .facts div{padding:12px 0;border-top:1px solid var(--line)}
+.B .facts dt{color:var(--muted);font-size:15px}
+.B .facts dd{font-weight:600}
+
+/* C: The control room */
+.C{--bg:#1E1E1C;--surface:#292926;--ink:#F3EBDD;--muted:#B5AA98;--link:#8AABFF;--line:#45433d;--gain:#7FC8A0;--loss:#F0917F;--series:#5C8AFF;--chart-muted:#B5AA98;--tip:#D9CBB3;--tip-ink:#1E1E1C;--r:6px;--body:"Host Grotesk",sans-serif;font-size:15px}
+.C header{display:flex;justify-content:space-between;gap:8px 32px;flex-wrap:wrap;padding:16px 24px;background:#D9CBB3;color:#1E1E1C}
+.C header ul{display:flex;gap:24px}
+.C header [aria-current]{font-weight:600;text-decoration:underline;text-underline-offset:6px}
+.C .grid{display:grid;grid-template-columns:320px minmax(0,1fr) 300px;min-height:820px}
+.C .grid>section{padding:24px;border-right:1px solid var(--line)}
+.C .grid>section:last-child{border:0}
+.C h2{font-size:17px;font-weight:600;margin-bottom:16px}
+.C h1,.C .name{font-size:28px;font-weight:500;line-height:1.2;margin-bottom:4px}
+.C .pick{margin:0 -12px}
+.C .pick button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;width:100%;padding:8px 12px;border-radius:6px}
+.C .pick button:hover{background:var(--surface)}
+.C .pick button[aria-pressed=true]{background:#2A5FE8;color:#fff;--muted:#fff;--gain:#fff;--loss:#fff}
+.C .trace{margin:24px 0 40px}
+.C .trace li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.C .trace h3{font-size:15px;font-weight:400;color:var(--muted)}
+.C .meter{margin-bottom:20px}
+.C .meter div:first-child{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px}
+.C .track{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.C .track i{display:block;height:100%;background:#D9CBB3}
+.C .log li{padding:12px 0;border-top:1px solid var(--line)}
+
+@media(max-width:1023px){
+ .C .grid{grid-template-columns:260px minmax(0,1fr)}
+ .C .grid>section:last-child{grid-column:1/-1;border-top:1px solid var(--line)}
+ .B .trace{grid-template-columns:repeat(3,minmax(0,1fr));border:0;gap:32px 20px}
+ .B .trace li{border-top:2px solid var(--ink)}
+ .B .hero,.A .top{grid-template-columns:minmax(0,1fr);gap:40px}
+}
+@media(max-width:639px){
+ .A .page{padding:0 16px 40px}.A h1{font-size:26px}
+ .A .opt{display:none}
+ .A .trace{grid-template-columns:minmax(0,1fr)}.A .detail td{padding:16px}
+ .B .wrap{padding:0 20px}.B h1{font-size:36px}.B header{padding-bottom:36px}
+ .B .story{padding-top:40px}
+ .B .trace{grid-template-columns:minmax(0,1fr);gap:0}
+ .B .trace li{border:0;border-left:2px solid var(--ink);padding:0 0 24px 20px}
+ .B .trace li:last-child{border-color:transparent}
+ .B .trace li::before{left:-7px;top:4px}
+ .B .lower{grid-template-columns:minmax(0,1fr);gap:40px}
+ .C .grid{display:flex;flex-direction:column}
+ .C .grid>section{border-right:0;border-bottom:1px solid var(--line);padding:20px}
+ .C .trace li{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+(() => {
+const q = new URLSearchParams(location.search);
+const phone = q.has('phone');
+let dir = ['A','B','C'].includes(q.get('d')) ? q.get('d') : 'A';
+
+// Invented companies and prices, for judging the design only.
+const T = [
+ {n:'Halvern Medical',s:'HLVN',src:'SEC filing',head:'Halvern Medical raises full-year revenue forecast',news:'14 Dec, 6:32 pm',why:'A raised forecast is new, specific and from the company itself. Similar raises have tended to keep moving for more than a day.',amt:4992.00,buy:62.40,ret:.0401,mkt:.0030,bt:'14 Dec, 8:21 pm',st:'16 Dec, 1:42 am',size:'5.0%',trust:'0.60'},
+ {n:'Orrin Biologics',s:'ORRB',src:'Alpaca news',head:'Regulator clears Orrin Biologics asthma treatment',news:'14 Dec, 7:05 pm',why:'Approval opens a new market and was not expected until next quarter.',amt:4968.50,buy:38.22,ret:.0262,mkt:.0030,bt:'14 Dec, 8:21 pm',st:'16 Dec, 1:42 am',size:'5.0%',trust:'0.55'},
+ {n:'Cardell Freight',s:'CRDF',src:'Alpaca news',head:'Cardell Freight wins three-year retail contract',news:'14 Dec, 8:40 pm',why:'The contract is worth about a tenth of yearly revenue and the price had barely moved.',amt:4981.20,buy:71.16,ret:-.0184,mkt:.0022,bt:'14 Dec, 8:51 pm',st:'16 Dec, 1:42 am',size:'5.0%',trust:'0.55'},
+ {n:'Tessaly Software',s:'TSSW',src:'SEC filing',head:'Tessaly Software reports results above forecast',news:'14 Dec, 6:47 pm',why:'Both sales and the outlook beat expectations.',amt:4975.60,buy:124.39,ret:.0112,mkt:.0025,bt:'14 Dec, 8:31 pm',st:'16 Dec, 1:42 am',size:'5.0%',trust:'0.60'},
+ {n:'Brightmoor Foods',s:'BRMF',src:'Alpaca news',head:'Brightmoor Foods to buy back $400 million of shares',news:'14 Dec, 9:12 pm',why:'The buyback is large for a company this size and starts this month.',amt:4950.40,buy:30.94,ret:-.0046,mkt:.0018,bt:'14 Dec, 9:21 pm',st:'16 Dec, 1:42 am',size:'4.9%',trust:'0.55'},
+ {n:'Norwell Instruments',s:'NRWL',src:'SEC filing',head:'Norwell Instruments lifts quarterly profit guidance',news:'15 Dec, 6:38 pm',why:'Guidance rose for the second quarter running, with a clear cause given.',amt:5010.30,buy:88.68,ret:.0193,mkt:.0012,bt:'15 Dec, 8:21 pm',size:'5.0%',trust:'0.61'},
+ {n:'Pellgrove Energy',s:'PLLG',src:'Alpaca news',head:'Pellgrove Energy signs ten-year supply agreement',news:'15 Dec, 7:20 pm',why:'A long contract makes future income more certain.',amt:4996.00,buy:49.96,ret:-.0071,mkt:.0012,bt:'15 Dec, 8:31 pm',size:'5.0%',trust:'0.55'},
+ {n:'Ashlock Retail',s:'ASHL',src:'Alpaca news',head:'Ashlock Retail says holiday sales are ahead of plan',news:'15 Dec, 8:55 pm',why:'Early sales figures point to a better quarter than forecast.',amt:5002.80,buy:41.69,ret:.0080,mkt:.0009,bt:'15 Dec, 9:11 pm',size:'5.0%',trust:'0.55'},
+ {n:'Verran Robotics',s:'VRRN',src:'SEC filing',head:'Verran Robotics agrees to be acquired at a premium',news:'15 Dec, 6:51 pm',why:'A signed offer sets a price above where the stock was trading.',amt:5020.10,buy:57.05,ret:.0230,mkt:.0012,bt:'15 Dec, 8:21 pm',size:'5.0%',trust:'0.61'},
+].map(t => ({...t, pnl: t.amt*t.ret, vs: t.amt*t.mkt}));
+const open = T.filter(t => !t.st), done = T.filter(t => t.st);
+const sum = a => a.reduce((x,t) => x+t.pnl, 0);
+const total = sum(T), market = 310, value = 100000+total;
+const held = open.reduce((x,t) => x+t.amt+t.pnl, 0);
+const us = [0,24,61,48,92,118,131,154,219,262,241,318,377,429,total];
+const mk = [0,38,55,21,64,102,120,141,168,149,203,236,251,288,market];
+const when = ['Start',...['Mon','Tue'].flatMap(d => ['8:30 pm','9:30 pm','10:30 pm','11:30 pm','12:30 am','1:30 am','close'].map(h => d+' session, '+h))];
+
+const money = (v,d=0) => (v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sign = (v,d=0) => (v>0?'+':'')+money(v,d);
+const pct = v => (v<0?'−':'+')+(Math.abs(v)*100).toFixed(2)+'%';
+const cls = v => v<0?'loss':'gain';
+const beat = t => t.pnl>=t.vs ? 'beat the market' : 'behind the market';
+
+const steps = t => [
+ ['News', `<a href="#" data-sample>${t.head}</a>`, `${t.src}, ${t.news}`],
+ ['Why the AI proposed it', t.why, `Source trust ${t.trust}`],
+ ['Limits checked', 'All passed', `${t.size} of portfolio, limit 5% per new position`],
+ ['Bought', `${(t.amt/t.buy).toFixed(2)} shares at ${money(t.buy,2)}`, t.bt],
+ t.st ? ['Sold', `${money(t.buy*(1+t.ret),2)} a share`, `${t.st}, on time`] : ['Sale due', 'Tonight, before 2:30 am', 'Next trading day after buying'],
+ [t.st?'Result':'So far', `<strong class="${cls(t.pnl)}">${sign(t.pnl,2)}</strong> (${pct(t.ret)})`, `US market over the same time: ${pct(t.mkt)}, so it ${t.st?'':'is '}${t.st?beat(t):(t.pnl>=t.vs?'ahead':'behind')}`],
+];
+const trace = t => `<ol class="trace">${steps(t).map(([h,a,b]) => `<li><h3>${h}</h3><div><p>${a}</p><p class="muted">${b}</p></div></li>`).join('')}</ol>`;
+const nav = `<ul><li aria-current="page">Karthik</li><li>Family</li><li>Mr Anand</li></ul>`;
+const pick = sel => `<ul class="pick">${T.map((t,i) => `<li><button data-pick="${i}" aria-pressed="${i===sel}"><strong>${t.n}</strong><span class="num ${cls(t.pnl)}">${sign(t.pnl)}</span><span class="muted">${t.st?'Sold':'Open, sell tonight'}</span><span class="muted num">${pct(t.ret)}</span></button></li>`).join('')}</ul>`;
+const chart = `<div class="key"><span><svg width="24" height="8"><path d="M0 4H24" stroke="var(--series)" stroke-width="2"/></svg>Portfolio</span><span><svg width="24" height="8"><path d="M0 4H24" stroke="var(--chart-muted)" stroke-width="2" stroke-dasharray="4 4"/></svg>US market (SPY)</span></div><div class="chart" tabindex="0" role="img" aria-label="Gain since start: portfolio ${sign(total)}, US market ${sign(market)}. Use left and right arrow keys to read each point."></div>`;
+
+const V = {
+ A: () => `<div class="page"><header><strong>Anchorline news pilot</strong>${nav}<span class="muted">Last successful run 7:13 pm, 16 Dec</span></header>
+  <main><div class="top"><div><h1>Up ${money(total)} in two sessions. The market would have made ${money(market)}.</h1>
+  <p>Every limit was followed and every sale was on time.</p>
+  <dl class="facts"><div><dt>Portfolio value</dt><dd>${money(value,2)}</dd></div><div><dt>Completed trades</dt><dd>${done.length} of 20 needed</dd></div><div><dt>Due to be sold tonight</dt><dd>${open.length}</dd></div><div><dt>Cash</dt><dd>${((value-held)/value*100).toFixed(0)}% (minimum 25%)</dd></div><div><dt>Running cost yesterday</dt><dd>$0.38</dd></div><div><dt>Latest rule change</dt><dd>No bank stocks, 15 Dec, 9:21 pm</dd></div></dl></div>
+  <figure><h2>Gain since the start, in dollars</h2>${chart}</figure></div>
+  <h2>Every trade</h2><table><thead><tr><th>Stock</th><th class="opt">News</th><th class="opt">Source</th><th class="opt">Bought</th><th>Status</th><th class="num opt">Amount</th><th class="num">Profit or loss</th><th class="num opt">Market</th></tr></thead><tbody>
+  ${T.map((t,i) => `<tr><td><button data-row="${i}" aria-expanded="${i===0}">${t.n}</button></td><td class="opt">${t.head}</td><td class="opt">${t.src}</td><td class="opt">${t.bt.replace(" pm","\u00a0pm")}</td><td>${t.st?'Sold on time':'Open, sell tonight'}</td><td class="num opt">${money(t.amt)}</td><td class="num ${cls(t.pnl)}">${sign(t.pnl,2)}<br>${pct(t.ret)}</td><td class="num opt">${pct(t.mkt)}</td></tr><tr class="detail" id="r${i}" ${i?'hidden':''}><td colspan="8">${trace(t)}</td></tr>`).join('')}</tbody></table></main></div>`,
+ B: sel => `<div class="band"><div class="wrap"><header><strong>Anchorline news pilot</strong>${nav}<span>Last successful run 7:13 pm, 16 Dec</span></header>
+  <section class="hero" aria-label="Result so far"><div><h1>We made ${money(total)}. That is <em>${money(total-market)} more</em> than the market.</h1><p>Two sessions, ${T.length} buys, ${done.length} completed. Every limit was followed and every sale was on time.</p></div><figure>${chart}</figure></section></div></div>
+  <main class="wrap"><section class="story"><h2>${T[sel].n}, from news to ${T[sel].st?'result':'tonight’s sale'}</h2><p>Choose any trade below to follow it.</p>${trace(T[sel])}</section>
+  <div class="lower"><section><h2>Every trade</h2>${pick(sel)}</section><section><h2>Before tonight’s open</h2><dl class="facts"><div><dt>Portfolio value</dt><dd>${money(value,2)}</dd></div><div><dt>Due to be sold</dt><dd>${open.length} positions, before 2:30 am</dd></div><div><dt>Completed trades</dt><dd>${done.length} of 20 needed</dd></div><div><dt>Cash</dt><dd>${((value-held)/value*100).toFixed(0)}%, minimum 25%</dd></div><div><dt>Latest rule change</dt><dd>No bank stocks, from 15 Dec, 9:21 pm</dd></div><div><dt>Running cost yesterday</dt><dd>$0.38</dd></div></dl></section></div></main>`,
+ C: sel => `<header><strong>Anchorline news pilot</strong>${nav}<span>Last successful run 7:13 pm, 16 Dec</span></header>
+  <main class="grid"><section><h1>${sign(total)}</h1><p class="muted" style="margin-bottom:28px">The market would have made ${sign(market)}</p><h2>Trades</h2>${pick(sel)}</section>
+  <section><h2 class="name">${T[sel].n}</h2><p class="muted">${T[sel].s}, ${T[sel].st?'sold on time':'open, sale due tonight'}</p>${trace(T[sel])}<h2>Gain since the start, in dollars</h2>${chart}</section>
+  <section><h2>Limits in use</h2>${[['Largest position','5.1%','of 10%',51],['Positions open',open.length,'of 12',open.length/12*100],['New buys last session',4,'of 6',67],['Money invested',(held/value*100).toFixed(0)+'%','of 75%',held/value/.75*100]].map(([l,a,b,w]) => `<div class="meter"><div><span>${l}</span><span><strong>${a}</strong> <span class="muted">${b}</span></span></div><div class="track"><i style="width:${w}%"></i></div></div>`).join('')}
+  <h2 style="margin-top:36px">What changed</h2><ul class="log"><li>Karthik: no bank stocks<br><span class="muted">Followed from 15 Dec, 9:21 pm</span></li><li>Mr Anand: put everything in one stock<br><span class="muted">Declined, 10% limit explained</span></li><li>203 of 212 news items rejected<br><span class="muted">Reasons saved for each</span></li><li>Running cost yesterday: $0.38<br><span class="muted">Daily limit $3.00</span></li></ul></section></main>`
+};
+
+function draw(el){
+ const w = el.clientWidth, h = 220, L = 44, R = 12, top = 12, B = 28, n = us.length-1, max = 600;
+ const x = i => L+(w-L-R)*i/n, y = v => top+(h-top-B)*(1-v/max);
+ const path = a => a.map((v,i) => (i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+ el.innerHTML = `<svg height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${[0,200,400,600].map(v => `<path d="M${L} ${y(v)}H${w-R}" stroke="currentColor" opacity=".16"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">$${v}</text>`).join('')}<text x="${x(0)}" y="${h-6}">Monday</text><text x="${x(7)}" y="${h-6}">Tuesday</text><path d="${path(mk)}" fill="none" stroke="var(--chart-muted)" stroke-width="2" stroke-dasharray="4 4"/><path d="${path(us)}" fill="none" stroke="var(--series)" stroke-width="2" stroke-linejoin="round"/><text x="${w-R}" y="${y(total)-10}" text-anchor="end" style="fill:currentColor;font-weight:600">${sign(total)}</text><text x="${w-R}" y="${y(market)+40}" text-anchor="end">${sign(market)}</text><g class="cur" visibility="hidden"><path stroke="currentColor" opacity=".5"/><circle r="4" fill="var(--series)"/><circle r="4" fill="var(--chart-muted)"/></g></svg><div class="tip" hidden></div>`;
+ const g = el.querySelector('.cur'), tip = el.querySelector('.tip'); let at = n;
+ const show = i => { at = Math.max(0,Math.min(n,i)); g.setAttribute('visibility','visible'); g.children[0].setAttribute('d',`M${x(at)} ${top}V${h-B}`);
+  [us,mk].forEach((a,k) => { g.children[k+1].setAttribute('cx',x(at)); g.children[k+1].setAttribute('cy',y(a[at])); });
+  tip.hidden = false; tip.innerHTML = `${when[at]}<br><strong>${sign(us[at])}</strong> Portfolio<br><strong>${sign(mk[at])}</strong> US market`;
+  tip.style.left = Math.max(0,Math.min(w-tip.offsetWidth, x(at)>w/2 ? x(at)-tip.offsetWidth-12 : x(at)+12))+'px'; };
+ const hide = () => { g.setAttribute('visibility','hidden'); tip.hidden = true; };
+ el.onpointermove = e => show(Math.round((e.clientX-el.getBoundingClientRect().left-L)/(w-L-R)*n));
+ el.onpointerleave = hide; el.onblur = hide; el.onfocus = () => show(at);
+ el.onkeydown = e => { const d = {ArrowLeft:-1,ArrowRight:1}[e.key]; if (d) { e.preventDefault(); show(at+d); } };
+}
+
+let sel = 0;
+function render(){
+ document.documentElement.className = ''; document.body.className = dir;
+ const bar = phone ? '' : `<div class="bar"><strong>Design previews</strong>${[['A','The ledger'],['B','The case file'],['C','The control room']].map(([k,l]) => `<button data-dir="${k}" aria-pressed="${k===dir}">${k}: ${l}</button>`).join('')}<span>Karthik’s screen. Companies, news and prices are invented.</span></div>`;
+ const ph = phone ? '' : `<div class="phone"><strong>The same screen on a phone</strong><iframe title="Direction ${dir} at phone width" src="?d=${dir}&phone=1"></iframe></div>`;
+ document.getElementById('app').innerHTML = bar + V[dir](sel) + ph;
+ document.querySelectorAll('.chart').forEach(draw);
+}
+document.addEventListener('click', e => {
+ const b = e.target.closest('button'), a = e.target.closest('[data-sample]');
+ if (a) return e.preventDefault();
+ if (!b) return;
+ if (b.dataset.dir) { dir = b.dataset.dir; sel = 0; history.replaceState(null,'','?d='+dir); render(); document.querySelector(`[data-dir="${dir}"]`).focus(); }
+ if (b.dataset.pick) { const yPos = scrollY; sel = +b.dataset.pick; render(); scrollTo(0,yPos); document.querySelector(`[data-pick="${sel}"]`).focus({preventScroll:true}); const tr = document.querySelector('.trace'), box = tr.getBoundingClientRect(); if (box.top<0 || box.top>innerHeight-200) tr.parentElement.scrollIntoView(); }
+ if (b.dataset.row) { const r = document.getElementById('r'+b.dataset.row); r.hidden = !r.hidden; b.setAttribute('aria-expanded',!r.hidden); }
+});
+let lastW = innerWidth;
+addEventListener('resize', () => { if (innerWidth!==lastW) { lastW = innerWidth; document.querySelectorAll('.chart').forEach(draw); } });
+render();
+document.fonts.ready.then(() => document.querySelectorAll('.chart').forEach(draw));
+})();
+</script>
+</body>
+</html>

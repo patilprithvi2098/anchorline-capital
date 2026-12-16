@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Anchorline design previews, round 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Onest:wght@400;500;600&family=Red+Hat+Display:wght@500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 var(--body);font-variant-numeric:tabular-nums}
+h1,h2,p,ul{margin:0;padding:0;font-size:inherit;font-weight:inherit}ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+a{color:inherit;text-underline-offset:4px}
+svg{display:block;max-width:100%}
+svg text{font-size:14px;fill:var(--muted)}svg .hi{fill:var(--ink);font-weight:600}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gain{color:var(--gain)}.loss{color:var(--loss)}.muted{color:var(--muted)}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px 32px;flex-wrap:wrap}
+header ul{display:flex;gap:24px;color:var(--muted)}
+header [aria-current]{color:var(--ink);font-weight:600}
+h2{font-size:21px;font-weight:600}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.acts a{display:block;text-decoration:none;padding:12px 20px;border-radius:var(--rb);font-weight:600}
+.plot{position:relative}.plot svg{width:100%;overflow:visible}
+.tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;font-size:14px;white-space:nowrap}
+.ok{display:flex;gap:10px;align-items:center;font-weight:600}
+.rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
+.rings svg{width:100%;max-width:124px;margin:0 auto 8px}
+.rings text{font-size:22px;font-weight:600;fill:var(--ink)}
+.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}
+.dots i{aspect-ratio:1;border-radius:50%;border:2px solid var(--line)}
+.dots i.on{background:var(--series);border-color:var(--series)}
+.head{display:flex;justify-content:space-between;gap:4px 20px;align-items:baseline;flex-wrap:wrap;margin-bottom:20px}
+.name{font-size:24px;font-weight:600;line-height:1.2}
+
+.bar{background:#fff;color:#222;border-bottom:1px solid #ccc;padding:12px 20px;display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap;font:400 14px/1.4 system-ui,sans-serif}
+.bar button{border:1px solid #767676;border-radius:4px;padding:8px 12px}.bar button[aria-pressed=true]{background:#222;color:#fff}
+.phone{padding:40px 20px 60px;background:#fff;color:#222;font:400 14px/1.4 system-ui,sans-serif}
+.phone iframe{display:block;width:377px;max-width:100%;height:780px;border:1px solid #999;margin-top:12px}
+
+/* D: four answers */
+.D{--bg:#f3f3f3;--card:#fff;--ink:#232323;--muted:#666;--line:#d9d9d9;--focus:#0b7a4b;--gain:#0b7a4b;--loss:#c2321f;--up:#0b7a4b;--down:#c2321f;--series:#0b7a4b;--mkt:#767676;--wash:#a1ffcb;--rb:12px;--body:Manrope,sans-serif}
+.D .page{max-width:1280px;margin:auto;padding:24px 32px 56px}
+.D main{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:24px}
+.D main>section{background:var(--card);border-radius:20px;padding:28px}
+.D .win{grid-column:span 5;background:var(--wash)!important;--muted:#0b5c39;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.D .big{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.04em}
+.D .vs{display:grid;gap:12px}.D .vs div{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center}
+.D .vs i{display:block;height:36px;border-radius:8px;background:#232323;color:#fff;font-style:normal;padding:7px 12px;font-weight:600;white-space:nowrap}
+.D .vs div+div i{background:#0b5c39}
+.D .race{grid-column:span 7}.D .bars{grid-column:span 7}.D .one{grid-column:span 5}.D .safe{grid-column:span 7}.D .goal{grid-column:span 5}
+.D .cols{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;height:250px}
+.D .cols button{position:relative;border-radius:10px}
+.D .cols button:hover{background:#f3f3f3}.D .cols button[aria-pressed=true]{background:#e6e6e6}
+.D .cols i{position:absolute;left:18%;right:18%;border-radius:6px}
+.D .cols b{position:absolute;left:0;right:0;text-align:center;font-size:14px;font-weight:600}
+.D .acts a{background:#232323;color:#fff}.D .acts a+a{background:#fff;color:#232323}
+
+/* E: the portfolio as twelve slots */
+.E{--bg:#0a0d14;--card:#131824;--ink:#e9edf3;--muted:#98a1b1;--line:#333c4e;--focus:#5ab9fc;--gain:#5fd7a0;--loss:#ff9b8f;--up:#5fd7a0;--down:#ff9b8f;--series:#5ab9fc;--mkt:#98a1b1;--wash:#5ab9fc;--rb:99px;--body:Onest,sans-serif}
+.E .page{max-width:1280px;margin:auto;padding:24px 32px 56px}
+.E .hero{position:relative;padding:40px 0 24px}
+.E .big{font-size:112px;font-weight:500;line-height:1;letter-spacing:-.05em}
+.E .hero .sub{font-size:22px;margin:12px 0 0}
+.E .hero .sub b{color:var(--series);font-weight:600}
+.E .hero .plot{margin-top:-40px}
+.E .lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:24px}
+.E .lower>section{background:var(--card);border-radius:16px;padding:28px}
+.E .slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.E .slots>*{aspect-ratio:1.15;border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;font-size:15px;line-height:1.2}
+.E .slots .free{border:2px dashed var(--line)}
+.E .slots button{color:#0a0d14;background:var(--up)}.E .slots button.dn{background:var(--down)}
+.E .slots button strong{font-size:22px;font-weight:600}
+.E button[aria-pressed=true]{outline:3px solid #fff;outline-offset:3px}
+.E .past{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.E .past button{padding:8px 12px;border-radius:99px;background:#222a3a;font-size:15px}
+.E .safe{grid-column:1/-1}
+.E .acts a{background:var(--series);color:#0a0d14}.E .acts a+a{background:#222a3a;color:var(--ink)}
+
+/* F: the week */
+.F{--bg:#E9F1F0;--card:#E9F1F0;--ink:#17464F;--muted:#4c686d;--line:#bfd0cf;--focus:#17464F;--gain:#17464F;--loss:#a83a1c;--up:#17464F;--down:#FF6B45;--series:#17464F;--mkt:#6b8387;--wash:#17464F;--rb:6px;--body:"Red Hat Display",sans-serif}
+.F .page{display:grid;grid-template-columns:400px minmax(0,1fr);min-height:100vh}
+.F .field{background:#17464F;color:#fff;--ink:#fff;--muted:#bcd0d3;--line:#4a737b;--focus:#fff;--series:#FF6B45;padding:28px 32px;display:flex;flex-direction:column;gap:36px}
+.F .field header{flex-direction:column;align-items:flex-start;gap:12px}
+.F .big{font-size:96px;font-weight:700;line-height:1;letter-spacing:-.04em}
+.F .towers{display:grid;grid-template-columns:1fr 1fr;gap:16px;height:280px;align-items:end;text-align:center}
+.F .towers div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-weight:600}
+.F .towers i{display:block;background:#FF6B45;margin-top:8px}.F .towers div+div i{background:#bcd0d3}
+.F .right{padding:28px 40px 48px}
+.F .days{display:grid;grid-template-columns:repeat(3,1fr);font-weight:600;padding-bottom:12px}
+.F .week{position:relative;background:linear-gradient(var(--line),var(--line)) 33.33% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 66.66% 0/1px 100% no-repeat;padding:8px 0}
+.F .week button{position:relative;display:flex;justify-content:space-between;gap:8px;height:36px;align-items:center;margin-bottom:6px;padding:0 12px;border-radius:6px;background:#17464F;color:#fff;font-weight:600;white-space:nowrap;font-size:15px}
+.F .week button.dn{background:#FFB7A3;color:#17464F}
+.F .week .due{position:absolute;right:0;top:0;bottom:0;width:48%;border:2px dashed #17464F;border-left:0;border-radius:0 6px 6px 0;background:#E9F1F0;color:#17464F;display:flex;align-items:center;justify-content:center}
+.F .week button.open{padding-right:calc(48% + 12px)}
+.F .week button[aria-pressed=true]{outline:3px solid #FF6B45;outline-offset:2px}
+.F .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.F .walls{display:grid;gap:18px}.F .walls>div>div{display:flex;justify-content:space-between;margin-bottom:6px}
+.F .walls i{display:block;height:24px;border-right:4px solid #FF6B45;background:linear-gradient(#17464F,#17464F) 0 0/var(--w) 100% no-repeat,#d0dfde}
+.F .acts a{background:#FF6B45;color:#0b2c32}.F .acts a+a{background:#fff;color:#17464F}
+
+@media(max-width:1023px){
+ .D main>section{grid-column:1/-1!important}
+ .E .lower{grid-template-columns:minmax(0,1fr)}
+ .F .page{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:639px){
+ .D .page,.E .page{padding:16px 16px 40px}
+ .D main>section,.E .lower>section{padding:20px}
+ .D .big{font-size:72px}.D .cols{gap:0;margin:0 -12px}.D .cols b{font-size:13px}.D .cols i{left:12%;right:12%}
+ .rings{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .E .big{font-size:80px}.E .hero{padding-top:28px}.E .hero .plot{margin-top:20px}.E .hero .sub{font-size:18px}
+ .E .slots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.E .slots>*{aspect-ratio:1;padding:8px;font-size:14px}.E .slots button strong{font-size:18px}
+ .F .field{padding:20px}.F .right{padding:24px 16px 40px}.F .duo{grid-template-columns:minmax(0,1fr)}
+ .F .week button{font-size:13px;padding:0 6px;gap:4px}.F .week .due{font-size:13px;width:42%}.F .week button.open{padding-right:calc(42% + 4px)}
+}
+</style>
+</head>
+<body><div id="app"></div>
+<script>
+(() => {
+const q = new URLSearchParams(location.search), phone = q.has('phone');
+let dir = ['D','E','F'].includes(q.get('d')) ? q.get('d') : 'D', sel = 0;
+
+// Invented companies, news and prices, for judging the design only.
+// at / end: trading session (0 Monday, 1 Tuesday, 2 tonight) plus how far through it.
+const T = [
+ ['Halvern Medical','Raised its own forecast',4992.00,62.40,.0401,.0030,.05,1.88],
+ ['Orrin Biologics','Treatment cleared early',4968.50,38.22,.0262,.0030,.05,1.88],
+ ['Cardell Freight','Won a three-year contract',4981.20,71.16,-.0184,.0022,.13,1.88],
+ ['Tessaly Software','Results beat the forecast',4975.60,124.39,.0112,.0025,.08,1.88],
+ ['Brightmoor Foods','Large share buyback',4950.40,30.94,-.0046,.0018,.21,1.88],
+ ['Norwell Instruments','Raised its profit guidance',5010.30,88.68,.0193,.0012,1.05,0],
+ ['Pellgrove Energy','Signed a ten-year supply deal',4996.00,49.96,-.0071,.0012,1.08,0],
+ ['Ashlock Retail','Holiday sales ahead of plan',5002.80,41.69,.0080,.0009,1.18,0],
+ ['Verran Robotics','Signed takeover offer',5020.10,57.05,.0230,.0012,1.05,0],
+].map(([n,r,amt,buy,ret,mkt,at,end]) => ({n,r,amt,buy,ret,mkt,at,end,pnl:amt*ret}));
+const open = T.filter(t => !t.end), done = T.filter(t => t.end);
+const total = T.reduce((x,t) => x+t.pnl,0), market = 310, value = 100000+total;
+const held = open.reduce((x,t) => x+t.amt+t.pnl,0), inv = held/value;
+const us = [0,24,61,48,92,118,131,154,219,262,241,318,377,429,total];
+const mk = [0,38,55,21,64,102,120,141,168,149,203,236,251,288,market];
+const hrs = ['8:30 pm','9:30 pm','10:30 pm','11:30 pm','12:30 am','1:30 am','close'];
+const when = ['Start',...hrs.map(h => 'Monday, '+h),...hrs.map(h => 'Tuesday, '+h)];
+const money = (v,d=0) => (v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sign = (v,d=0) => (v>0?'+':'')+money(v,d);
+const cls = v => v<0?'loss':'gain';
+const limits = [['Biggest stock','5.1%',.51,'10%'],['Stocks held',open.length,open.length/12,'12'],['Buys last night',4,4/6,'6'],['Money invested',Math.round(inv*100)+'%',inv/.75,'75%']];
+
+const head = `<header><strong>Anchorline</strong><ul><li aria-current="page">Karthik</li><li>Family</li><li>Mr Anand</li></ul><span class="muted">Updated 7:13 pm</span></header>`;
+const ok = `<p class="ok"><svg width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="var(--up)"/><path d="M8 14.5l4 4 8-8.5" fill="none" stroke="var(--card)" stroke-width="3"/></svg>Inside every limit</p>`;
+const acts = `<div class="acts"><a href="#" data-sample>Change a rule</a><a href="#" data-sample>Stop trading</a></div>`;
+const rings = `<div class="rings">${limits.map(([l,v,f,m]) => `<div><svg viewBox="0 0 120 120" role="img" aria-label="${l}: ${v} of ${m} allowed"><circle cx="60" cy="60" r="50" fill="none" stroke="var(--line)" stroke-width="14"/><circle cx="60" cy="60" r="50" fill="none" stroke="var(--series)" stroke-width="14" stroke-dasharray="${f*314.2} 314.2" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle">${v}</text></svg><p>${l}</p><p class="muted">Limit ${m}</p></div>`).join('')}</div>`;
+const dots = `<div class="dots" role="img" aria-label="${done.length} of 20 trades completed">${Array.from({length:20},(_,i) => `<i class="${i<done.length?'on':''}"></i>`).join('')}</div>`;
+const race = `<div class="plot" data-race tabindex="0" role="img" aria-label="Portfolio ${sign(total)}, US market ${sign(market)}. Use the arrow keys to read each point."></div>`;
+const one = t => `<div class="head" id="one"><div><p class="name">${t.n}</p><p>${t.r}. <a href="#" data-sample>See the news</a></p></div><p class="name ${cls(t.pnl)}">${sign(t.pnl)}</p></div><div class="plot" data-trade role="img" aria-label="${t.n}: bought at ${money(t.buy,2)}, ${t.end?'sold at':'now'} ${money(t.buy*(1+t.ret),2)}. Market move over the same time ${(t.mkt*100).toFixed(2)}%."></div>`;
+const press = i => `data-pick="${i}" aria-pressed="${i===sel}"`;
+
+const V = {
+ D: () => { const hi = Math.max(...T.map(t => t.pnl)), lo = -Math.min(...T.map(t => t.pnl)), k = 190/(hi+lo), z = 28+hi*k;
+  return `<div class="page">${head}<main>
+  <section class="win"><div><h1 class="big">${sign(total)}</h1><p style="font-size:20px;margin-top:8px">${money(total-market)} ahead of the market</p></div><div class="vs"><div><span>Us</span><i style="width:100%">${sign(total)}</i></div><div><span>Market</span><i style="width:${market/total*100}%">${sign(market)}</i></div></div></section>
+  <section class="race"><div class="head"><h2>Us against the market</h2></div>${race}</section>
+  <section class="bars"><div class="head"><h2>Every trade</h2><span class="muted">Tap a bar</span></div><div class="cols">${T.map((t,i) => { const h = Math.max(4,Math.abs(t.pnl)*k), up = t.pnl>=0; return `<button ${press(i)} aria-label="${t.n}, ${sign(t.pnl)}"><i style="top:${up?z-h:z}px;height:${h}px;background:var(--${up?'up':'down'})"></i><b style="top:${up?z-h-22:z+h+3}px">${sign(t.pnl)}</b></button>`; }).join('')}</div></section>
+  <section class="one">${one(T[sel])}</section>
+  <section class="safe"><div class="head"><h2>Is it safe?</h2>${ok}</div>${rings}</section>
+  <section class="goal"><div class="head"><h2>${done.length} of 20 trades done</h2><span class="muted">${open.length} sell tonight</span></div>${dots}<div style="margin-top:32px">${acts}</div></section></main></div>`; },
+ E: () => `<div class="page">${head}<main><section class="hero"><h1 class="big">${sign(total)}</h1><p class="sub"><b>${money(total-market)} ahead</b> of the market</p>${race}</section>
+  <div class="lower"><section><div class="head"><h2>${open.length} of 12 slots in use</h2><span class="muted">All sell tonight</span></div><div class="slots">${open.map(t => { const i = T.indexOf(t); return `<button class="${t.pnl<0?'dn':''}" ${press(i)}><span>${t.n}</span><strong>${sign(t.pnl)}</strong></button>`; }).join('')}${'<div class="free"></div>'.repeat(12-open.length)}</div><div class="past">${done.map(t => `<button ${press(T.indexOf(t))}>${t.n.split(' ')[0]} <span class="${cls(t.pnl)}">${sign(t.pnl)}</span></button>`).join('')}</div></section>
+  <section>${one(T[sel])}<div class="head" style="margin:32px 0 16px"><h2>${done.length} of 20 trades done</h2></div>${dots}</section>
+  <section class="safe"><div class="head">${ok}${acts}</div>${rings}</section></div></main></div>`,
+ F: () => `<div class="page"><section class="field" aria-label="Result so far">${head}<div><h1 class="big">${sign(total)}</h1><p style="font-size:20px;margin-top:8px">${money(total-market)} ahead of the market</p></div><div class="towers"><div>${sign(total)}<i style="height:84%"></i>Us</div><div>${sign(market)}<i style="height:${84*market/total}%"></i>Market</div></div>${acts}</section>
+  <main class="right"><div class="head"><h2 class="name">Bought one night, sold the next</h2></div><div class="days"><span>Monday</span><span>Tuesday</span><span>Tonight</span></div><div class="week">${T.map((t,i) => { const e = t.end||2.88; return `<button class="${t.pnl<0?'dn':''} ${t.end?'':'open'}" ${press(i)} style="margin-left:${t.at/3*100}%;width:${(e-t.at)/3*100}%"><span>${t.n.split(' ')[0]}</span><span>${sign(t.pnl)}</span>${t.end?'':'<span class="due">Sell</span>'}</button>`; }).join('')}</div>
+  <div class="duo"><section>${one(T[sel])}</section><section><div class="head">${ok}</div><div class="walls">${limits.map(([l,v,f,m]) => `<div><div><span>${l}</span><span><strong>${v}</strong> <span class="muted">of ${m}</span></span></div><i style="--w:${f*100}%"></i></div>`).join('')}</div></section></div></main></div>`
+};
+
+function drawRace(el){
+ const w = el.clientWidth, h = dir==='E' ? 300 : 260, L = 4, R = 64, top = 16, B = 28, n = us.length-1, max = 520;
+ const x = i => L+(w-L-R)*i/n, y = v => top+(h-top-B)*(1-v/max), line = a => a.map((v,i) => (i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+ el.innerHTML = `<svg height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${line(us)}L${x(n)} ${y(0)}L${x(0)} ${y(0)}Z" fill="var(--wash)" opacity="${dir==='D'?.55:.14}"/><path d="M${L} ${y(0)}H${w-R}" stroke="var(--line)"/><path d="${line(mk)}" fill="none" stroke="var(--mkt)" stroke-width="2" stroke-dasharray="5 5"/><path d="${line(us)}" fill="none" stroke="var(--series)" stroke-width="3" stroke-linejoin="round"/><circle cx="${x(n)}" cy="${y(total)}" r="5" fill="var(--series)"/><text class="hi" x="${x(n)+12}" y="${y(total)+5}">Us</text><text x="${x(n)+10}" y="${y(market)+5}">Market</text><text x="${x(0)}" y="${h-6}">Monday</text><text x="${x(7)}" y="${h-6}">Tuesday</text><path class="cur" stroke="var(--ink)" opacity=".5"/></svg><div class="tip" hidden></div>`;
+ const c = el.querySelector('.cur'), tip = el.querySelector('.tip'); let at = n;
+ const show = i => { at = Math.max(0,Math.min(n,i)); c.setAttribute('d',`M${x(at)} ${top}V${h-B}`); tip.hidden = false;
+  tip.innerHTML = `${when[at]}<br><strong>${sign(us[at])}</strong> us<br><strong>${sign(mk[at])}</strong> market`;
+  tip.style.left = Math.max(0,x(at)>w/2 ? x(at)-tip.offsetWidth-12 : x(at)+12)+'px'; };
+ const hide = () => { c.removeAttribute('d'); tip.hidden = true; };
+ el.onpointermove = e => show(Math.round((e.clientX-el.getBoundingClientRect().left-L)/(w-L-R)*n));
+ el.onpointerleave = el.onblur = hide; el.onfocus = () => show(at);
+ el.onkeydown = e => { const d = {ArrowLeft:-1,ArrowRight:1}[e.key]; if (d) { e.preventDefault(); show(at+d); } };
+}
+// One trade as a picture: news, buy, sell, with the market's move as a dashed line from the buy.
+function drawTrade(el){
+ const t = T[sel], w = el.clientWidth, h = 210, N = 24, news = 3, buy = 6, s = Math.max(Math.abs(t.ret),.01);
+ const wob = i => Math.sin(i*1.9+sel)*.5+Math.sin(i*3.1+sel*2)*.3;
+ const v = Array.from({length:N+1},(_,i) => i<=buy ? (i===buy?0:(wob(i)*.12-(i<news?.22:.1))*s) : (f => t.ret*f**.7+wob(i)*.28*s*Math.sin(Math.PI*f))((i-buy)/(N-buy)));
+ const lo = Math.min(...v,0), hi = Math.max(...v,t.mkt), x = i => 8+(w-16)*i/N, y = p => 40+(h-84)*(hi-p)/(hi-lo);
+ const line = (a,b) => v.slice(a,b+1).map((p,i) => (i?'L':'M')+x(a+i).toFixed(1)+' '+y(p).toFixed(1)).join('');
+ const col = `var(--${t.pnl<0?'down':'up'})`, dot = (i,f) => `<circle cx="${x(i)}" cy="${y(v[i])}" r="7" fill="${f}" stroke="var(--card)" stroke-width="3"/>`;
+ el.innerHTML = `<svg height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="M${x(news)} 26V${y(v[news])}M${x(buy)} ${y(0)}V${h-26}" stroke="var(--line)" stroke-width="2"/><path d="M${x(buy)} ${y(0)}L${x(N)} ${y(t.mkt)}" stroke="var(--mkt)" stroke-width="2" stroke-dasharray="5 5"/><path d="${line(0,buy)}" fill="none" stroke="var(--mkt)" stroke-width="3"/><path d="${line(buy,N)}" fill="none" stroke="${col}" stroke-width="4" stroke-linejoin="round"/>${dot(news,'var(--mkt)')}${dot(buy,'var(--ink)')}${dot(N,col)}<text x="${w-18}" y="${y(t.mkt)+(t.pnl<0?-10:20)}" text-anchor="end">Market</text><text x="${x(news)}" y="18" text-anchor="middle">News</text><text class="hi" x="${x(buy)}" y="${h-8}" text-anchor="middle">Bought ${money(t.buy,2)}</text><text class="hi" x="${w-4}" y="${t.pnl<0?h-8:18}" text-anchor="end">${t.end?'Sold':'Now'} ${money(t.buy*(1+t.ret),2)}</text></svg>`;
+}
+const plots = () => { document.querySelectorAll('[data-race]').forEach(drawRace); document.querySelectorAll('[data-trade]').forEach(drawTrade); };
+function render(){
+ document.body.className = dir;
+ document.getElementById('app').innerHTML = (phone?'':`<div class="bar"><strong>Round 2</strong>${[['D','Four answers'],['E','Twelve slots'],['F','The week']].map(([k,l]) => `<button data-dir="${k}" aria-pressed="${k===dir}">${k}: ${l}</button>`).join('')}<span>Companies, news and prices are invented.</span></div>`)+V[dir]()+(phone?'':`<div class="phone"><strong>On a phone</strong><iframe title="Direction ${dir} at phone width" src="?d=${dir}&phone=1"></iframe></div>`);
+ plots();
+}
+document.addEventListener('click', e => {
+ if (e.target.closest('[data-sample]')) return e.preventDefault();
+ const b = e.target.closest('button'); if (!b) return;
+ if (b.dataset.dir) { dir = b.dataset.dir; sel = 0; history.replaceState(null,'','?d='+dir); render(); document.querySelector(`[data-dir="${dir}"]`).focus(); }
+ if (b.dataset.pick) { const top = scrollY; sel = +b.dataset.pick; render(); scrollTo(0,top); document.querySelector(`[data-pick="${sel}"]`).focus({preventScroll:true});
+  const r = document.getElementById('one').getBoundingClientRect(); if (r.top<0 || r.top>innerHeight-280) document.getElementById('one').parentElement.scrollIntoView({block:'center'}); }
+});
+let lastW = innerWidth;
+addEventListener('resize', () => { if (innerWidth!==lastW) { lastW = innerWidth; plots(); } });
+render(); document.fonts.ready.then(plots);
+})();
+</script>
+</body>
+</html>
