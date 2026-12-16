@@ -234,13 +234,13 @@ def check_email(st):
         mid = h.get("Message-ID") or f"uid-{i.decode()}"
         if mid in st["seen_mail"]:
             continue
-        st["seen_mail"].append(mid)
         sender = parseaddr(h.get("From", ""))[1].lower()
         if not rules.auth_ok(h.get("From", ""), h.get_all("Authentication-Results") or [], KARTHIK, DOMAIN):
             if sender in [k.lower() for k in KARTHIK]:
                 event(st, "email", "An email claiming to be from Karthik failed the sender check and was ignored.")
             else:
                 event(st, "email", f"Email from {sender.split('@')[-1] or 'unknown'} ignored: only Karthik's verified address can change rules.")
+            st["seen_mail"].append(mid)
             continue
         _, d = m.fetch(i, "(BODY.PEEK[])")
         msg = email.message_from_bytes(d[0][1], policy=email.policy.default)
@@ -254,6 +254,7 @@ def check_email(st):
             event(st, "rule", f"Karthik's email was unclear ({ch.summary}). New buys paused; asked: {ch.question}")
             send_mail(KARTHIK[0], subj, f"Hi Karthik,\n\nI paused new buys until this is clear. {ch.question}\n\n"
                                        "Sales already planned still happen on time.\n\nAnchorline (practice money)", mid)
+            st["seen_mail"].append(mid)
             continue
         new, notes = rules.apply_changes(cfg, ch.model_dump())
         st["cfg"] = new
@@ -263,6 +264,7 @@ def check_email(st):
                                    f"What I understood: {ch.summary}\nWhat changed: {applied}\n\n"
                                    "Positions above a new cap are trimmed at the next run while the market is open.\n\n"
                                    f"Anchorline (practice money){chr(10) + DASHBOARD if DASHBOARD else ''}", mid)
+        st["seen_mail"].append(mid)
     m.logout()
 
 
@@ -500,7 +502,12 @@ def run():
         spy_now = spy_price()
         spy_chg = spy_now / st["spy_start"] - 1 if spy_now and st.get("spy_start") else None
         refresh_fills(st, trades)
-        check_email(st)
+        mail_error = None
+        try:
+            check_email(st)
+        except Exception as e:  # sells still run; buys wait, because an unread instruction may forbid them
+            traceback.print_exc()
+            mail_error = e
         positions = api("GET", f"{TRADE}/v2/positions")
         if is_open:
             tdays = [date.fromisoformat(d["date"]) for d in api("GET", f"{TRADE}/v2/calendar", params={
@@ -508,11 +515,13 @@ def run():
             manage_positions(st, trades, positions, acct, now, tdays, total_chg)
             o, c = (datetime.fromisoformat(clock[k]).astimezone(ET) for k in ("next_open", "next_close"))
             o = now.replace(hour=9, minute=30, second=0, microsecond=0) if o.date() != now.date() or o > now else o
-            if rules.buy_window(now, o, c, st["cfg"]["hold_days"]):
+            if not mail_error and rules.buy_window(now, o, c, st["cfg"]["hold_days"]):
                 news_and_buys(st, trades, skipped, positions, acct, now, day_chg, total_chg)
         if now.weekday() < 5 and now.time() >= time(8, 30) and st.get("last_report_date") != now.date().isoformat():
-            st["last_report_date"] = now.date().isoformat()
             daily_report(st, trades, skipped, acct, total_chg, spy_chg, now)
+            st["last_report_date"] = now.date().isoformat()
+        if mail_error:
+            raise mail_error  # recorded and alerted below, after sells and the report
         st["last_success"] = iso(datetime.now(UTC))
         st["last_error"] = ""
     except Exception as e:

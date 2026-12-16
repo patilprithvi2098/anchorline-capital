@@ -8,12 +8,16 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 58
+    timeout-minutes: 75
     steps:
+      - run: echo "STARTED=$(date -u +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # latest records, even if this run waited in the queue
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -40,3 +44,11 @@ jobs:
             [ "$code" -ne 0 ] && break
             sleep 270
           done
+      - name: Start the next run (GitHub's own schedule is unreliable)
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # wait when the market is closed or the run failed, so runs never spin
+          [ "$(date -u -d "-20 minutes" +%s)" -lt "$STARTED" ] && sleep 600
+          gh workflow run trade --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
