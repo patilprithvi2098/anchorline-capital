@@ -1,0 +1,81 @@
+{
+ "cfg": {
+  "trading_enabled": true,
+  "halt_reason": "",
+  "buys_paused_reason": "",
+  "position_pct": 5.0,
+  "max_position_pct": 10.0,
+  "min_cash_pct": 25.0,
+  "max_positions": 12,
+  "max_new_buys": 6,
+  "hold_days": 1,
+  "min_confidence": 60,
+  "blocked_sectors": [],
+  "blocked_symbols": [],
+  "blocked_sources": [],
+  "only_symbols": [],
+  "daily_ai_cap_usd": 3.0
+ },
+ "seen_news": [],
+ "seen_mail": [
+  "<GJJtrimAXxWJgksc8Bkw2Q@notifications.google.com>",
+  "<pKjd8VeVgAWSh3zkjF8L-Q@notifications.google.com>",
+  "<b9f4d3f355c32a37875a06577428571d1941b791-20079894-111880109@google.com>",
+  "<XxW3B1kprVMckMprOa8MNw@notifications.google.com>",
+  "<ZYzKJufqKu4QdxiX9p2qRA@notifications.google.com>",
+  "<010001a27e3ba64d-457e7193-65d2-4920-9d57-8affc665dde6-000000@email.amazonses.com>",
+  "<a63ae3b6-5ab5fd80-1797414206-215477324510089-1022350@outbound.intercom.mail.alpaca.markets>",
+  "<CAJOccERWC_MRhG1fOwXygKP1RUG+e5uANHG8dZ6EU3D0boNKwA@mail.gmail.com>"
+ ],
+ "trust": {},
+ "costs": {},
+ "events": [
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from accounts.google.com ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from accounts.google.com ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from google.com ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from accounts.google.com ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from accounts.google.com ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from alpaca.markets ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from mail.alpaca.markets ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:14:07+00:00",
+   "kind": "email",
+   "text": "Email from pg27.mesaschool.co ignored: only Karthik's verified address can change rules."
+  }
+ ],
+ "buys": {},
+ "last_run": "2026-12-16T10:14:06+00:00",
+ "start_equity": 100000.0,
+ "start_date": "2026-12-16",
+ "spy_start": 689.42,
+ "last_success": "2026-12-16T10:14:07+00:00",
+ "last_error": ""
+}
