@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T16:30:37+00:00",
+ "generated": "2026-12-16T16:35:25+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-16T16:30:37+00:00",
-  "last_run": "2026-12-16T16:30:35+00:00",
+  "last_success": "2026-12-16T16:35:25+00:00",
+  "last_run": "2026-12-16T16:35:10+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.0,
-  "spy_pct": -0.149,
+  "spy_pct": 0.012,
   "day_pct": 0.0,
-  "spy_now": 688.45,
+  "spy_now": 689.56,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 58,
+ "skipped_total": 70,
  "history": [],
  "spy": [
   {
@@ -71,6 +71,10 @@
   {
    "t": "2026-12-16T16:15:00Z",
    "pct": -0.102
+  },
+  {
+   "t": "2026-12-16T16:30:00Z",
+   "pct": 0.006
   }
  ],
  "positions": [],
@@ -655,11 +659,131 @@
    "confidence": 20,
    "ai_view": "Baird raised its Cardinal Health price target by only $1, from $305 to $306, with no rating change. That is too small to move the stock.",
    "why": "AI: Baird raised its Cardinal Health price target by only $1, from $305 to $306, with no rating change. That is too small to move the stock."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "JCI",
+   "headline": "Evercore ISI Upgrades Johnson Controls to Outperform",
+   "url": "https://www.marketscreener.com/news/evercore-isi-upgrades-johnson-controls-international-to-outperform-from-in-line-price-target-is-16-ce7850dcd88df126",
+   "source": "fiscal.ai",
+   "confidence": 58,
+   "ai_view": "Evercore ISI upgraded Johnson Controls to Outperform with a $160 target, about 19% above the price. A major-broker upgrade of a large cap can keep lifting the stock intraday, and it is only up 1.9%.",
+   "why": "Limit: confidence 58 below 60 needed for this source"
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "LUXE",
+   "headline": "Jefferies Upgrades LuxExperience to Buy from Hold",
+   "url": "https://www.marketscreener.com/news/jefferies-upgrades-luxexperience-to-buy-from-hold-14-price-target-ce7850dfd08ff126",
+   "source": "fiscal.ai",
+   "confidence": 55,
+   "ai_view": "Jefferies upgraded LuxExperience to Buy with a $14 target, about 27% upside. The stock is only up 1.8% so far, leaving room for more buying.",
+   "why": "Limit: confidence 55 below 60 needed for this source"
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "HACK",
+   "headline": "Berenberg Lowers Price Target for Hacksaw",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9273469d-fa29-45a9-a04f-592cffe0bd66",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a price target cut, which is negative. The ticker also appears to be an ETF rather than Hacksaw AB.",
+   "why": "AI: This is a price target cut, which is negative. The ticker also appears to be an ETF rather than Hacksaw AB."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "ABG",
+   "headline": "ABG Sundal Collier Upgrades HMS Networks to Buy",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_e7c41720-b0de-47a6-a763-3daade2b4b51",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The upgrade is for HMS Networks, but the ticker listed is ABG, an unrelated stock.",
+   "why": "AI: The upgrade is for HMS Networks, but the ticker listed is ABG, an unrelated stock."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "CRTO",
+   "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+   "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The cash offer is $27.50 and the stock is already at $26.39, so the remaining spread is small and mostly priced in.",
+   "why": "AI: The cash offer is $27.50 and the stock is already at $26.39, so the remaining spread is small and mostly priced in."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "LAR",
+   "headline": "Jefferies & Co. Downgrades Lithium Americas Corp. to Neutral",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/lithium-americas-corp-jefferies-co-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850dfd08af422",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "A downgrade to Neutral is bad news for the stock.",
+   "why": "AI: A downgrade to Neutral is bad news for the stock."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "AGMB",
+   "headline": "Guggenheim Initiates AgomAb Therapeutics at Buy With $35 Price Target",
+   "url": "https://www.marketscreener.com/news/guggenheim-initiates-agomab-therapeutics-at-buy-with-35-price-target-ce7850dfd08ef125",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The stock is already up 12.2% today, above the 8% limit, so the move is likely priced in.",
+   "why": "AI: The stock is already up 12.2% today, above the 8% limit, so the move is likely priced in."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "EVO",
+   "headline": "Evotec SE Publishes Regulatory Disclosure Under WpHG",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_5b545441-cd27-4bc7-870e-71af09d8d583",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is a routine shareholding disclosure with no price-moving content.",
+   "why": "AI: This is a routine shareholding disclosure with no price-moving content."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "IWS",
+   "headline": "Clarksons Platou Securities Raises Price Target for Integrated Wind Solutions",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_cf410a9b-a560-40aa-a6d1-ada8d3b57fce",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The target raise is minor, and the IWS ticker is likely an ETF, not Integrated Wind Solutions.",
+   "why": "AI: The target raise is minor, and the IWS ticker is likely an ETF, not Integrated Wind Solutions."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "UBS",
+   "headline": "AlphaValue/Baader Europe upgrades UBS Group AG to Buy",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/ubs-group-ag-ist-fuer-alphavalue-baader-europe-nicht-mehr-eine-verkaufs-sondern-eine-kaufgelegenh-ce7850dcd889f220",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "The upgrade comes from a smaller broker and the stock shows no reaction. It is unlikely to move a mega-cap.",
+   "why": "AI: The upgrade comes from a smaller broker and the stock shows no reaction. It is unlikely to move a mega-cap."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "LAND",
+   "headline": "Landis+Gyr Completes Major Revelo Platform Deployment",
+   "url": "https://www.newswire.ca/news-releases/rhode-island-energy-completes-installation-of-landis-gyr-s-revelo-meters-for-electric-customers-to-unlock-efficiencies-in-electric-distribution-grid-803461864.html",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The ticker likely does not match Landis+Gyr, and a deployment milestone is not a material catalyst.",
+   "why": "AI: The ticker likely does not match Landis+Gyr, and a deployment milestone is not a material catalyst."
+  },
+  {
+   "t": "2026-12-16T16:35:12+00:00",
+   "symbol": "RCS",
+   "headline": "RCS Sport Launches Regional Roadshow for Giro d'Italia",
+   "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A promotional roadshow is not a material event, and the ticker is likely a mismatch.",
+   "why": "AI: A promotional roadshow is not a material event, and the ticker is likely a mismatch."
   }
  ],
  "trust": {},
  "costs": {
-  "2026-12-16": 0.1406
+  "2026-12-16": 0.1739
  },
  "events": [
   {
