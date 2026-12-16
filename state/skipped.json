@@ -368,5 +368,205 @@
   "confidence": 20,
   "ai_view": "This is a general Citi outlook for 2027 with no rating change or new company event.",
   "why": "AI: This is a general Citi outlook for 2027 with no rating change or new company event."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "USB",
+  "headline": "U.S. Bank Named Inaugural Winner of AI Enterprise Innovation Award",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422636/0/en/u-s-bank-named-inaugural-winner-of-quantum-metric-s-ai-enterprise-innovation-award.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Minor vendor award; not price-moving.",
+  "why": "AI: Minor vendor award; not price-moving."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "NFLX",
+  "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
+  "url": "https://www.morningstar.com/news/accesswire/1554293msn/scribeup-finds-more-than-1-in-3-streaming-subscribers-dropped-a-service-in-2026-netflix-had-the-lowest-drop-rate",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Third-party churn data, not a company event.",
+  "why": "AI: Third-party churn data, not a company event."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "LMT",
+  "headline": "Leidos Advances Sensor Technology for Lockheed Martin's PrSM Program",
+  "url": "https://www.prnewswire.com/news-releases/leidos-missile-sensor-advances-us-army-precision-strike-capabilities-302968409.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Supplier test news for an existing program; immaterial to LMT.",
+  "why": "AI: Supplier test news for an existing program; immaterial to LMT."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "TMO",
+  "headline": "Surplus Solutions to Auction Manufacturing Assets from Thermo Fisher Scientific's Asheville, North Carolina, Facility",
+  "url": "https://www.einpresswire.com/article/962000742/surplus-solutions-to-auction-manufacturing-assets-from-thermo-fisher-scientific-s-asheville-north-carolina-facility",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Third-party auction of old facility assets; immaterial.",
+  "why": "AI: Third-party auction of old facility assets; immaterial."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "CTAS",
+  "headline": "UniFirst Corporation Limits Financial Disclosure Ahead of Cintas Acquisition",
+  "url": "https://www.quantisnow.com/insight/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6830857",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Target's disclosure policy on a pending, already-known deal; not new for Cintas.",
+  "why": "AI: Target's disclosure policy on a pending, already-known deal; not new for Cintas."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "COST",
+  "headline": "Like Air\u00ae Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
+  "url": "https://www.prnewswire.com/news-releases/like-air-gears-up-for-januarys-better-for-you-season-with-light-flavorful-snacks-302969455.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Small vendor product expansion; immaterial.",
+  "why": "AI: Small vendor product expansion; immaterial."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "BAC",
+  "headline": "Bank of America Corporation Discloses Change in Vistry Group Holding",
+  "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9928828",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Routine technical holding disclosure.",
+  "why": "AI: Routine technical holding disclosure."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "UPS",
+  "headline": "Bank of America Adjusts UPS Price Target",
+  "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Neutral rating maintained with a $1 target bump; not a major upgrade.",
+  "why": "AI: Neutral rating maintained with a $1 target bump; not a major upgrade."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "CAMT",
+  "headline": "Cantor Fitzgerald Adjusts Camtek Price Target to $100",
+  "url": "https://www.moomoo.com/ja/news/post/1007782918/cantor-fitzgerald-maintains-camtek-camtus-with-hold-rating-cuts-target",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Price target lowered to $100; negative.",
+  "why": "AI: Price target lowered to $100; negative."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "AXP",
+  "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
+  "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Card award; not material.",
+  "why": "AI: Card award; not material."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "AMD",
+  "headline": "Deloitte and AMD Announce Strategic Relationship",
+  "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Vague collaboration with no financial terms; stock already up 4.9%.",
+  "why": "AI: Vague collaboration with no financial terms; stock already up 4.9%."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "CVS",
+  "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
+  "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Health research report; not financial news.",
+  "why": "AI: Health research report; not financial news."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "GILD",
+  "headline": "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX\u00ae in Canada",
+  "url": "https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Canadian funding deal for a niche drug; too small to move Gilead.",
+  "why": "AI: Canadian funding deal for a niche drug; too small to move Gilead."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "DIS",
+  "headline": "The Walt Disney Company Ranked No. 1 Global Licensor for 28th Consecutive Year",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422541/0/en/toys-pok%C3%A9mon-and-breakout-fandoms-reshape-the-2027-brand-licensing-landscape-as-disney-holds-the-throne.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Recurring industry ranking; not new.",
+  "why": "AI: Recurring industry ranking; not new."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "CLBT",
+  "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
+  "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Cellebrite is the buyer spending $60M cash; not a clear upward catalyst.",
+  "why": "AI: Cellebrite is the buyer spending $60M cash; not a clear upward catalyst."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "AMZN",
+  "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Analysis report naming multiple companies.",
+  "why": "AI: Analysis report naming multiple companies."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "MSFT",
+  "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
+  "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Security incident disclosure is negative.",
+  "why": "AI: Security incident disclosure is negative."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "AAPL",
+  "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+  "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Apple is the buyer committing spend on memory; benefits Micron more than Apple.",
+  "why": "AI: Apple is the buyer committing spend on memory; benefits Micron more than Apple."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "T",
+  "headline": "AT&T Challenges SpaceX and Grain Management in FCC Filing Regarding 800-MHz Licenses",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Regulatory dispute filing; no positive catalyst.",
+  "why": "AI: Regulatory dispute filing; no positive catalyst."
+ },
+ {
+  "t": "2026-12-16T16:02:50+00:00",
+  "symbol": "SPCX",
+  "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Rebuttal in an ongoing dispute; no resolution.",
+  "why": "AI: Rebuttal in an ongoing dispute; no resolution."
  }
 ]
