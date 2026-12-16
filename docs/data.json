@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T17:59:33+00:00",
+ "generated": "2026-12-16T18:04:18+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-16T17:59:33+00:00",
-  "last_run": "2026-12-16T17:59:31+00:00",
+  "last_success": "2026-12-16T18:04:18+00:00",
+  "last_run": "2026-12-16T18:04:07+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.0,
-  "spy_pct": 0.624,
+  "spy_pct": 0.498,
   "day_pct": 0.0,
-  "spy_now": 693.72,
+  "spy_now": 692.845,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 85,
+ "skipped_total": 93,
  "history": [],
  "spy": [
   {
@@ -94,92 +94,16 @@
   },
   {
    "t": "2026-12-16T17:45:00Z",
-   "pct": 0.606
+   "pct": 0.608
+  },
+  {
+   "t": "2026-12-16T18:00:00Z",
+   "pct": 0.495
   }
  ],
  "positions": [],
  "trades": [],
  "skipped": [
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "TROW",
-   "headline": "T. Rowe Price Leads $4 Billion Funding Round for Databricks",
-   "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Funding round participation is immaterial to T. Rowe's earnings.",
-   "why": "AI: Funding round participation is immaterial to T. Rowe's earnings."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "LNT",
-   "headline": "Scotiabank Adjusts Price Target on Alliant Energy to $77 From $73",
-   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-alliant-energy-to-77-from-73-ce7850dcd98aff27",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Small price target raise with no rating change; weak catalyst.",
-   "why": "AI: Small price target raise with no rating change; weak catalyst."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "INCY",
-   "headline": "BofA Securities Adjusts Price Target on Incyte to $169",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-incyte-to-169-from-168-maintains-buy-rating-ce7850dcd88bf124",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "$1 price target raise is trivial.",
-   "why": "AI: $1 price target raise is trivial."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "TFX",
-   "headline": "UK Regulator Initiates Probe into Planned Intersurgical-Teleflex Deal",
-   "url": "https://www.marketscreener.com/news/uk-regulator-starts-probing-planned-intersurgical-teleflex-deal-ce7850dfd18cf525",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "UK competition probe into its deal is a negative or neutral development.",
-   "why": "AI: UK competition probe into its deal is a negative or neutral development."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "ILMN",
-   "headline": "Barclays Adjusts Illumina Price Target to $180 From $200",
-   "url": "https://www.marketscreener.com/news/barclays-adjusts-illumina-price-target-to-180-from-200-ce7850dcd98afe2c",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Barclays cut its price target from $200 to $180, which is negative.",
-   "why": "AI: Barclays cut its price target from $200 to $180, which is negative."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "PRK",
-   "headline": "DA Davidson Initiates Park National Corporation at Neutral With $176 Price Target",
-   "url": "https://www.marketscreener.com/news/da-davidson-initiates-park-national-corporation-at-neutral-with-176-price-target-ce7850dfd08ef121",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Neutral initiation is not a positive catalyst.",
-   "why": "AI: Neutral initiation is not a positive catalyst."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "PIPR",
-   "headline": "Piper Sandler Downgrades The Hershey Company to Neutral",
-   "url": "https://www.marketscreener.com/news/piper-sandler-downgrades-hershey-to-neutral-from-overweight-ce7850dfd18cf420",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "The story is about Piper Sandler downgrading Hershey, which is irrelevant to PIPR stock.",
-   "why": "AI: The story is about Piper Sandler downgrading Hershey, which is irrelevant to PIPR stock."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "FE",
-   "headline": "Scotiabank Adjusts Price Target on FirstEnergy to $56 From $54",
-   "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-firstenergy-to-56-from-54-ce7850dfd08ef027",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Minor price target raise; weak catalyst.",
-   "why": "AI: Minor price target raise; weak catalyst."
-  },
   {
    "t": "2026-12-16T14:43:18+00:00",
    "symbol": "CAG",
@@ -899,11 +823,91 @@
    "confidence": 20,
    "ai_view": "Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal.",
    "why": "AI: Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "RNR",
+   "headline": "BofA Securities Adjusts RenaissanceRe Price Target to $466",
+   "url": "https://www.marketscreener.com/news/renaissancere-seen-stepping-up-buybacks-as-property-catastrophe-renewals-ease-bofa-says-ce7850dcda8ff123",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "BofA made a small target raise ($455 to $466) on an existing Buy rating. It is too minor to move the stock.",
+   "why": "AI: BofA made a small target raise ($455 to $466) on an existing Buy rating. It is too minor to move the stock."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "GLNG",
+   "headline": "Golar LNG Closes $960 Million Refinancing for FLNG Hilli",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422578/0/en/golar-lng-closes-960-million-flng-hilli-refinancing.html",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The $960M sale-leaseback refinancing of FLNG Hilli is a financing event, not a clear earnings catalyst.",
+   "why": "AI: The $960M sale-leaseback refinancing of FLNG Hilli is a financing event, not a clear earnings catalyst."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "IAG",
+   "headline": "UK Aviation Regulator Proposes Heathrow Fee Cap Below Airport's Demands",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/nachrichten/UBERBLICK-am-Morgen-Konjunktur-Zentralbanken-Politik-54957203/?utm_medium=RSS&utm_source=googlenews&utm_content=20261216",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "This is a regulatory story about Heathrow fees with only an indirect effect on IAG. The stock is down 2.3% today.",
+   "why": "AI: This is a regulatory story about Heathrow fees with only an indirect effect on IAG. The stock is down 2.3% today."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "PSO",
+   "headline": "Pearson Hosts Roundtable on AI in Education",
+   "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A roundtable discussion on AI in education is not a material event.",
+   "why": "AI: A roundtable discussion on AI in education is not a material event."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "OR",
+   "headline": "L'Or\u00e9al to Acquire 10% Stake in Giorgio Armani",
+   "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "L'Or\u00e9al is the buyer of a 10% Armani stake. A minority stake purchase is not a clear positive for the acquirer, and the stock is down 2.5%.",
+   "why": "AI: L'Or\u00e9al is the buyer of a 10% Armani stake. A minority stake purchase is not a clear positive for the acquirer, and the stock is down 2.5%."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "EZJ",
+   "headline": "Apollo's Bid for easyJet Expected to Receive EU Competition Approval",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Ftesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "EU approval of Apollo's bid is reportedly near, but the stock is down 21.6% today, suggesting other bad news. The approval was also expected.",
+   "why": "AI: EU approval of Apollo's bid is reportedly near, but the stock is down 21.6% today, suggesting other bad news. The approval was also expected."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "DPC",
+   "headline": "Morgan Stanley Adjusts Price Target on DPC Holdings PLC",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-dpc-holdings-plc-to-42-from-47-maintains-equalweight-ratin-ce7850dcd888f124",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Morgan Stanley lowered its target from $47 to $42 and kept Equalweight. That is negative or neutral, not a catalyst.",
+   "why": "AI: Morgan Stanley lowered its target from $47 to $42 and kept Equalweight. That is negative or neutral, not a catalyst."
+  },
+  {
+   "t": "2026-12-16T18:04:08+00:00",
+   "symbol": "EG",
+   "headline": "Citigroup Adjusts Price Target on Everest Group, Ltd.",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-everest-to-435-from-445-ce7850dcd88df424",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Citigroup cut its target from $445 to $435, which is mildly negative.",
+   "why": "AI: Citigroup cut its target from $445 to $435, which is mildly negative."
   }
  ],
  "trust": {},
  "costs": {
-  "2026-12-16": 0.2206
+  "2026-12-16": 0.2446
  },
  "events": [
   {

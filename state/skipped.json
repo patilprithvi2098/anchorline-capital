@@ -848,5 +848,85 @@
   "confidence": 20,
   "ai_view": "Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal.",
   "why": "AI: Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "RNR",
+  "headline": "BofA Securities Adjusts RenaissanceRe Price Target to $466",
+  "url": "https://www.marketscreener.com/news/renaissancere-seen-stepping-up-buybacks-as-property-catastrophe-renewals-ease-bofa-says-ce7850dcda8ff123",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "BofA made a small target raise ($455 to $466) on an existing Buy rating. It is too minor to move the stock.",
+  "why": "AI: BofA made a small target raise ($455 to $466) on an existing Buy rating. It is too minor to move the stock."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "GLNG",
+  "headline": "Golar LNG Closes $960 Million Refinancing for FLNG Hilli",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422578/0/en/golar-lng-closes-960-million-flng-hilli-refinancing.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "The $960M sale-leaseback refinancing of FLNG Hilli is a financing event, not a clear earnings catalyst.",
+  "why": "AI: The $960M sale-leaseback refinancing of FLNG Hilli is a financing event, not a clear earnings catalyst."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "IAG",
+  "headline": "UK Aviation Regulator Proposes Heathrow Fee Cap Below Airport's Demands",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/nachrichten/UBERBLICK-am-Morgen-Konjunktur-Zentralbanken-Politik-54957203/?utm_medium=RSS&utm_source=googlenews&utm_content=20261216",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "This is a regulatory story about Heathrow fees with only an indirect effect on IAG. The stock is down 2.3% today.",
+  "why": "AI: This is a regulatory story about Heathrow fees with only an indirect effect on IAG. The stock is down 2.3% today."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "PSO",
+  "headline": "Pearson Hosts Roundtable on AI in Education",
+  "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "A roundtable discussion on AI in education is not a material event.",
+  "why": "AI: A roundtable discussion on AI in education is not a material event."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "OR",
+  "headline": "L'Or\u00e9al to Acquire 10% Stake in Giorgio Armani",
+  "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "L'Or\u00e9al is the buyer of a 10% Armani stake. A minority stake purchase is not a clear positive for the acquirer, and the stock is down 2.5%.",
+  "why": "AI: L'Or\u00e9al is the buyer of a 10% Armani stake. A minority stake purchase is not a clear positive for the acquirer, and the stock is down 2.5%."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "EZJ",
+  "headline": "Apollo's Bid for easyJet Expected to Receive EU Competition Approval",
+  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Ftesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "EU approval of Apollo's bid is reportedly near, but the stock is down 21.6% today, suggesting other bad news. The approval was also expected.",
+  "why": "AI: EU approval of Apollo's bid is reportedly near, but the stock is down 21.6% today, suggesting other bad news. The approval was also expected."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "DPC",
+  "headline": "Morgan Stanley Adjusts Price Target on DPC Holdings PLC",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-dpc-holdings-plc-to-42-from-47-maintains-equalweight-ratin-ce7850dcd888f124",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Morgan Stanley lowered its target from $47 to $42 and kept Equalweight. That is negative or neutral, not a catalyst.",
+  "why": "AI: Morgan Stanley lowered its target from $47 to $42 and kept Equalweight. That is negative or neutral, not a catalyst."
+ },
+ {
+  "t": "2026-12-16T18:04:08+00:00",
+  "symbol": "EG",
+  "headline": "Citigroup Adjusts Price Target on Everest Group, Ltd.",
+  "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-everest-to-435-from-445-ce7850dcd88df424",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Citigroup cut its target from $445 to $435, which is mildly negative.",
+  "why": "AI: Citigroup cut its target from $445 to $435, which is mildly negative."
  }
 ]
