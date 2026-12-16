@@ -1,3 +1,56 @@
-# Anchorline Capital
+# Anchorline Capital: news-trading pilot (practice money)
 
-News-driven practice trading pilot on an Alpaca **paper** account. Details to follow.
+An autonomous system that trades US stocks on news in a **$100,000 Alpaca paper account**. No live account, no real money.
+
+- **Live dashboard:** https://patilprithvi2098.github.io/anchorline-capital/ (views: `?v=karthik`, `?v=family`, `?v=anand`)
+- **System email:** anchorline.pilot1998@gmail.com
+
+## What happens every run
+
+GitHub Actions starts `run.py` every 10 minutes. While the market is open, it runs a pass about every 5 minutes.
+
+1. **Clock and account**: read from Alpaca, which is the record of truth for cash and positions.
+2. **Fills**: buy and sale prices are recorded, along with the S&P 500 (SPY) price at the same moments.
+3. **Email**: only an email from Karthik's address that Gmail confirms was signed or sent by `pg27.mesaschool.co` can change rules. Claude turns it into settings, code keeps them inside safe bounds, and the system replies to confirm. If an email is unclear, the system pauses buying and asks Karthik a question. Every other email is logged and ignored.
+4. **Sells**: every position is sold at 3:15 pm New York time on the next trading day, or on the day Karthik sets, and never after day 3. Positions over the per-stock cap are trimmed.
+5. **News**: from 5 minutes after the open to 45 minutes before the close, new Alpaca news stories go to Claude in one batch. For each story, Claude says buy or skip and gives a reason a reviewer can check against the link.
+6. **Risk gate** (`rules.py`, plain code with no AI): decides every buy. Every skipped story is logged with the reason it was skipped.
+7. **Buy**: a market order whose ID comes from the news story, so the same story can never buy twice.
+8. **Save and publish**: records go to `state/`, and the dashboard data goes to `docs/data.json`.
+9. **Daily report**: emailed to Karthik on every weekday at the first run after 8:30 am New York time, including quiet days.
+
+## Limits (only Karthik's verified email can change them)
+
+| Rule | Default |
+|---|---|
+| New buy size | 5% of the portfolio |
+| Any one stock | at most 10% |
+| Cash kept | at least 25% |
+| Open stocks | at most 12 |
+| New buys per day | at most 6 |
+| Holding time | sold on the next trading day, never later than day 3 |
+| Down 3% in a day | no new buys that day |
+| Down 5% overall | new buys are half size |
+| Down 8% overall | sell everything, then wait for Karthik to reply RESUME |
+| AI spending | at most $3 a day |
+
+**Source trust learns from results.** Each news source starts at 50 and moves 5 points with every closed trade: up if the trade beat the S&P 500 over the same dates, down if it did not. A source below 50 needs more AI confidence before it can trigger a buy.
+
+## Files
+
+- `run.py`: one pass of the system.
+- `rules.py`: the hard limits.
+- `test_rules.py`: tests for those limits (`python test_rules.py`).
+- `state/`: the bot's records, committed after each run.
+- `docs/`: the dashboard, served by GitHub Pages.
+- `.github/workflows/trade.yml`: the schedule.
+- `docs/mesa/` and `DESIGN.md`: the planning notes and the locked design.
+
+## Run locally
+
+Put these keys in `.env`, which is never committed: `ALPACA_KEY_ID`, `ALPACA_SECRET_KEY`, `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD`, `ANTHROPIC_API_KEY`. Then run:
+
+```
+pip install -r requirements.txt
+DRY_RUN=1 python run.py   # DRY_RUN sends no orders
+```
