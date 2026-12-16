@@ -3,7 +3,8 @@
 ## What to submit
 | Item | Value | Checked |
 |---|---|---|
-| Live link | https://patilprithvi2098.github.io/anchorline-capital/ | Opens publicly (200) |
+| Live link | https://anchorline-capital-patilprithvi2098-2548s-projects.vercel.app/ | Opens logged out, all three views |
+| Backup link | https://patilprithvi2098.github.io/anchorline-capital/ | Same page and records |
 | GitHub repo | https://github.com/patilprithvi2098/anchorline-capital | Public (200) |
 | System email | anchorline.pilot1998@gmail.com | Sends and receives |
 | Paper key pair | Through the school's form only, never by email or chat | See step 1 below |

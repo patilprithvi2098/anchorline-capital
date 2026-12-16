@@ -2,7 +2,7 @@
 
 An autonomous system that trades US stocks on news in a **$100,000 Alpaca paper account**. No live account, no real money.
 
-- **Live dashboard:** https://patilprithvi2098.github.io/anchorline-capital/ (views: `?v=karthik`, `?v=family`, `?v=anand`)
+- **Live dashboard:** https://anchorline-capital-patilprithvi2098-2548s-projects.vercel.app/ (views: `?v=karthik`, `?v=family`, `?v=anand`)
 - **System email:** anchorline.pilot1998@gmail.com
 
 ## What happens every run
