@@ -298,5 +298,75 @@
   "confidence": 30,
   "ai_view": "Price target raise with no rating change on a utility; weak catalyst.",
   "why": "AI: Price target raise with no rating change on a utility; weak catalyst."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "DB",
+  "headline": "Deutsche Bank Survey Identifies Cyberattacks as Top Market Risk for 2027",
+  "url": "https://themalaysianreserve.com/2026/12/16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says/",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A market risk survey published by Deutsche Bank is not a company-level catalyst for its own shares.",
+  "why": "AI: A market risk survey published by Deutsche Bank is not a company-level catalyst for its own shares."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "ALV",
+  "headline": "RBC Capital Markets Raises Allianz Price Target",
+  "url": "https://www.marketscreener.com/news/allianz-price-target-raised-as-rbc-notes-strength-in-diversification-capital-position-ce7850dcd98df420",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "RBC raised its price target but kept a neutral Sector Perform rating. This is a minor change, and the stock is down 3.1% today.",
+  "why": "AI: RBC raised its price target but kept a neutral Sector Perform rating. This is a minor change, and the stock is down 3.1% today."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "SPOT",
+  "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "This is a third-party ad-tool integration with Spotify and is not material to Spotify's revenue.",
+  "why": "AI: This is a third-party ad-tool integration with Spotify and is not material to Spotify's revenue."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "SPOT",
+  "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "beehiiv's publishing feature is a minor third-party product launch and is not material for Spotify.",
+  "why": "AI: beehiiv's publishing feature is a minor third-party product launch and is not material for Spotify."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "SAN",
+  "headline": "Santander Climate Fund Co-Leads \u20ac25 Million Series A for QphoX",
+  "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Co-leading a small \u20ac25M startup round is immaterial for a bank the size of Santander.",
+  "why": "AI: Co-leading a small \u20ac25M startup round is immaterial for a bank the size of Santander."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "NYAX",
+  "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The partnership extends Nayax into the small Hungarian market, which is too minor to move the stock meaningfully.",
+  "why": "AI: The partnership extends Nayax into the small Hungarian market, which is too minor to move the stock meaningfully."
+ },
+ {
+  "t": "2026-12-16T15:58:08+00:00",
+  "symbol": "NVS",
+  "headline": "Citi Analysts Project Growth for Novartis in 2027",
+  "url": "https://www.moomoo.com/news/post/1007764009/novartis-s-long-term-outlook-is-improving-market-talk",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a general Citi outlook for 2027 with no rating change or new company event.",
+  "why": "AI: This is a general Citi outlook for 2027 with no rating change or new company event."
  }
 ]
