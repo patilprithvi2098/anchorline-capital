@@ -12,8 +12,8 @@ DEFAULTS = {
     "max_position_pct": 10.0,  # hard cap on any one stock
     "min_cash_pct": 25.0,      # never invest below this much cash
     "max_positions": 12,
-    "max_new_buys": 6,         # per trading day
-    "hold_days": 1,            # sell on this trading day after the buy (0 = same day)
+    "max_new_buys": 7,         # per trading day
+    "hold_days": 0,            # sell on this trading day after the buy (0 = same day)
     "min_confidence": 60,
     "blocked_sectors": [],
     "blocked_symbols": [],
@@ -34,10 +34,14 @@ BOUNDS = {
 }
 
 SELL_AT = time(15, 15)  # ET; leaves 45 minutes for a late scheduler run before the close
+SAME_DAY_LAST_BUY = time(13, 30)  # ET; a same-day trade is held at least ~1h45m before the 3:15 pm sell
 
 
-def buy_window(now_et, open_et, close_et):
-    """Buy only from 5 minutes after the open to 45 minutes before the close."""
+def buy_window(now_et, open_et, close_et, hold_days=1):
+    """Buy from 5 minutes after the open to 45 minutes before the close;
+    with same-day exits, stop at 1:30 pm New York time."""
+    if hold_days == 0 and now_et.time() > SAME_DAY_LAST_BUY:
+        return False
     return (now_et - open_et).total_seconds() >= 300 and (close_et - now_et).total_seconds() >= 2700
 
 

@@ -43,7 +43,8 @@ class Gate(unittest.TestCase):
         self.assertFalse(g(cfg={"buys_paused_reason": "asked Karthik"})[0])
 
     def test_counts_and_duplicates(self):
-        self.assertFalse(g(buys=6)[0])
+        self.assertFalse(g(buys=7)[0])
+        self.assertTrue(g(buys=6)[0])
         self.assertFalse(g(held=[f"S{i}" for i in range(12)])[0])
         self.assertFalse(g(held=["ABC"])[0])
         self.assertFalse(g(bought=["ABC"])[0])
@@ -67,6 +68,9 @@ class Timing(unittest.TestCase):
         self.assertFalse(r.buy_window(datetime(2026, 12, 16, 9, 33, tzinfo=ET), o, c))
         self.assertTrue(r.buy_window(datetime(2026, 12, 16, 9, 35, tzinfo=ET), o, c))
         self.assertFalse(r.buy_window(datetime(2026, 12, 16, 15, 20, tzinfo=ET), o, c))
+        self.assertTrue(r.buy_window(datetime(2026, 12, 16, 13, 30, tzinfo=ET), o, c, 0))
+        self.assertFalse(r.buy_window(datetime(2026, 12, 16, 13, 31, tzinfo=ET), o, c, 0))
+        self.assertTrue(r.buy_window(datetime(2026, 12, 16, 13, 31, tzinfo=ET), o, c, 1))
 
     def test_sell(self):
         days = [date(2026, 12, d) for d in (16, 17, 18, 21)]

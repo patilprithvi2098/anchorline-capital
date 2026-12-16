@@ -154,9 +154,9 @@ class RuleChange(BaseModel):
 
 SCORE_PROMPT = """You are the news analyst for Anchorline Capital's practice-money (paper) trading pilot.
 Each item below is a news story with the stock(s) it names, the stock's latest price and its move today.
-For every (item, symbol) pair decide BUY or SKIP. We only buy (no short selling) and sell by the close of the
-next trading day, so BUY only when the story is a specific, new, company-level event that should push the
-price UP over the next 1-2 trading days by more than the S&P 500. Good events: earnings beat or raised guidance,
+For every (item, symbol) pair decide BUY or SKIP. We only buy (no short selling) and sell at 3:15 pm New York
+time the same day, so BUY only when the story is a specific, new, company-level event that should push the
+price UP over the next few hours by more than the S&P 500. Good events: earnings beat or raised guidance,
 regulatory approval, large new contract, takeover offer for the company, big buyback, major upgrade.
 SKIP: roundups, opinion, previews, stories naming many companies, vague or old news, macro news, bad news,
 ETFs and funds, and stocks already up more than 8% today (the move is likely priced in).
@@ -508,7 +508,7 @@ def run():
             manage_positions(st, trades, positions, acct, now, tdays, total_chg)
             o, c = (datetime.fromisoformat(clock[k]).astimezone(ET) for k in ("next_open", "next_close"))
             o = now.replace(hour=9, minute=30, second=0, microsecond=0) if o.date() != now.date() or o > now else o
-            if rules.buy_window(now, o, c):
+            if rules.buy_window(now, o, c, st["cfg"]["hold_days"]):
                 news_and_buys(st, trades, skipped, positions, acct, now, day_chg, total_chg)
         if now.weekday() < 5 and now.time() >= time(8, 30) and st.get("last_report_date") != now.date().isoformat():
             st["last_report_date"] = now.date().isoformat()

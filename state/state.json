@@ -7,8 +7,8 @@
   "max_position_pct": 10.0,
   "min_cash_pct": 25.0,
   "max_positions": 12,
-  "max_new_buys": 6,
-  "hold_days": 1,
+  "max_new_buys": 7,
+  "hold_days": 0,
   "min_confidence": 60,
   "blocked_sectors": [],
   "blocked_symbols": [],
@@ -69,6 +69,11 @@
    "t": "2026-12-16T10:14:07+00:00",
    "kind": "email",
    "text": "Email from pg27.mesaschool.co ignored: only Karthik's verified address can change rules."
+  },
+  {
+   "t": "2026-12-16T10:40:00+00:00",
+   "kind": "config",
+   "text": "Before the first trade: exits moved to the same day (buy until 1:30 pm, sell at 3:15 pm New York time); new buys per day 6 \u2192 7."
   }
  ],
  "buys": {},
