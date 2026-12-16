@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T16:59:12+00:00",
+ "generated": "2026-12-16T17:03:55+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-16T16:59:11+00:00",
-  "last_run": "2026-12-16T16:59:08+00:00",
+  "last_success": "2026-12-16T17:03:55+00:00",
+  "last_run": "2026-12-16T17:03:45+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.0,
-  "spy_pct": 0.397,
+  "spy_pct": 0.441,
   "day_pct": 0.0,
-  "spy_now": 692.16,
+  "spy_now": 692.55,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 70,
+ "skipped_total": 78,
  "history": [],
  "spy": [
   {
@@ -78,7 +78,11 @@
   },
   {
    "t": "2026-12-16T16:45:00Z",
-   "pct": 0.357
+   "pct": 0.392
+  },
+  {
+   "t": "2026-12-16T17:00:00Z",
+   "pct": 0.418
   }
  ],
  "positions": [],
@@ -783,11 +787,91 @@
    "confidence": 10,
    "ai_view": "A promotional roadshow is not a material event, and the ticker is likely a mismatch.",
    "why": "AI: A promotional roadshow is not a material event, and the ticker is likely a mismatch."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "VVVV",
+   "headline": "vVARDIS Reaches Milestone of Treating More Than 5 Million Teeth in the U.S.",
+   "url": "https://www.marketscreener.com/news/vvardis-says-it-has-reached-a-milestone-of-treating-more-than-5-million-teeth-in-the-us-ce7850dcd88bf222",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Usage milestone announcement, not a material new financial event.",
+   "why": "AI: Usage milestone announcement, not a material new financial event."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "FR",
+   "headline": "Valeo Developing Cooling Solutions for Data Centers",
+   "url": "https://www.milanofinanza.it/news/azioni-europee-ecco-chi-spendera-di-piu-in-investimenti-acquisizioni-dividendi-e-buyback-nel-2027-l-analisi-202612161141212816",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Vague strategic focus on data center cooling; no contract or numbers. Ticker mapping to Valeo is also questionable.",
+   "why": "AI: Vague strategic focus on data center cooling; no contract or numbers. Ticker mapping to Valeo is also questionable."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "GLE",
+   "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Analysts Comment on Canadian Dollar Outlook",
+   "url": "https://www.marketscreener.com/news/canadian-dollar-could-recover-as-canada-s-economy-adapts-to-us-tariffs-socgen-says-ce7850dcd989f626",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Macro currency commentary, not company news.",
+   "why": "AI: Macro currency commentary, not company news."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "GLE",
+   "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Lists New Cyber & AI Benchmark on SeDeX",
+   "url": "https://www.milanofinanza.it/investimenti-trading/da-socgen-un-benchmark-su-cyber-ai-security-202612161516575640",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine structured product listing; immaterial.",
+   "why": "AI: Routine structured product listing; immaterial."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "ONON",
+   "headline": "On Holding AG Announces Joint Development Project with Spinnova",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422689/0/en/spinnova-and-on-explore-the-use-of-textile-waste-based-fibers-in-future-products.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Small exploratory materials project; not material to earnings.",
+   "why": "AI: Small exploratory materials project; not material to earnings."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "FMS",
+   "headline": "Fresenius Medical Care AG Receives Voting Rights Notification from BlackRock, Inc.",
+   "url": "https://www.eqs-news.com/news/voting-rights/blackrock-inc-wilmington-delaware-united-states-of-america-usa/78f922b9-f9a9-463c-a4f3-03d53dd4ea7e_en",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine shareholding disclosure.",
+   "why": "AI: Routine shareholding disclosure."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "SRAD",
+   "headline": "Sportradar Completes Sale of Atrium Sports to Teamworks Innovations",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/sportradar-aktie-gewinnt-konzern-schliesst-verkauf-von-atrium-sports-ab-1036844057",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Completion of a previously announced small divestiture; old news.",
+   "why": "AI: Completion of a previously announced small divestiture; old news."
+  },
+  {
+   "t": "2026-12-16T17:03:47+00:00",
+   "symbol": "PHG",
+   "headline": "Philips Avent Launches New Warming Wearable Breast Pump in U.S. and Canada",
+   "url": "https://www.prnewswire.com/news-releases/philips-avent-launches-its-first-ever-fully-hands-free-wearable-warming-electric-breast-pump-to-the-us-and-canada-designed-with-moms-in-mind-emphasizing-comfort-and-freedom-302969383.html",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Minor consumer product launch, immaterial to a large company.",
+   "why": "AI: Minor consumer product launch, immaterial to a large company."
   }
  ],
  "trust": {},
  "costs": {
-  "2026-12-16": 0.1739
+  "2026-12-16": 0.1946
  },
  "events": [
   {
