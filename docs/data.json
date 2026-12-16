@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T16:03:04+00:00",
+ "generated": "2026-12-16T16:07:42+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-16T16:03:04+00:00",
-  "last_run": "2026-12-16T16:02:48+00:00",
+  "last_success": "2026-12-16T16:07:42+00:00",
+  "last_run": "2026-12-16T16:07:37+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.0,
-  "spy_pct": -0.015,
+  "spy_pct": -0.037,
   "day_pct": 0.0,
-  "spy_now": 689.64,
+  "spy_now": 688.995,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 57,
+ "skipped_total": 58,
  "history": [],
  "spy": [
   {
@@ -66,7 +66,7 @@
   },
   {
    "t": "2026-12-16T16:00:00Z",
-   "pct": 0.022
+   "pct": -0.039
   }
  ],
  "positions": [],
@@ -641,11 +641,21 @@
    "confidence": 5,
    "ai_view": "Rebuttal in an ongoing dispute; no resolution.",
    "why": "AI: Rebuttal in an ongoing dispute; no resolution."
+  },
+  {
+   "t": "2026-12-16T16:07:39+00:00",
+   "symbol": "CAH",
+   "headline": "Baird Adjusts Price Target on Cardinal Health to $306 From $305",
+   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-cardinal-health-to-306-from-305-ce7850dcd88cf620",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Baird raised its Cardinal Health price target by only $1, from $305 to $306, with no rating change. That is too small to move the stock.",
+   "why": "AI: Baird raised its Cardinal Health price target by only $1, from $305 to $306, with no rating change. That is too small to move the stock."
   }
  ],
  "trust": {},
  "costs": {
-  "2026-12-16": 0.1339
+  "2026-12-16": 0.1406
  },
  "events": [
   {
