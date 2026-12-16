@@ -788,5 +788,65 @@
   "confidence": 10,
   "ai_view": "Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip.",
   "why": "AI: Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip."
+ },
+ {
+  "t": "2026-12-16T17:36:29+00:00",
+  "symbol": "BRSL",
+  "headline": "Brightstar Lottery Insider Purchases $3.94 Million in Company Shares",
+  "url": "https://www.marketscreener.com/news/brightstar-lottery-insider-bought-shares-worth-3-943-800-according-to-a-recent-sec-filing-ce7850dfd08ff425",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "An insider bought $3.94M of shares, a mildly positive signal. The stock is already up 3.2%, and insider buys rarely drive strong same-day gains.",
+  "why": "AI: An insider bought $3.94M of shares, a mildly positive signal. The stock is already up 3.2%, and insider buys rarely drive strong same-day gains."
+ },
+ {
+  "t": "2026-12-16T17:36:29+00:00",
+  "symbol": "CLVT",
+  "headline": "Clarivate Releases Annual 'Drugs to Watch' Report Identifying Potential Blockbuster Therapies",
+  "url": "https://www.finanzen.net/nachrichten/alle/clarivate_analytics?intpagenr=5",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "An annual industry report about other companies' drugs is not a material event for Clarivate.",
+  "why": "AI: An annual industry report about other companies' drugs is not a material event for Clarivate."
+ },
+ {
+  "t": "2026-12-16T17:36:29+00:00",
+  "symbol": "FAN",
+  "headline": "Barclays Reaffirms Buy Rating for Volution Group plc",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/volution-group-plc-barclays-bekraeftigt-seine-kaufempfehlung-ce7850dcd888f726",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Barclays reiterated an existing Buy rating, which is not new information. The ticker also appears to be mismatched with an ETF.",
+  "why": "AI: Barclays reiterated an existing Buy rating, which is not new information. The ticker also appears to be mismatched with an ETF."
+ },
+ {
+  "t": "2026-12-16T17:36:29+00:00",
+  "symbol": "IPO",
+  "headline": "IP Group Provides Update on Anti-Obesity Drug Royalty Portfolio",
+  "url": "https://www.voxmarkets.com/articles/equity-development-ip-group-a-deep-dive-into-obesity-drug-royalties-from-pfizer",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "This is a vague update on a royalty portfolio with no specific new deal or payment. The ticker likely refers to an ETF rather than IP Group.",
+  "why": "AI: This is a vague update on a royalty portfolio with no specific new deal or payment. The ticker likely refers to an ETF rather than IP Group."
+ },
+ {
+  "t": "2026-12-16T17:36:29+00:00",
+  "symbol": "CSHR",
+  "headline": "CoinShares Insider Executes Stock Sale",
+  "url": "https://www.marketscreener.com/news/coinshares-insider-sold-shares-worth-545-657-according-to-a-recent-sec-filing-ce7850dfde8ef125",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "An insider sold about $546K of stock. That is mildly negative, not a catalyst.",
+  "why": "AI: An insider sold about $546K of stock. That is mildly negative, not a catalyst."
+ },
+ {
+  "t": "2026-12-16T17:36:29+00:00",
+  "symbol": "TEL",
+  "headline": "Barclays Downgrades TE Connectivity to Equalweight",
+  "url": "https://www.marketscreener.com/news/barclays-downgrades-te-connectivity-to-equalweight-price-target-is-242-ce7850dcda8bfe22",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal.",
+  "why": "AI: Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal."
  }
 ]

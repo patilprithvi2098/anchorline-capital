@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T17:31:54+00:00",
+ "generated": "2026-12-16T17:36:36+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-16T17:31:54+00:00",
-  "last_run": "2026-12-16T17:31:52+00:00",
+  "last_success": "2026-12-16T17:36:36+00:00",
+  "last_run": "2026-12-16T17:36:27+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.0,
-  "spy_pct": 0.366,
+  "spy_pct": 0.403,
   "day_pct": 0.0,
-  "spy_now": 692.04,
+  "spy_now": 692.57,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 79,
+ "skipped_total": 85,
  "history": [],
  "spy": [
   {
@@ -90,62 +90,12 @@
   },
   {
    "t": "2026-12-16T17:30:00Z",
-   "pct": 0.407
+   "pct": 0.403
   }
  ],
  "positions": [],
  "trades": [],
  "skipped": [
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "MS",
-   "headline": "Morgan Stanley Involved in AS Watson Group IPO Preparations",
-   "url": "https://themalaysianreserve.com/2026/12/16/ck-hutchisons-as-watson-said-to-be-planning-ipo-filings-by-year-end/",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine advisory work on an IPO; not material to Morgan Stanley's price.",
-   "why": "AI: Routine advisory work on an IPO; not material to Morgan Stanley's price."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "MS",
-   "headline": "Morgan Stanley & Co. LLC Serves as Financial Advisor in Reservoir Media Acquisition",
-   "url": "https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Advising on a $1.2B deal is routine and immaterial for MS.",
-   "why": "AI: Advising on a $1.2B deal is routine and immaterial for MS."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "LMT",
-   "headline": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lockheed-martin-to-696-from-835-keeps-overweight-rating-ce7850dcd888f323",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Price target cut from $835 to $696 is negative news.",
-   "why": "AI: Price target cut from $835 to $696 is negative news."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "TPG",
-   "headline": "TPG Co-Leads $4 Billion Funding Round for Databricks",
-   "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Co-leading a Databricks funding round is routine investing activity, not a material catalyst.",
-   "why": "AI: Co-leading a Databricks funding round is routine investing activity, not a material catalyst."
-  },
-  {
-   "t": "2026-12-16T14:43:18+00:00",
-   "symbol": "TPG",
-   "headline": "TPG Participates in Funding Round for Ramp",
-   "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Participation in a Ramp round is minor.",
-   "why": "AI: Participation in a Ramp round is minor."
-  },
   {
    "t": "2026-12-16T14:43:18+00:00",
    "symbol": "TROW",
@@ -885,11 +835,71 @@
    "confidence": 10,
    "ai_view": "Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip.",
    "why": "AI: Stellantis reportedly delayed supplier payments into 2027, a sign of financial strain. This is bad news, not a catalyst for a rise, so we skip."
+  },
+  {
+   "t": "2026-12-16T17:36:29+00:00",
+   "symbol": "BRSL",
+   "headline": "Brightstar Lottery Insider Purchases $3.94 Million in Company Shares",
+   "url": "https://www.marketscreener.com/news/brightstar-lottery-insider-bought-shares-worth-3-943-800-according-to-a-recent-sec-filing-ce7850dfd08ff425",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "An insider bought $3.94M of shares, a mildly positive signal. The stock is already up 3.2%, and insider buys rarely drive strong same-day gains.",
+   "why": "AI: An insider bought $3.94M of shares, a mildly positive signal. The stock is already up 3.2%, and insider buys rarely drive strong same-day gains."
+  },
+  {
+   "t": "2026-12-16T17:36:29+00:00",
+   "symbol": "CLVT",
+   "headline": "Clarivate Releases Annual 'Drugs to Watch' Report Identifying Potential Blockbuster Therapies",
+   "url": "https://www.finanzen.net/nachrichten/alle/clarivate_analytics?intpagenr=5",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "An annual industry report about other companies' drugs is not a material event for Clarivate.",
+   "why": "AI: An annual industry report about other companies' drugs is not a material event for Clarivate."
+  },
+  {
+   "t": "2026-12-16T17:36:29+00:00",
+   "symbol": "FAN",
+   "headline": "Barclays Reaffirms Buy Rating for Volution Group plc",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/volution-group-plc-barclays-bekraeftigt-seine-kaufempfehlung-ce7850dcd888f726",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Barclays reiterated an existing Buy rating, which is not new information. The ticker also appears to be mismatched with an ETF.",
+   "why": "AI: Barclays reiterated an existing Buy rating, which is not new information. The ticker also appears to be mismatched with an ETF."
+  },
+  {
+   "t": "2026-12-16T17:36:29+00:00",
+   "symbol": "IPO",
+   "headline": "IP Group Provides Update on Anti-Obesity Drug Royalty Portfolio",
+   "url": "https://www.voxmarkets.com/articles/equity-development-ip-group-a-deep-dive-into-obesity-drug-royalties-from-pfizer",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "This is a vague update on a royalty portfolio with no specific new deal or payment. The ticker likely refers to an ETF rather than IP Group.",
+   "why": "AI: This is a vague update on a royalty portfolio with no specific new deal or payment. The ticker likely refers to an ETF rather than IP Group."
+  },
+  {
+   "t": "2026-12-16T17:36:29+00:00",
+   "symbol": "CSHR",
+   "headline": "CoinShares Insider Executes Stock Sale",
+   "url": "https://www.marketscreener.com/news/coinshares-insider-sold-shares-worth-545-657-according-to-a-recent-sec-filing-ce7850dfde8ef125",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "An insider sold about $546K of stock. That is mildly negative, not a catalyst.",
+   "why": "AI: An insider sold about $546K of stock. That is mildly negative, not a catalyst."
+  },
+  {
+   "t": "2026-12-16T17:36:29+00:00",
+   "symbol": "TEL",
+   "headline": "Barclays Downgrades TE Connectivity to Equalweight",
+   "url": "https://www.marketscreener.com/news/barclays-downgrades-te-connectivity-to-equalweight-price-target-is-242-ce7850dcda8bfe22",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal.",
+   "why": "AI: Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal."
   }
  ],
  "trust": {},
  "costs": {
-  "2026-12-16": 0.2016
+  "2026-12-16": 0.2206
  },
  "events": [
   {
