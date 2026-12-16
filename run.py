@@ -394,6 +394,7 @@ def news_and_buys(st, trades, skipped, positions, acct, now, day_chg, total_chg)
         bought.append(k.symbol)
         acct["cash"] -= qty * c["price"]
         event(st, "buy", f"Buy {qty} {k.symbol} (~{qty * c['price'] / acct['equity']:.1%}): {k.reason}")
+    st["skipped_total"] = st.get("skipped_total", 0) + sum(1 for x in skipped if x["t"] == iso(now_utc))
     del skipped[:-400]
 
 
@@ -464,11 +465,13 @@ def build_data(st, trades, skipped, acct, positions, spy_chg):
             "limits": {k: st["cfg"][k] for k in rules.DEFAULTS},
             "account": {"equity": acct["equity"], "cash": acct["cash"], "start_equity": st["start_equity"], "start_date": start,
                         "total_pct": round((acct["equity"] / st["start_equity"] - 1) * 100, 3), "spy_pct": None if spy_chg is None else round(spy_chg * 100, 3),
-                        "day_pct": round((acct["equity"] / acct["last_equity"] - 1) * 100, 3)},
+                        "day_pct": round((acct["equity"] / acct["last_equity"] - 1) * 100, 3),
+                        "spy_now": spy_price(), "spy_start": st.get("spy_start")},
+            "contact": os.environ.get("GMAIL_ADDRESS", ""), "skipped_total": st.get("skipped_total", len(skipped)),
             "history": eq, "spy": spy, "positions": pos,
             "trades": [{k: t.get(k) for k in ("id", "symbol", "headline", "url", "source", "news_time", "event_type", "sector", "confidence", "reason",
                                                "opened_at", "filled_at", "qty", "entry_price", "size_pct", "planned_exit", "status", "closed_at",
-                                               "exit_price", "exit_reason", "pnl", "ret_pct", "spy_ret_pct", "beat_spy")} for t in trades if t["status"] != "not filled"],
+                                               "exit_price", "exit_reason", "pnl", "ret_pct", "spy_ret_pct", "beat_spy", "spy_entry")} for t in trades if t["status"] != "not filled"],
             "skipped": skipped[-80:], "trust": st["trust"], "costs": st["costs"],
             "events": [e for e in st["events"] if e["kind"] in ("rule", "alert", "email", "report", "cost")][-40:]}
     save("data.json", data, DOCS)
