@@ -340,18 +340,34 @@ def news_and_buys(st, trades, skipped, positions, acct, now, day_chg, total_chg)
         event(st, "cost", f"Daily AI limit ${cfg['daily_ai_cap_usd']:.2f} reached: no more news scoring today.")
         return
     now_utc = datetime.now(UTC)
-    since = max(datetime.fromisoformat(st["news_cursor"]) if st.get("news_cursor") else now_utc - timedelta(minutes=45),
-                now_utc - timedelta(minutes=60))
-    j = api("GET", f"{DATA}/v1beta1/news", params={"start": since.isoformat().replace("+00:00", "Z"), "limit": 50, "sort": "desc"})
-    st["news_cursor"] = iso(now_utc)
-    news = [n for n in j.get("news", []) if n["id"] not in st["seen_news"]]
-    st["seen_news"] = (st["seen_news"] + [n["id"] for n in news])[-1000:]
+    cursor = datetime.fromisoformat(st["news_cursor"]) if st.get("news_cursor") else None
+    first = not cursor or cursor.astimezone(ET).date().isoformat() != today  # first pass of the day
+    if first:  # everything since the last market close, so overnight and pre-market news is not missed
+        prev = max(d["date"] for d in api("GET", f"{TRADE}/v2/calendar", params={
+            "start": (now.date() - timedelta(days=10)).isoformat(), "end": today}) if d["date"] < today)
+        since = datetime.combine(date.fromisoformat(prev), time(16, 0), tzinfo=ET).astimezone(UTC)
+    else:
+        since = max(cursor, now_utc - timedelta(minutes=60))
+    items, token = [], None
+    for _ in range(12 if first else 1):
+        params = {"start": since.isoformat().replace("+00:00", "Z"), "limit": 50, "sort": "desc"}
+        j = api("GET", f"{DATA}/v1beta1/news", params=dict(params, page_token=token) if token else params)
+        items += j.get("news", [])
+        token = j.get("next_page_token")
+        if not token:
+            break
+    news = [n for n in items if n["id"] not in st["seen_news"]]
+    seen = [n["id"] for n in news]
+
+    def done():  # only once the stories have been scored, so a failed pass is read again
+        st["news_cursor"] = iso(now_utc)
+        st["seen_news"] = (st["seen_news"] + seen)[-1000:]
+
     news = [dict(n, symbols=[s for s in n["symbols"] if SYMBOL.match(s)]) for n in news]
-    news = [n for n in news if 1 <= len(n["symbols"]) <= 3][:30]
+    # shortcut: the newest 150 on the first pass (30 after), to stay within the daily AI cap
+    news = [n for n in news if 1 <= len(n["symbols"]) <= 3][:150 if first else 30]
     syms = {s for n in news for s in n["symbols"] if tradable(st, s)}
-    if not syms:
-        return
-    snap = snapshots(syms)
+    snap = snapshots(syms) if syms else {}
     lines, by_id = [], {}
     for n in news:
         ss = [s for s in n["symbols"] if s in snap]
@@ -361,13 +377,19 @@ def news_and_buys(st, trades, skipped, positions, acct, now, day_chg, total_chg)
         quotes = ", ".join(f"{s} ${snap[s]['price']:.2f} ({snap[s]['chg']:+.1f}% today)" if snap[s]["chg"] is not None else f"{s} ${snap[s]['price']:.2f}" for s in ss)
         lines.append(f"[{n['id']}] {n['created_at']} source={n['source']} stocks: {quotes}\n{n['headline']}\n{re.sub(r'<[^>]+>', ' ', n.get('summary') or '')[:500]}")
     if not lines:
+        done()
         return
-    picks = claude(st, SCORE_PROMPT.format(sectors=", ".join(cfg["blocked_sectors"]) or "none",
-                                           symbols=", ".join(cfg["blocked_symbols"]) or "none"),
-                   "\n\n".join(lines), Picks)
+    system = SCORE_PROMPT.format(sectors=", ".join(cfg["blocked_sectors"]) or "none",
+                                 symbols=", ".join(cfg["blocked_symbols"]) or "none")
+    picks = []
+    for a in range(0, len(lines), 30):
+        if st["costs"].get(today, 0) >= cfg["daily_ai_cap_usd"]:
+            break
+        picks += claude(st, system, "\n\n".join(lines[a:a + 30]), Picks).items
+    done()
     held = [p["symbol"] for p in positions]
     bought = st["buys"].setdefault(today, [])
-    for k in picks.items:
+    for k in sorted(picks, key=lambda k: -k.confidence):  # strongest first gets the daily slots
         n = by_id.get(k.news_id)
         if not n or k.symbol not in snap or k.symbol not in n["symbols"]:
             continue

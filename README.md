@@ -13,7 +13,7 @@ GitHub Actions starts `run.py` every 10 minutes. While the market is open, it ru
 2. **Fills**: buy and sale prices are recorded, along with the S&P 500 (SPY) price at the same moments.
 3. **Email**: only an email from Karthik's address that Gmail confirms was signed or sent by `pg27.mesaschool.co` can change rules. Claude turns it into settings, code keeps them inside safe bounds, and the system replies to confirm. If an email is unclear, the system pauses buying and asks Karthik a question. Every other email is logged and ignored.
 4. **Sells**: every position is sold at 3:15 pm New York time on the day it was bought (Karthik can set a longer hold, never past day 3). News moves prices within hours, so we take the move the same day. Positions over the per-stock cap are trimmed.
-5. **News**: from 5 minutes after the open to 1:30 pm New York time, new Alpaca news stories go to Claude in one batch. For each story, Claude says buy or skip and gives a reason a reviewer can check against the link.
+5. **News**: from 5 minutes after the open to 1:30 pm New York time, new Alpaca news stories go to Claude in batches. The first pass of each day reads everything since the previous market close (newest 150 stories). For each story, Claude says buy or skip and gives a reason a reviewer can check against the link.
 6. **Risk gate** (`rules.py`, plain code with no AI): decides every buy. Every skipped story is logged with the reason it was skipped.
 7. **Buy**: a market order whose ID comes from the news story, so the same story can never buy twice.
 8. **Save and publish**: records go to `state/`, and the dashboard data goes to `docs/data.json`.

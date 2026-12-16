@@ -52,5 +52,27 @@ class Reliability(unittest.TestCase):
         self.assertNotIn("last_report_date", st)
 
 
+
+class FirstPassNews(unittest.TestCase):
+    def test_reads_since_previous_close_and_retries_after_failure(self):
+        calls, st = [], {"cfg": dict(run.rules.DEFAULTS), "costs": {}, "seen_news": [], "buys": {}, "events": [], "trust": {},
+                         "news_cursor": "2026-12-16T18:00:00+00:00"}
+
+        def api(method, url, **kw):
+            if url.endswith("/calendar"):
+                return [{"date": "2026-12-16"}, {"date": "2026-12-17"}]
+            calls.append(kw["params"])
+            return {"news": [{"id": 1, "symbols": ["AAPL"], "created_at": "x", "source": "s", "headline": "h", "url": "u"}]}
+
+        now = datetime(2026, 12, 17, 9, 40, tzinfo=run.ET)
+        with mock.patch.multiple(run, api=api, tradable=lambda st, s: True, snapshots=lambda s: {"AAPL": {"price": 1.0, "chg": 0}},
+                                 claude=mock.Mock(side_effect=RuntimeError("AI down"))):
+            with self.assertRaises(RuntimeError):
+                run.news_and_buys(st, [], [], [], {}, now, 0, 0)
+        self.assertEqual(calls[0]["start"], "2026-12-16T21:00:00Z")  # 4 pm New York the day before
+        self.assertEqual(st["seen_news"], [])
+        self.assertEqual(st["news_cursor"], "2026-12-16T18:00:00+00:00")
+
+
 if __name__ == "__main__":
     unittest.main()
