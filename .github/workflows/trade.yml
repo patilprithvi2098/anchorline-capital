@@ -32,7 +32,7 @@ jobs:
           git config user.email "anchorline-bot@users.noreply.github.com"
           for i in 1 2 3 4 5 6 7 8 9 10; do
             code=0; python run.py || code=$?
-            git add state docs/data.json
+            git add -A state docs
             if ! git diff --cached --quiet; then
               git commit -qm "run $(date -u +%H:%M) UTC"
               git pull -q --rebase -X theirs && git push -q || echo "push failed, will retry next pass"

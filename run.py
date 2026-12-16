@@ -444,10 +444,13 @@ def status(st):
 # ---------- dashboard data ----------
 def build_data(st, trades, skipped, acct, positions, spy_chg):
     start = st["start_date"]
-    hist = api("GET", f"{TRADE}/v2/account/portfolio/history", params={"period": "1M", "timeframe": "1H", "intraday_reporting": "market_hours"})
+    try:  # 15-minute points over the last week (Alpaca allows intraday steps up to 30 days)
+        hist = api("GET", f"{TRADE}/v2/account/portfolio/history", params={"period": "1W", "timeframe": "15Min"})
+    except RuntimeError:
+        hist = {"timestamp": [], "equity": []}
     eq = [{"t": datetime.fromtimestamp(ts, UTC).isoformat(), "pct": round((e / st["start_equity"] - 1) * 100, 3)}
           for ts, e in zip(hist["timestamp"], hist["equity"]) if e and datetime.fromtimestamp(ts, ET).date().isoformat() >= start]
-    bars = api("GET", f"{DATA}/v2/stocks/SPY/bars", params={"timeframe": "1Hour", "start": start, "feed": "iex", "limit": 1000}).get("bars") or []
+    bars = api("GET", f"{DATA}/v2/stocks/SPY/bars", params={"timeframe": "15Min", "start": start, "feed": "iex", "limit": 1000}).get("bars") or []
     spy = [{"t": b["t"], "pct": round((b["c"] / st["spy_start"] - 1) * 100, 3)} for b in bars] if st.get("spy_start") else []
     pos = []
     for p in positions:
