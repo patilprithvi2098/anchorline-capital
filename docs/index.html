@@ -257,7 +257,9 @@ document.addEventListener('click', e => {
 document.addEventListener('toggle', e => { if (e.target.id==='why') document.querySelectorAll('[data-race]').forEach(drawRace); },true);
 let lastW = innerWidth;
 addEventListener('resize', () => { if (innerWidth!==lastW) { lastW = innerWidth; render(); } });
-const get = () => fetch('data.json?'+Date.now()).then(r => r.json()).then(d => { load(d); render(); })
+// the Vercel copy reads the records the trading run publishes on GitHub
+const DATA = location.hostname.endsWith('.vercel.app') ? 'https://patilprithvi2098.github.io/anchorline-capital/data.json' : 'data.json';
+const get = () => fetch(DATA+'?'+Date.now()).then(r => r.json()).then(d => { load(d); render(); })
  .catch(() => { if (!D) document.getElementById('app').innerHTML = '<p style="padding:40px">The latest records could not be loaded. Try again in a minute.</p>'; });
 get(); setInterval(get, 120000); document.fonts.ready.then(plots);
 })();
