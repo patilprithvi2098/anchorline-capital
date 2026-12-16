@@ -10,12 +10,7 @@
 | Paper key pair | Through the school's form only, never by email or chat | See step 1 below |
 
 ## Before you submit
-1. **Make a new paper key pair.** Part of the old secret was printed in a local log.
-   - In Alpaca, go to Paper Trading, then API Keys, and click Regenerate.
-   - In Terminal, in the project folder, run these two commands. Each one asks for its value:
-     `gh secret set ALPACA_KEY_ID` and `gh secret set ALPACA_SECRET_KEY`
-   - Put the same new values in `.env`.
-   - Submit the new pair through the school's form.
+1. **Submit the new paper key pair** (made on 16 Dec; already in GitHub secrets and `.env`) through the school's form.
 2. Open the live link in a private window and click Karthik, Family and Mr Anand.
 3. After 8:00 pm IST, check that a trade appears in Alpaca and on the dashboard.
 4. Ask the school to confirm the test window dates: 14–18 or 17–21 Dec.
