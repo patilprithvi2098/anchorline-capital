@@ -2398,5 +2398,15 @@
   "confidence": 10,
   "ai_view": "Economist comment on Bank of England policy is macro opinion, not a company event.",
   "why": "AI: Economist comment on Bank of England policy is macro opinion, not a company event."
+ },
+ {
+  "t": "2026-12-17T15:04:44+00:00",
+  "symbol": "HSBC",
+  "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
+  "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine daily filing of share repurchases made under HSBC's existing, already-announced buyback program. It contains no new information that should move the price.",
+  "why": "AI: This is a routine daily filing of share repurchases made under HSBC's existing, already-announced buyback program. It contains no new information that should move the price."
  }
 ]

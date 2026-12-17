@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T15:00:09+00:00",
+ "generated": "2026-12-17T15:04:47+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T15:00:09+00:00",
-  "last_run": "2026-12-17T15:00:02+00:00",
+  "last_success": "2026-12-17T15:04:46+00:00",
+  "last_run": "2026-12-17T15:04:42+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,18 +26,18 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 99925.32,
+  "equity": 99970.53,
   "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": -0.075,
-  "spy_pct": 3.059,
-  "day_pct": -0.075,
-  "spy_now": 710.51,
+  "total_pct": -0.029,
+  "spy_pct": 3.124,
+  "day_pct": -0.029,
+  "spy_now": 710.96,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 240,
+ "skipped_total": 241,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -276,15 +276,19 @@
   {
    "t": "2026-12-17T14:45:00Z",
    "pct": 3.116
+  },
+  {
+   "t": "2026-12-17T15:00:00Z",
+   "pct": 3.113
   }
  ],
  "positions": [
   {
    "symbol": "CTAS",
    "qty": 22.0,
-   "value": 4803.26,
-   "pct": 4.81,
-   "pl_pct": -1.53,
+   "value": 4848.47,
+   "pct": 4.85,
+   "pl_pct": -0.6,
    "planned_exit": "sell at 3:15 pm New York time today"
   }
  ],
@@ -318,16 +322,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "NWL",
-   "headline": "Newell Brands de M\u00e9xico Enters Two-Year Agreement with Fr8Tech",
-   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423611/0/en/freight-technologies-signs-two-year-fleet-rocket-enterprise-agreement-with-newell-brands-de-m%C3%A9xico.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Immaterial vendor agreement.",
-   "why": "AI: Immaterial vendor agreement."
-  },
   {
    "t": "2026-12-17T14:35:08+00:00",
    "symbol": "PEB",
@@ -1117,12 +1111,22 @@
    "confidence": 10,
    "ai_view": "Economist comment on Bank of England policy is macro opinion, not a company event.",
    "why": "AI: Economist comment on Bank of England policy is macro opinion, not a company event."
+  },
+  {
+   "t": "2026-12-17T15:04:44+00:00",
+   "symbol": "HSBC",
+   "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
+   "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine daily filing of share repurchases made under HSBC's existing, already-announced buyback program. It contains no new information that should move the price.",
+   "why": "AI: This is a routine daily filing of share repurchases made under HSBC's existing, already-announced buyback program. It contains no new information that should move the price."
   }
  ],
  "trust": {},
  "costs": {
   "2026-12-16": 0.2446,
-  "2026-12-17": 0.3227
+  "2026-12-17": 0.3296
  },
  "events": [
   {
