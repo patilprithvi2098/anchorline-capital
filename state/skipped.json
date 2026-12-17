@@ -2938,5 +2938,35 @@
   "confidence": 20,
   "ai_view": "This is a routine Form 8.3 holdings disclosure with no company event.",
   "why": "AI: This is a routine Form 8.3 holdings disclosure with no company event."
+ },
+ {
+  "t": "2026-12-17T18:06:14+00:00",
+  "symbol": "WTW",
+  "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+  "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Jefferies raised its price target from $401 to $436 and kept its existing buy rating. This is a routine target change, not a rating upgrade, so it is unlikely to move the stock much intraday.",
+  "why": "AI: Jefferies raised its price target from $401 to $436 and kept its existing buy rating. This is a routine target change, not a rating upgrade, so it is unlikely to move the stock much intraday."
+ },
+ {
+  "t": "2026-12-17T18:06:14+00:00",
+  "symbol": "PSO",
+  "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+  "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Pearson Ventures took part in a $35M Series B round for Kira. That is immaterial relative to Pearson's size and should not lift the stock.",
+  "why": "AI: Pearson Ventures took part in a $35M Series B round for Kira. That is immaterial relative to Pearson's size and should not lift the stock."
+ },
+ {
+  "t": "2026-12-17T18:06:14+00:00",
+  "symbol": "AAL",
+  "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about Grangex and Anglo American, not American Airlines (AAL). The ticker is a mismatch, so there is no relevant event.",
+  "why": "AI: The story is about Grangex and Anglo American, not American Airlines (AAL). The ticker is a mismatch, so there is no relevant event."
  }
 ]

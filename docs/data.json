@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T18:01:40+00:00",
+ "generated": "2026-12-17T18:06:18+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T18:01:40+00:00",
-  "last_run": "2026-12-17T18:01:38+00:00",
+  "last_success": "2026-12-17T18:06:18+00:00",
+  "last_run": "2026-12-17T18:06:13+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,18 +26,18 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 100052.26,
+  "equity": 100088.34,
   "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": 0.052,
-  "spy_pct": 3.992,
-  "day_pct": 0.052,
-  "spy_now": 716.93,
+  "total_pct": 0.088,
+  "spy_pct": 4.037,
+  "day_pct": 0.088,
+  "spy_now": 717.18,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 294,
+ "skipped_total": 297,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -375,16 +375,16 @@
   },
   {
    "t": "2026-12-17T18:00:00Z",
-   "pct": 3.971
+   "pct": 4.043
   }
  ],
  "positions": [
   {
    "symbol": "CTAS",
    "qty": 22.0,
-   "value": 4930.2,
-   "pct": 4.93,
-   "pl_pct": 1.07,
+   "value": 4966.28,
+   "pct": 4.96,
+   "pl_pct": 1.81,
    "planned_exit": "sell at 3:15 pm New York time today"
   }
  ],
@@ -418,36 +418,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "CBOE",
-   "headline": "WisdomTree Launches AI Infrastructure ETF on Cboe BZX Exchange",
-   "url": "https://www.fidelity.com/news/article/technology/202612170600BIZWIRE_USPR_____20261217_BW050164",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine ETF listing, immaterial.",
-   "why": "AI: Routine ETF listing, immaterial."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "MS",
-   "headline": "Morgan Stanley Infrastructure Partners Invests in Data Center Operator Colovore",
-   "url": "https://finviz.com/news/434796/morgan-stanley-infrastructure-partners-invests-in-us-data-center-owner-and-developer-colovore",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Small fund investment, immaterial to MS.",
-   "why": "AI: Small fund investment, immaterial to MS."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "CVS",
-   "headline": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures",
-   "url": "https://www.businesswire.com/newsroom/industry/health",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Small venture round, immaterial.",
-   "why": "AI: Small venture round, immaterial."
-  },
   {
    "t": "2026-12-17T14:35:08+00:00",
    "symbol": "GRMN",
@@ -1217,12 +1187,42 @@
    "confidence": 20,
    "ai_view": "This is a routine Form 8.3 holdings disclosure with no company event.",
    "why": "AI: This is a routine Form 8.3 holdings disclosure with no company event."
+  },
+  {
+   "t": "2026-12-17T18:06:14+00:00",
+   "symbol": "WTW",
+   "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+   "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Jefferies raised its price target from $401 to $436 and kept its existing buy rating. This is a routine target change, not a rating upgrade, so it is unlikely to move the stock much intraday.",
+   "why": "AI: Jefferies raised its price target from $401 to $436 and kept its existing buy rating. This is a routine target change, not a rating upgrade, so it is unlikely to move the stock much intraday."
+  },
+  {
+   "t": "2026-12-17T18:06:14+00:00",
+   "symbol": "PSO",
+   "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+   "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Pearson Ventures took part in a $35M Series B round for Kira. That is immaterial relative to Pearson's size and should not lift the stock.",
+   "why": "AI: Pearson Ventures took part in a $35M Series B round for Kira. That is immaterial relative to Pearson's size and should not lift the stock."
+  },
+  {
+   "t": "2026-12-17T18:06:14+00:00",
+   "symbol": "AAL",
+   "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The story is about Grangex and Anglo American, not American Airlines (AAL). The ticker is a mismatch, so there is no relevant event.",
+   "why": "AI: The story is about Grangex and Anglo American, not American Airlines (AAL). The ticker is a mismatch, so there is no relevant event."
   }
  ],
  "trust": {},
  "costs": {
   "2026-12-16": 0.2446,
-  "2026-12-17": 0.4767
+  "2026-12-17": 0.4892
  },
  "events": [
   {
