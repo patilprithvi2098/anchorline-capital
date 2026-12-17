@@ -2408,5 +2408,55 @@
   "confidence": 20,
   "ai_view": "This is a routine daily filing of share repurchases made under HSBC's existing, already-announced buyback program. It contains no new information that should move the price.",
   "why": "AI: This is a routine daily filing of share repurchases made under HSBC's existing, already-announced buyback program. It contains no new information that should move the price."
+ },
+ {
+  "t": "2026-12-17T15:32:43+00:00",
+  "symbol": "DRTS",
+  "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "This is an IDE clearance to start a small pilot study, not a product approval. That is an early-stage event with a limited near-term price impact.",
+  "why": "AI: This is an IDE clearance to start a small pilot study, not a product approval. That is an early-stage event with a limited near-term price impact."
+ },
+ {
+  "t": "2026-12-17T15:32:43+00:00",
+  "symbol": "ONC",
+  "headline": "BeOne Medicines Announces Public Funding for TEVIMBRA in Ontario",
+  "url": "https://www.newswire.ca/fr/news-releases/tevimbra-md-est-maintenant-rembourse-par-le-regime-public-en-ontario-pour-le-traitement-de-premiere-intention-du-carcinome-nasopharynge-recurrent-ou-metastatique-832959084.html",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "The story covers provincial funding in Ontario for a single niche indication. It is too small to move a large-cap stock.",
+  "why": "AI: The story covers provincial funding in Ontario for a single niche indication. It is too small to move a large-cap stock."
+ },
+ {
+  "t": "2026-12-17T15:32:43+00:00",
+  "symbol": "AMX",
+  "headline": "Veea Inc. Announces Commercial Adoption of SecureConnect via Telcel",
+  "url": "https://www.morningstar.com/news/globe-newswire/9898147/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Only 16 businesses adopted Veea's product via Telcel. That is immaterial to Am\u00e9rica M\u00f3vil's size.",
+  "why": "AI: Only 16 businesses adopted Veea's product via Telcel. That is immaterial to Am\u00e9rica M\u00f3vil's size."
+ },
+ {
+  "t": "2026-12-17T15:32:43+00:00",
+  "symbol": "ING",
+  "headline": "ING Bank \u015al\u0105ski S.A. Announces Early Repayment of Senior Non-Preferred Loan to ING Bank N.V.",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-282026-decyzja-zarzadu-banku-w-sprawie-splaty",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "A subsidiary is repaying its parent early, which is an internal funding matter. There is no impact on ING's earnings.",
+  "why": "AI: A subsidiary is repaying its parent early, which is an internal funding matter. There is no impact on ING's earnings."
+ },
+ {
+  "t": "2026-12-17T15:32:43+00:00",
+  "symbol": "AIR",
+  "headline": "Airbus Wins German Armed Forces Contract for Missile Detection Satellites",
+  "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The ticker AIR is AAR Corp, not Airbus, so the story does not concern this stock. The contract is also small relative to Airbus's size.",
+  "why": "AI: The ticker AIR is AAR Corp, not Airbus, so the story does not concern this stock. The contract is also small relative to Airbus's size."
  }
 ]
