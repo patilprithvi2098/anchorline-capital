@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T17:29:18+00:00",
+ "generated": "2026-12-17T17:33:59+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T17:29:18+00:00",
-  "last_run": "2026-12-17T17:29:16+00:00",
+  "last_success": "2026-12-17T17:33:59+00:00",
+  "last_run": "2026-12-17T17:33:51+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,18 +26,18 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 100027.62,
+  "equity": 100041.37,
   "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": 0.028,
-  "spy_pct": 3.758,
-  "day_pct": 0.028,
-  "spy_now": 715.365,
+  "total_pct": 0.041,
+  "spy_pct": 3.856,
+  "day_pct": 0.041,
+  "spy_now": 716,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 287,
+ "skipped_total": 294,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -194,6 +194,10 @@
   {
    "t": "2026-12-17T17:15:00+00:00",
    "pct": 0.018
+  },
+  {
+   "t": "2026-12-17T17:30:00+00:00",
+   "pct": 0.023
   }
  ],
  "spy": [
@@ -351,16 +355,20 @@
   },
   {
    "t": "2026-12-17T17:15:00Z",
-   "pct": 3.749
+   "pct": 3.76
+  },
+  {
+   "t": "2026-12-17T17:30:00Z",
+   "pct": 3.876
   }
  ],
  "positions": [
   {
    "symbol": "CTAS",
    "qty": 22.0,
-   "value": 4905.56,
-   "pct": 4.9,
-   "pl_pct": 0.57,
+   "value": 4919.31,
+   "pct": 4.92,
+   "pl_pct": 0.85,
    "planned_exit": "sell at 3:15 pm New York time today"
   }
  ],
@@ -394,76 +402,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "MA",
-   "headline": "Autonomous Research Adjusts Mastercard Price Target",
-   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-mastercard-price-target-to-700-from-704-ce7850ddd980f123",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Small price target cut, negative.",
-   "why": "AI: Small price target cut, negative."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "PGR",
-   "headline": "Jefferies Adjusts Price Target on The Progressive Corporation",
-   "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-progressive-to-230-from-231-ce7850ddd88df320",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Trivial price target cut.",
-   "why": "AI: Trivial price target cut."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "CSGP",
-   "headline": "Homes.com Releases November 2026 Housing Market Analysis",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine monthly housing report.",
-   "why": "AI: Routine monthly housing report."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "TTWO",
-   "headline": "Global Fortune Wealth Management Initiates Coverage on Take-Two Interactive",
-   "url": "https://www.moomoo.com/hant/news/post/1007892156",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Neutral initiation from minor firm.",
-   "why": "AI: Neutral initiation from minor firm."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "HON",
-   "headline": "BNP Paribas Adjusts Price Target on Honeywell International to $230 From $240",
-   "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-honeywell-international-to-230-from-240-ce7850ddd889f325",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target cut.",
-   "why": "AI: Price target cut."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "DHR",
-   "headline": "Genedata Announces Partnership with Astellas",
-   "url": "https://www.prnewswire.com/apac/news-releases/genedata-announces-new-partnership-to-automate-cmc-operations-302969873.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Small subsidiary partnership, immaterial.",
-   "why": "AI: Small subsidiary partnership, immaterial."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "CBOE",
-   "headline": "Bank of Montreal Launches New Canadian Depositary Receipts on Cboe Canada",
-   "url": "https://www.newswire.ca/news-releases/bmo-launches-two-new-cdrs-with-exposure-to-analog-devices-and-spacex-889997955.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine new listing, immaterial.",
-   "why": "AI: Routine new listing, immaterial."
-  },
   {
    "t": "2026-12-17T14:35:08+00:00",
    "symbol": "CBOE",
@@ -1193,12 +1131,82 @@
    "confidence": 25,
    "ai_view": "A subsidiary is under investigation over a $5 million inauguration donation, which is negative news.",
    "why": "AI: A subsidiary is under investigation over a $5 million inauguration donation, which is negative news."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "BRSL",
+   "headline": "Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System",
+   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The story is a contract extension with no disclosed size, so it is likely immaterial.",
+   "why": "AI: The story is a contract extension with no disclosed size, so it is likely immaterial."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "FTC",
+   "headline": "Filtronic Announces \u20ac5.9m Contract Win and H1 FY2027 Trading Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/filtronic--ftc/contract-win-and-half-year-trading-update/9930169",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The \u20ac5.9m contract is small, and trading is only in line with expectations, so there is no beat.",
+   "why": "AI: The \u20ac5.9m contract is small, and trading is only in line with expectations, so there is no beat."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "AXIN",
+   "headline": "Axiom and the OpenSSL Foundation Announce the First Formal Proof of Functional Correctness for OpenSSL's TLS 1.3 Client",
+   "url": "https://www.streetinsider.com/Press+Releases?before_id=27486201",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A formal proof for OpenSSL is a technical achievement with no clear revenue impact. It is unlikely to move the stock.",
+   "why": "AI: A formal proof for OpenSSL is a technical achievement with no clear revenue impact. It is unlikely to move the stock."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "ARQQ",
+   "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Revenue of $990,000 is tiny, and the story gives no comparison to expectations or guidance, so there is no clear beat.",
+   "why": "AI: Revenue of $990,000 is tiny, and the story gives no comparison to expectations or guidance, so there is no clear beat."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "CMPS",
+   "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
+   "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "The stock is already up 10.8% today. A contingent donation plan is not a financial positive.",
+   "why": "AI: The stock is already up 10.8% today. A contingent donation plan is not a financial positive."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "AON",
+   "headline": "Aon Advises Enlight on Acquisition of EEF",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170600PRIMZONEFULLFEED9897889",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Advising on a \u20ac370M deal is immaterial for Aon.",
+   "why": "AI: Advising on a \u20ac370M deal is immaterial for Aon."
+  },
+  {
+   "t": "2026-12-17T17:33:53+00:00",
+   "symbol": "AMS",
+   "headline": "Form 8.3 Disclosure by CGWL Regarding Advanced Medical Solutions Group plc",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422392/0/en/form-8-3-advanced-medical-solutions-group-plc-15-12-2026-cgwl.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine Form 8.3 holdings disclosure with no company event.",
+   "why": "AI: This is a routine Form 8.3 holdings disclosure with no company event."
   }
  ],
  "trust": {},
  "costs": {
   "2026-12-16": 0.2446,
-  "2026-12-17": 0.456
+  "2026-12-17": 0.4767
  },
  "events": [
   {
