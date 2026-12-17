@@ -2798,5 +2798,75 @@
   "confidence": 10,
   "ai_view": "Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock.",
   "why": "AI: Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "BMA",
+  "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
+  "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "UBS reaffirmed an existing Buy with a $70 target. That is not new information, so it should not move the stock much.",
+  "why": "AI: UBS reaffirmed an existing Buy with a $70 target. That is not new information, so it should not move the stock much."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "MTX",
+  "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
+  "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "The upgrade to Add comes from a minor broker. It is unlikely to move the price, and the stock is only up 0.6%.",
+  "why": "AI: The upgrade to Add comes from a minor broker. It is unlikely to move the price, and the stock is only up 0.6%."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "STLA",
+  "headline": "Stellantis Denies Capital Increase Rumors",
+  "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Stellantis denied capital increase rumors. The relief is likely already reflected in today's +3.5% move, and the comment about supplier payment terms adds uncertainty.",
+  "why": "AI: Stellantis denied capital increase rumors. The relief is likely already reflected in today's +3.5% move, and the comment about supplier payment terms adds uncertainty."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "MICC",
+  "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
+  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "An Indian subsidiary is buying the small brand Go Zero, which is immaterial to the parent company.",
+  "why": "AI: An Indian subsidiary is buying the small brand Go Zero, which is immaterial to the parent company."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "ZGN",
+  "headline": "Deutsche Bank Maintains Buy Rating on Ermenegildo Zegna",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ermenegildo-zegna-db-conferma-buy-202612171748027453",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Deutsche Bank kept its Buy rating but lowered the price target from $16 to $14.70, which is mildly negative.",
+  "why": "AI: Deutsche Bank kept its Buy rating but lowered the price target from $16 to $14.70, which is mildly negative."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "GGAL",
+  "headline": "UBS Adjusts Price Target on Grupo Financiero Galicia to $35 From $45, Keeps Neutral Rating",
+  "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-grupo-financiero-galicia-to-35-from-45-keeps-neutral-rating-ce7850dddb8dfe2d",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "UBS cut the price target from $45 to $35 and kept Neutral, which is not a positive catalyst.",
+  "why": "AI: UBS cut the price target from $45 to $35 and kept Neutral, which is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-17T17:06:16+00:00",
+  "symbol": "JBS",
+  "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
+  "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "A subsidiary is under investigation over a $5 million inauguration donation, which is negative news.",
+  "why": "AI: A subsidiary is under investigation over a $5 million inauguration donation, which is negative news."
  }
 ]

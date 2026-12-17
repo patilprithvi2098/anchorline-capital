@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T17:01:41+00:00",
+ "generated": "2026-12-17T17:06:24+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T17:01:41+00:00",
-  "last_run": "2026-12-17T17:01:40+00:00",
+  "last_success": "2026-12-17T17:06:24+00:00",
+  "last_run": "2026-12-17T17:06:14+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,18 +26,18 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 100025.2,
+  "equity": 100023.66,
   "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": 0.025,
-  "spy_pct": 3.827,
-  "day_pct": 0.025,
-  "spy_now": 715.83,
+  "total_pct": 0.024,
+  "spy_pct": 3.918,
+  "day_pct": 0.024,
+  "spy_now": 716.35,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 280,
+ "skipped_total": 287,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -343,16 +343,16 @@
   },
   {
    "t": "2026-12-17T17:00:00Z",
-   "pct": 3.839
+   "pct": 3.931
   }
  ],
  "positions": [
   {
    "symbol": "CTAS",
    "qty": 22.0,
-   "value": 4903.14,
-   "pct": 4.9,
-   "pl_pct": 0.52,
+   "value": 4907.265,
+   "pct": 4.91,
+   "pl_pct": 0.6,
    "planned_exit": "sell at 3:15 pm New York time today"
   }
  ],
@@ -386,76 +386,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "KEY",
-   "headline": "JPMorgan Adjusts KeyCorp Price Target to $21.50 From $23.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-keycorp-price-target-to-21-50-from-23-50-ce7850ddd88ef12d",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "JPMorgan lowered its target to $21.50 from $23.50, which is negative news.",
-   "why": "AI: JPMorgan lowered its target to $21.50 from $23.50, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "PTCT",
-   "headline": "PTC Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/health-latest-news/medical-pharmaceuticals-list/",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "A conference presentation announcement is not a catalyst.",
-   "why": "AI: A conference presentation announcement is not a catalyst."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "PFE",
-   "headline": "Argus Adjusts Pfizer Price Target to $34",
-   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-pfizer-to-34-from-40-ce7850ddd88ef123",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Argus cut its target to $34 from $40 despite keeping its Buy rating, which is negative news.",
-   "why": "AI: Argus cut its target to $34 from $40 despite keeping its Buy rating, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "PJT",
-   "headline": "PJT Partners Served as Financial Advisor to Morgan Stanley Infrastructure Partners in Colovore Investment",
-   "url": "https://finviz.com/news/434796/morgan-stanley-infrastructure-partners-invests-in-us-data-center-owner-and-developer-colovore",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "PJT serving as advisor on a single deal is routine and immaterial.",
-   "why": "AI: PJT serving as advisor on a single deal is routine and immaterial."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "PYPL",
-   "headline": "Autonomous Research Adjusts PayPal Price Target to $46 From $51",
-   "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-paypal-price-target-to-46-from-51-ce7850ddd88df427",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Autonomous Research cut its target to $46 from $51, which is negative news.",
-   "why": "AI: Autonomous Research cut its target to $46 from $51, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "LDOS",
-   "headline": "Leidos Appoints Michael Sion as Chief Strategy and Development Officer",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/leidos-names-michal-sion-new-strategy-and-development-officer-1036845769",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "A strategy officer appointment is not a price catalyst.",
-   "why": "AI: A strategy officer appointment is not a price catalyst."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "GS",
-   "headline": "Goldman Sachs Initiates Coverage on RS Group with Buy Rating",
-   "url": "https://www.marketscreener.com/news/goldman-sachs-kicks-off-rs-group-coverage-with-buy-rating-ce7850ddd88dfe24",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Goldman is the analyst here, not the subject; no GS event.",
-   "why": "AI: Goldman is the analyst here, not the subject; no GS event."
-  },
   {
    "t": "2026-12-17T14:35:08+00:00",
    "symbol": "MA",
@@ -1185,12 +1115,82 @@
    "confidence": 10,
    "ai_view": "Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock.",
    "why": "AI: Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "BMA",
+   "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
+   "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "UBS reaffirmed an existing Buy with a $70 target. That is not new information, so it should not move the stock much.",
+   "why": "AI: UBS reaffirmed an existing Buy with a $70 target. That is not new information, so it should not move the stock much."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "MTX",
+   "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "The upgrade to Add comes from a minor broker. It is unlikely to move the price, and the stock is only up 0.6%.",
+   "why": "AI: The upgrade to Add comes from a minor broker. It is unlikely to move the price, and the stock is only up 0.6%."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "STLA",
+   "headline": "Stellantis Denies Capital Increase Rumors",
+   "url": "https://www.morningstar.com/news/globe-newswire/1001318803/stellantis-comments-on-market-rumors",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Stellantis denied capital increase rumors. The relief is likely already reflected in today's +3.5% move, and the comment about supplier payment terms adds uncertainty.",
+   "why": "AI: Stellantis denied capital increase rumors. The relief is likely already reflected in today's +3.5% move, and the comment about supplier payment terms adds uncertainty."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "MICC",
+   "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "An Indian subsidiary is buying the small brand Go Zero, which is immaterial to the parent company.",
+   "why": "AI: An Indian subsidiary is buying the small brand Go Zero, which is immaterial to the parent company."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "ZGN",
+   "headline": "Deutsche Bank Maintains Buy Rating on Ermenegildo Zegna",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ermenegildo-zegna-db-conferma-buy-202612171748027453",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Deutsche Bank kept its Buy rating but lowered the price target from $16 to $14.70, which is mildly negative.",
+   "why": "AI: Deutsche Bank kept its Buy rating but lowered the price target from $16 to $14.70, which is mildly negative."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "GGAL",
+   "headline": "UBS Adjusts Price Target on Grupo Financiero Galicia to $35 From $45, Keeps Neutral Rating",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-grupo-financiero-galicia-to-35-from-45-keeps-neutral-rating-ce7850dddb8dfe2d",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "UBS cut the price target from $45 to $35 and kept Neutral, which is not a positive catalyst.",
+   "why": "AI: UBS cut the price target from $45 to $35 and kept Neutral, which is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-17T17:06:16+00:00",
+   "symbol": "JBS",
+   "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
+   "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "A subsidiary is under investigation over a $5 million inauguration donation, which is negative news.",
+   "why": "AI: A subsidiary is under investigation over a $5 million inauguration donation, which is negative news."
   }
  ],
  "trust": {},
  "costs": {
   "2026-12-16": 0.2446,
-  "2026-12-17": 0.4342
+  "2026-12-17": 0.456
  },
  "events": [
   {
