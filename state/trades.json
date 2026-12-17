@@ -20,8 +20,16 @@
   "status": "open",
   "spy_entry": 706.68,
   "planned_exit": "sell at 3:15 pm New York time today",
-  "sells": [],
+  "sells": [
+   {
+    "order_id": "ae559a0d-c891-40e1-ba1b-74d87edccf43",
+    "why": "planned exit time reached",
+    "spy": 718.32,
+    "price": null
+   }
+  ],
   "entry_price": 221.724546,
-  "filled_at": "2026-12-17T14:37:35.081439896Z"
+  "filled_at": "2026-12-17T14:37:35.081439896Z",
+  "exit_reason": "planned exit time reached"
  }
 ]
