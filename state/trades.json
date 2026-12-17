@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "id": "al-146456064-CTAS",
+  "symbol": "CTAS",
+  "news_id": 146456064,
+  "headline": "Cintas Corporation Reports Q2 Fiscal 2027 Financial Results and Raises Outlook",
+  "url": "https://www.marketscreener.com/news/earnings-flash-ctas-cintas-corporation-reports-q2-revenue-3-07b-vs-factset-est-of-3-03b-ce7850ddd88ef52c",
+  "source": "fiscal.ai",
+  "news_time": "2026-12-17T14:32:36Z",
+  "event_type": "earnings beat and raised guidance",
+  "sector": "Industrials",
+  "confidence": 62,
+  "reason": "Cintas reported Q2 revenue of $3.07B above expectations and raised full-year guidance. Stock is up only 2.8%, so there is room for further gains.",
+  "gate": "passed all limits; 22 shares \u2248 4.9% of portfolio",
+  "opened_at": "2026-12-17T14:35:08+00:00",
+  "qty": 22,
+  "price_seen": 223.5,
+  "size_pct": 4.92,
+  "buy_order_id": "b92c3fed-753d-4483-8352-349124619d6d",
+  "status": "ordered",
+  "spy_entry": 706.68,
+  "planned_exit": "sell at 3:15 pm New York time today",
+  "sells": []
+ }
+]

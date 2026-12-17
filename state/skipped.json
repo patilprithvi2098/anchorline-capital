@@ -928,5 +928,1475 @@
   "confidence": 20,
   "ai_view": "Citigroup cut its target from $445 to $435, which is mildly negative.",
   "why": "AI: Citigroup cut its target from $445 to $435, which is mildly negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ALL",
+  "headline": "The Allstate Corporation Announces New $5 Billion Share Repurchase Program",
+  "url": "https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html",
+  "source": "fiscal.ai",
+  "confidence": 58,
+  "ai_view": "Allstate authorized a new $5B buyback (~8% of market cap) after its $4B program, a meaningful capital return that should support shares.",
+  "why": "Limit: confidence 58 below 60 needed for this source"
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "NDAQ",
+  "headline": "Keefe, Bruyette & Woods Upgrades Nasdaq to Outperform",
+  "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-upgrades-nasdaq-to-outperform-from-market-perform-price-target-is-130-ce7850ddd98ffe2c",
+  "source": "fiscal.ai",
+  "confidence": 57,
+  "ai_view": "KBW upgraded Nasdaq to Outperform with a $130 target, about 18% above the price. A major upgrade with the stock up only 1% should support further gains.",
+  "why": "Limit: confidence 57 below 60 needed for this source"
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "UBSI",
+  "headline": "Raymond James Upgrades United Bankshares to Strong Buy",
+  "url": "https://www.marketscreener.com/news/raymond-james-upgrades-united-bankshares-to-strong-buy-from-outperform-price-target-52-ce7850dcd08af620",
+  "source": "fiscal.ai",
+  "confidence": 56,
+  "ai_view": "Raymond James upgraded United Bankshares to Strong Buy with a $52 target, about 27% upside. A fresh upgrade on a mid-cap bank with the stock up only 1.2% could draw buying into the afternoon.",
+  "why": "Limit: confidence 56 below 60 needed for this source"
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "FDS",
+  "headline": "FactSet Board Approves $1 Billion Share Repurchase Authorization",
+  "url": "https://www.nasdaq.com/articles/factset-q1-net-income-rises-reaffirms-fy27-outlook",
+  "source": "fiscal.ai",
+  "confidence": 56,
+  "ai_view": "FactSet approved a new $1 billion buyback, roughly 8% of its market cap. A large repurchase should support the shares beyond today's 4% gain.",
+  "why": "Limit: confidence 56 below 60 needed for this source"
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WULF",
+  "headline": "TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest",
+  "url": "https://stockanalysis.com/private/fluidstack/",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Stock is already up 7.6%, so the Anthropic lease news is largely priced in.",
+  "why": "AI: Stock is already up 7.6%, so the Anthropic lease news is largely priced in."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "FISV",
+  "headline": "Autonomous Research Upgrades Fiserv to Outperform",
+  "url": "https://www.marketscreener.com/news/autonomous-research-upgrades-fiserv-to-outperform-57-price-target-ce7850ddd981ff2c",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Upgrade from a smaller firm, and the stock is down today, so the effect is muted.",
+  "why": "AI: Upgrade from a smaller firm, and the stock is down today, so the effect is muted."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WAB",
+  "headline": "Wabtec Signs $370 Million Locomotive Agreement with Grupo Mexico Transportes",
+  "url": "https://www.barchart.com/press-releases/9326329/wabtec-signs-370-million-locomotive-agreement-with-grupo-mexico-transportes",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "A $370M contract is small relative to Wabtec's roughly $10B+ revenue.",
+  "why": "AI: A $370M contract is small relative to Wabtec's roughly $10B+ revenue."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ATEX",
+  "headline": "Oppenheimer Initiates Coverage on Anterix With Outperform Rating",
+  "url": "https://www.marketscreener.com/news/oppenheimer-initiates-coverage-on-anterix-with-outperform-rating-170-price-target-ce7850ddd98fff2c",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Outperform initiation is already reflected in the 6.7% move today.",
+  "why": "AI: Outperform initiation is already reflected in the 6.7% move today."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ONDS",
+  "headline": "Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operations",
+  "url": "https://www.morningstar.com/news/accesswire/1554905msn/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "FAA drone waiver for a subsidiary is a modest catalyst and the stock is already up 6.7%.",
+  "why": "AI: FAA drone waiver for a subsidiary is a modest catalyst and the stock is already up 6.7%."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MDA",
+  "headline": "MDA Space Signs Multi-Year Radar Data Contract with New India Customer",
+  "url": "https://stockhouse.com/news/newswire/2026/12/17/mda-space-signs-multi-year-radar-data-contract-with-new-india-customer",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Contract size is not disclosed, so the impact is unclear.",
+  "why": "AI: Contract size is not disclosed, so the impact is unclear."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WK",
+  "headline": "EY and Workiva Announce Strategic Alliance",
+  "url": "https://www.prnewswire.com/news-releases/ey-announces-alliance-with-workiva-to-help-cfos-accelerate-ai-transformation-with-trust-and-control-302969765.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Alliance has no financial terms, so the impact is vague.",
+  "why": "AI: Alliance has no financial terms, so the impact is vague."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TDS",
+  "headline": "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets",
+  "url": "https://www.moomoo.com/news/post/1007902276/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Activist letter targets Array, not directly TDS; the effect is speculative.",
+  "why": "AI: Activist letter targets Array, not directly TDS; the effect is speculative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ANET",
+  "headline": "UBS Identifies Arista Networks as a Top Pick for AI Infrastructure",
+  "url": "https://www.milanofinanza.it/news/ubs-svela-11-azioni-top-per-il-2027-upside-potenziale-fino-al-68-202612171134481583",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "UBS named Arista a top AI pick, but this is not a rating change. The stock is already up 2.9% today.",
+  "why": "AI: UBS named Arista a top AI pick, but this is not a rating change. The stock is already up 2.9% today."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "REGN",
+  "headline": "BMO Capital Adjusts Regeneron Pharmaceuticals Price Target to $1,200 From $1,050",
+  "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-regeneron-pharmaceuticals-price-target-to-1-200-from-1-050-ce7850ddd881f523",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Target raise without a rating change is a modest catalyst.",
+  "why": "AI: Target raise without a rating change is a modest catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "DGX",
+  "headline": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_0441378c-393f-4ea1-8478-8552552ef451",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Apple Health integration is unlikely to move earnings materially.",
+  "why": "AI: Apple Health integration is unlikely to move earnings materially."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "GEHC",
+  "headline": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance",
+  "url": "https://www.businesswire.com/newsroom/industry/health",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "The partnership has no disclosed value and is likely immaterial.",
+  "why": "AI: The partnership has no disclosed value and is likely immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HAL",
+  "headline": "Shell Selects Halliburton for Deepwater Completions Project in Malaysia",
+  "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Contract value undisclosed and likely small relative to Halliburton's size.",
+  "why": "AI: Contract value undisclosed and likely small relative to Halliburton's size."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "VLTO",
+  "headline": "BNP Paribas Adjusts Price Target on Veralto to $145 From $130",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-veralto-to-145-from-130-ce7850ddd888f625",
+  "source": "fiscal.ai",
+  "confidence": 38,
+  "ai_view": "Price target raise without a rating change is a weak catalyst.",
+  "why": "AI: Price target raise without a rating change is a weak catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "KIM",
+  "headline": "Mizuho Adjusts Price Target on Kimco Realty to $26 From $23",
+  "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-kimco-realty-to-26-from-23-ce7850ddd98ef324",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Price target raise without a rating change; modest catalyst, and the stock is down today.",
+  "why": "AI: Price target raise without a rating change; modest catalyst, and the stock is down today."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BULL",
+  "headline": "Webull Expands Partnership with X to Integrate Real-Time Market Sentiment",
+  "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Feature partnership expansion with X has vague financial impact, and the stock is already up 4%.",
+  "why": "AI: Feature partnership expansion with X has vague financial impact, and the stock is already up 4%."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HRMY",
+  "headline": "Oppenheimer Raises Price Target on Harmony Biosciences",
+  "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-harmony-biosciences-to-80-from-70-keeps-outperform-rating-ce7850ddd88fff21",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Price target raise with the rating maintained; minor catalyst.",
+  "why": "AI: Price target raise with the rating maintained; minor catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "KRYS",
+  "headline": "Krystal Biotech Price Target Raised Following Positive Study Results",
+  "url": "https://cbonds.com/news/4235733/",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Vague analyst target raise on study results; the results are likely old news.",
+  "why": "AI: Vague analyst target raise on study results; the results are likely old news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "SRE",
+  "headline": "BofA Adjusts Price Target on Sempra to $92 From $88, Keeps Buy Rating",
+  "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-sempra-to-92-from-88-keeps-buy-rating-ce7850ddd88ef22c",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Modest price target raise only.",
+  "why": "AI: Modest price target raise only."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "VCTR",
+  "headline": "Morgan Stanley Adjusts Victory Capital Price Target to $123",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-victory-capital-pt-to-123-from-109-maintains-equalweight-rating-ce7850ddd88ef22d",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Rating stays Equalweight and the stock is already up 4.8%.",
+  "why": "AI: Rating stays Equalweight and the stock is already up 4.8%."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WM",
+  "headline": "Bernstein Adjusts Price Target on Waste Management to $280 From $270",
+  "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-waste-management-to-280-from-270-ce7850ddd881f02d",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Bernstein's modest target raise to $280 from $270 is not a rating upgrade, so it is unlikely to move the stock.",
+  "why": "AI: Bernstein's modest target raise to $280 from $270 is not a rating upgrade, so it is unlikely to move the stock."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "NDSN",
+  "headline": "Needham Adjusts Price Target on Nordson to $380 From $375",
+  "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-nordson-to-380-from-375-ce7850ddd981f021",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Needham's small target raise to $380 from $375 is not material.",
+  "why": "AI: Needham's small target raise to $380 from $375 is not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "DXCM",
+  "headline": "Rothschild & Co Redburn Adjusts DexCom Price Target to $105 From $100",
+  "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-dexcom-price-target-to-105-from-100-ce7850ddd888f524",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Redburn's modest target raise to $105 from $100 is not a rating upgrade.",
+  "why": "AI: Redburn's modest target raise to $105 from $100 is not a rating upgrade."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "IR",
+  "headline": "BNP Paribas Adjusts Price Target on Ingersoll Rand",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-ingersoll-rand-to-86-from-84-ce7850ddd88af32c",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Small target raise is not material.",
+  "why": "AI: Small target raise is not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PANW",
+  "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
+  "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "PANW is the acquirer of a small company, so this is not a clear upside catalyst.",
+  "why": "AI: PANW is the acquirer of a small company, so this is not a clear upside catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BRO",
+  "headline": "Jefferies & Co. Adjusts Brown & Brown Price Target to $72 From $68",
+  "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-brown-brown-price-target-to-72-from-68-ce7850ddd88df125",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Modest target raise without an upgrade.",
+  "why": "AI: Modest target raise without an upgrade."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TOST",
+  "headline": "Toast Expands Partnership with Vertex Hospitality Group",
+  "url": "https://www.fidelity.com/news/article/technology/202612170800BIZWIRE_USPR_____20261217_BW455692",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Only 33 locations, which is immaterial.",
+  "why": "AI: Only 33 locations, which is immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "GEHC",
+  "headline": "Eckert & Ziegler Acquires GE HealthCare Manufacturing Site in Braunschweig",
+  "url": "https://www.finanzen.at/nachrichten/aktien/eqs-news-eckert-&-ziegler-expands-contract-manufacturing-with-start-of-sehcat-production-1036845681",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Small site sale is immaterial.",
+  "why": "AI: Small site sale is immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "LMT",
+  "headline": "Lockheed Martin Selected as Deployment Manager for U.S. Army Next Generation Command and Control Effort",
+  "url": "https://www.futunn.com/en/stock/LMT-US",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "No contract value disclosed; small for Lockheed.",
+  "why": "AI: No contract value disclosed; small for Lockheed."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "XYL",
+  "headline": "BNP Paribas Adjusts Price Target on Xylem to $145 From $135",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-xylem-to-145-from-135-ce7850ddd88df620",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine price target raise with no rating change; minor catalyst.",
+  "why": "AI: Routine price target raise with no rating change; minor catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "GLXY",
+  "headline": "Galaxy Digital's Texas Data Center Campus Receives 1.63 GW Base Load Confirmation",
+  "url": "https://www.marketscreener.com/news/galaxy-s-texas-data-center-campus-gets-1-63-gw-base-load-confirmation-ce7850dddb89f320",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Stock is already up 8.6% today, so the news is likely priced in.",
+  "why": "AI: Stock is already up 8.6% today, so the news is likely priced in."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BEN",
+  "headline": "Morgan Stanley Adjusts Franklin Templeton Price Target to $37",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-franklin-templeton-price-target-to-37-from-35-maintains-equal-weight-ratin-ce7850ddd88ff022",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Small price target raise with Equal Weight maintained.",
+  "why": "AI: Small price target raise with Equal Weight maintained."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "IEX",
+  "headline": "BNP Paribas Adjusts Price Target on IDEX Corporation",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-idex-to-240-from-235-ce7850ddd88ff125",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Small price target raise, not a major catalyst.",
+  "why": "AI: Small price target raise, not a major catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ULS",
+  "headline": "UL Solutions Launches Safety Certification Program for Exoskeletons",
+  "url": "https://www.marketscreener.com/news/ul-solutions-launches-safety-certification-program-for-exoskeletons-ce7850ddd88ff12c",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Minor certification program, not material.",
+  "why": "AI: Minor certification program, not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WH",
+  "headline": "Wyndham Hotels & Resorts Expands Dazzler Select Concept in Canada",
+  "url": "https://www.newswire.ca/news-releases/dazzler-select-by-wyndham-expands-into-canada-targets-20-hotels-across-north-america-by-year-end-834918884.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Small franchise expansion, not material.",
+  "why": "AI: Small franchise expansion, not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WK",
+  "headline": "Workiva Announces New Agentic AI Capabilities for Regulatory Reporting",
+  "url": "https://finviz.com/news/434799/workiva-expands-the-role-of-agentic-ai-in-regulatory-work",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine AI feature announcement.",
+  "why": "AI: Routine AI feature announcement."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CCL",
+  "headline": "Barclays Adjusts Carnival Price Target to $34 From $33",
+  "url": "https://www.marketscreener.com/news/barclays-adjusts-carnival-price-target-to-34-from-33-ce7850ddd980f323",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Small price target raise.",
+  "why": "AI: Small price target raise."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "THO",
+  "headline": "THOR Industries Signs Letter of Intent to Acquire Carthago Reisemobilbau GmbH",
+  "url": "https://www.prnewswire.com/news-releases/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe-302969528.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Non-binding deal to buy another company, not a clear positive.",
+  "why": "AI: Non-binding deal to buy another company, not a clear positive."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "OKLO",
+  "headline": "Oklo and Lightbridge Expand Nuclear Fuel Collaboration",
+  "url": "https://www.businesswire.com/newsroom/industry/energy",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Expanding a memorandum of understanding is a vague, non-binding step. The stock is already up 7% today.",
+  "why": "AI: Expanding a memorandum of understanding is a vague, non-binding step. The stock is already up 7% today."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HGTY",
+  "headline": "Broad Arrow Reports $951 Million in 2026 Transaction Value",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423637/0/en/broad-arrow-achieves-951-million-in-total-transactions-across-auctions-private-sales-and-financing-in-2026.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Broad Arrow's 52% transaction value growth comes from a small unit and is not company-level earnings news.",
+  "why": "AI: Broad Arrow's 52% transaction value growth comes from a small unit and is not company-level earnings news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CAI",
+  "headline": "Caris GPSai Identifies 70 Misdiagnosed Tumors in Study of Triple-Negative Breast Cancer Cases",
+  "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/computer-electronics-list/",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "A published study has no direct financial impact. The stock is already up 4% today.",
+  "why": "AI: A published study has no direct financial impact. The stock is already up 4% today."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "OGC",
+  "headline": "OceanaGold Refinances and Upsizes Credit Facility to $300 Million",
+  "url": "https://www.prnewswire.com/news-releases/oceanagold-refinances-and-upsizes-credit-facility-to-300-million-at-improved-terms-889972332.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Refinancing and upsizing the credit facility to $300 million is routine and only modestly positive.",
+  "why": "AI: Refinancing and upsizing the credit facility to $300 million is routine and only modestly positive."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PNC",
+  "headline": "JPMorgan Chase Issues Neutral Rating for The PNC Financial Services Group, Inc.",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/the-pnc-financial-services-group-inc-jpmorgan-chase-gibt-neutrale-bewertung-ab-ce7850dddb88f624",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Neutral rating initiation is not a positive catalyst.",
+  "why": "AI: Neutral rating initiation is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TENB",
+  "headline": "Tenable Announces New AI Model Selection Capability for Tenable One",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423552/0/en/tenable-brings-ai-model-independence-to-exposure-management.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Minor product feature, unlikely to move the stock.",
+  "why": "AI: Minor product feature, unlikely to move the stock."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CAG",
+  "headline": "Conagra Brands Announces Quarterly Dividend Payment",
+  "url": "https://www.prnewswire.com/news-releases/conagra-brands-announces-quarterly-dividend-payment-302969412.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine regular dividend.",
+  "why": "AI: Routine regular dividend."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ATR",
+  "headline": "Decoy Therapeutics Selects Aptar Pharma for Pan-Coronavirus Nasal Drug Delivery Program",
+  "url": "https://www.morningstar.com/news/globe-newswire/9897685/decoy-therapeutics-selects-aptar-pharma-to-advance-nasal-drug-delivery-for-pan-coronavirus-program",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Small partnership with a tiny biotech is immaterial for Aptar.",
+  "why": "AI: Small partnership with a tiny biotech is immaterial for Aptar."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TWST",
+  "headline": "Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference",
+  "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine conference appearance.",
+  "why": "AI: Routine conference appearance."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MKC",
+  "headline": "McCormick Expands Holiday Finishing Sugar Lineup",
+  "url": "https://mystringbean.com/assets/grocery-finds",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Minor seasonal product launch.",
+  "why": "AI: Minor seasonal product launch."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "GPN",
+  "headline": "Autonomous Research Adjusts Global Payments Price Target",
+  "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-global-payments-price-target-to-111-from-112-ce7850ddd88df621",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Trivial target cut.",
+  "why": "AI: Trivial target cut."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CROX",
+  "headline": "Crocs Adopts Veea SecureConnect Platform in Mexico",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423634/0/en/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Immaterial IT pilot among 16 companies.",
+  "why": "AI: Immaterial IT pilot among 16 companies."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "COST",
+  "headline": "Costco Executive Vice President Sells $2.06 Million in Shares",
+  "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-056-092-according-to-a-recent-sec-filing-ce7850dcd18efe26",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Insider selling is not positive.",
+  "why": "AI: Insider selling is not positive."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PH",
+  "headline": "BNP Paribas Adjusts Parker-Hannifin Price Target to $1,260",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-parker-hannifin-price-target-to-1-260-from-1-280-ce7850ddd88aff22",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Target cut.",
+  "why": "AI: Target cut."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "VTRS",
+  "headline": "Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "url": "https://www.prnewswire.com/news-releases/viatris-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302969968.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine conference appearance.",
+  "why": "AI: Routine conference appearance."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "SNAP",
+  "headline": "Snapchat Launches 'The Real Christmas by Snapchat' UK Campaign",
+  "url": "https://www.retailtechinnovationhub.com/home/2026/12/17/social-media-giant-snapchat-partners-with-jd-sports-for-nationwide-real-christmas-campaign",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "An ad campaign is not a catalyst.",
+  "why": "AI: An ad campaign is not a catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MDGL",
+  "headline": "Madrigal Pharmaceuticals to Present at the J.P. Morgan 2027 Healthcare Conference",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423444/0/en/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine conference appearance.",
+  "why": "AI: Routine conference appearance."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CRCL",
+  "headline": "Circle Sets March 2027 Deadline to Protect USDC and Arc Against Quantum Threats",
+  "url": "https://www.newsnow.co.uk/h/Business+&+Finance/Cryptocurrencies/Blockchain",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Long-dated security roadmap, not a near-term financial catalyst.",
+  "why": "AI: Long-dated security roadmap, not a near-term financial catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "SMCI",
+  "headline": "Supermicro Launches 20PB Petascale All-Flash Storage Server",
+  "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/semiconductors-list/",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine product launch, stock already up 4%.",
+  "why": "AI: Routine product launch, stock already up 4%."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "FTNT",
+  "headline": "Fortinet Introduces FortiAgent",
+  "url": "https://www.globenewswire.com/news/technology-telecom",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine product launch.",
+  "why": "AI: Routine product launch."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CDNS",
+  "headline": "Cadence Agentic AI Delivers Major Engineering Productivity Gains for Renesas Automotive Designs",
+  "url": "https://www.businesswire.com/newsroom/industry/automotive",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Promotional case study, no financial terms.",
+  "why": "AI: Promotional case study, no financial terms."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TDY",
+  "headline": "BNP Paribas Adjusts Teledyne Technologies Price Target to $790 From $780",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-teledyne-technologies-price-target-to-790-from-780-ce7850ddd88df722",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Small price target bump; not material.",
+  "why": "AI: Small price target bump; not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ABM",
+  "headline": "Deutsche Bank Raises Price Target on ABM Industries to $58 From $54",
+  "url": "https://www.marketscreener.com/news/deutsche-bank-raises-price-target-on-abm-industries-to-58-from-54-keeps-hold-rating-ce7850ddd981f42d",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target raise with a Hold rating maintained; weak catalyst.",
+  "why": "AI: Price target raise with a Hold rating maintained; weak catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ABM",
+  "headline": "Truist Securities Adjusts Price Target on ABM Industries to $53 From $49",
+  "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-abm-industries-to-53-from-49-keeps-hold-rating-ce7850dcd08df426",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target raise with a Hold rating maintained; weak catalyst.",
+  "why": "AI: Price target raise with a Hold rating maintained; weak catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BEN",
+  "headline": "Franklin Templeton Partners with tZERO to Distribute OnChain U.S. Government Money Fund",
+  "url": "https://www.newmediawire.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized-money-market-fund-7091995",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Small distribution deal for one fund; immaterial to the company.",
+  "why": "AI: Small distribution deal for one fund; immaterial to the company."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "NWL",
+  "headline": "Newell Brands de M\u00e9xico Enters Two-Year Agreement with Fr8Tech",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423611/0/en/freight-technologies-signs-two-year-fleet-rocket-enterprise-agreement-with-newell-brands-de-m%C3%A9xico.html",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Immaterial vendor agreement.",
+  "why": "AI: Immaterial vendor agreement."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PEB",
+  "headline": "Pebblebrook Hotel Trust Schedules Fourth Quarter 2026 Earnings Release and Conference Call",
+  "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Scheduling notice only.",
+  "why": "AI: Scheduling notice only."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "IVZ",
+  "headline": "Invesco Global Equity Income to Merge With BlackRock Income and Growth Investment",
+  "url": "https://www.marketscreener.com/news/invesco-global-equity-income-to-merge-with-blackrock-income-and-growth-investment-ce7850ddd98bf720",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Fund-level merger, not material to Invesco.",
+  "why": "AI: Fund-level merger, not material to Invesco."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ZBRA",
+  "headline": "BNP Paribas Adjusts Price Target on Zebra Technologies to $425 From $455",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-zebra-technologies-to-425-from-455-ce7850ddd889f22d",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target lowered.",
+  "why": "AI: Price target lowered."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CASY",
+  "headline": "Capital One Securities Adjusts Casey's General Stores Price Target to $722 From $711",
+  "url": "https://www.marketscreener.com/news/capital-one-securities-adjusts-casey-s-general-stores-price-target-to-722-from-711-ce7850ddd88efe27",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Analyst keeps a Sell rating and the target is below the current price.",
+  "why": "AI: Analyst keeps a Sell rating and the target is below the current price."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "USB",
+  "headline": "JPMorgan Adjusts U.S. Bancorp Price Target to $62 From $65.50",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-u-s-bancorp-price-target-to-62-from-65-50-ce7850ddd88eff26",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target lowered.",
+  "why": "AI: Price target lowered."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "FSLR",
+  "headline": "BNP Paribas Adjusts First Solar Price Target to $252 From $302",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-first-solar-price-target-to-252-from-302-ce7850ddd881f223",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target lowered.",
+  "why": "AI: Price target lowered."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "R",
+  "headline": "Ryder System, Inc. Elects Carlos A. Rodriguez to Its Board of Directors",
+  "url": "https://www.businesswire.com/newsroom/industry/automotive",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Board change is not material.",
+  "why": "AI: Board change is not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PLNT",
+  "headline": "Planet Fitness Franchise Groups Conclude 2026 'Sack Hunger' Campaign",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423621/0/en/central-ohio-planet-fitness-franchise-groups-and-ohio-state-athletics-donate-16-250-meals-through-sack-hunger-campaign.html",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Charity item, not material.",
+  "why": "AI: Charity item, not material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ALGN",
+  "headline": "Baird Adjusts Align Technology Price Target to $158 From $162",
+  "url": "https://www.marketscreener.com/news/baird-adjusts-align-technology-price-target-to-158-from-162-ce7850ddd881f623",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target lowered.",
+  "why": "AI: Price target lowered."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MIR",
+  "headline": "Mirion Technologies Hosts Site Visit at Paragon Facility in Texas",
+  "url": "https://www.moomoo.com/ja/news/post/1007896821",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "An analyst site visit with no new financial disclosure is not a catalyst.",
+  "why": "AI: An analyst site visit with no new financial disclosure is not a catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "KHC",
+  "headline": "Kraft Heinz Announces $700 Million Investment and Creation of Over 400 Jobs in North America",
+  "url": "https://www.marketscreener.com/news/kraft-heinz-creates-more-than-400-north-american-jobs-as-part-of-700-million-investment-ce7850ddd88fff2c",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "A $700 million investment plan is spending, not a revenue catalyst.",
+  "why": "AI: A $700 million investment plan is spending, not a revenue catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "OSK",
+  "headline": "Oshkosh Defense Selects Hiab for U.S. Army's CAML-M Program",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_5d7807f9-021b-4ab8-943a-60380ec7c7b0",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "This is a supplier selection for an Army program, not a new contract award to Oshkosh.",
+  "why": "AI: This is a supplier selection for an Army program, not a new contract award to Oshkosh."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BLK",
+  "headline": "Morgan Stanley Adjusts BlackRock Price Target to $1,435",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-blackrock-price-target-to-1-435-from-1-531-maintains-overweight-rating-ce7850ddd88fff25",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Morgan Stanley lowered its target to $1,435 from $1,531, which is negative news.",
+  "why": "AI: Morgan Stanley lowered its target to $1,435 from $1,531, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "VRT",
+  "headline": "Rothschild & Co Redburn Adjusts Vertiv Price Target to $190 From $255",
+  "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-vertiv-price-target-to-190-from-255-ce7850ddd888f624",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target cut is negative news.",
+  "why": "AI: Price target cut is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PANW",
+  "headline": "Capital One Securities Maintains Sell Rating on Palo Alto Networks",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/palo-alto-networks-inc-capital-one-securities-bleibt-ein-verkaufen-rating-ce7850dddb88f622",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Reiterated Sell rating is negative.",
+  "why": "AI: Reiterated Sell rating is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "KLAC",
+  "headline": "Wells Fargo Adjusts KLA Price Target to $180 From $210",
+  "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-kla-price-target-to-180-from-210-ce7850ddd889f326",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Price target cut is negative.",
+  "why": "AI: Price target cut is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CNP",
+  "headline": "BofA Adjusts Price Target on CenterPoint Energy to $38 From $39, Keeps Neutral Rating",
+  "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-centerpoint-energy-to-38-from-39-keeps-neutral-rating-ce7850ddd88ef126",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Target cut is negative.",
+  "why": "AI: Target cut is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CART",
+  "headline": "Elizabeth Warren Investigates DoorDash's Billion-Dollar Bid for Instacart",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Political scrutiny of the deal is negative.",
+  "why": "AI: Political scrutiny of the deal is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MCHP",
+  "headline": "Wells Fargo Adjusts Microchip Technology Price Target to $60 From $70",
+  "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-microchip-technology-price-target-to-60-from-70-ce7850ddd889f62c",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Target cut.",
+  "why": "AI: Target cut."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ICE",
+  "headline": "ICE Announces Controlled Release of Model Context Protocol Connectors for Mortgage Technology",
+  "url": "https://finviz.com/news/434803/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Minor product connector release, immaterial for ICE.",
+  "why": "AI: Minor product connector release, immaterial for ICE."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "RBRK",
+  "headline": "Rubrik and CHAI Release Cybersecurity Playbooks for Healthcare",
+  "url": "https://www.prnewswire.com/news-releases/coalition-for-health-ai-chai-publishes-peer-developed-playbooks-to-defend-against-ai-powered-cyberattacks-302969907.html",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Playbook release is not financially material.",
+  "why": "AI: Playbook release is not financially material."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "LLY",
+  "headline": "Eli Lilly Expands PeptiDream Partnership With $65 Million Upfront Payment",
+  "url": "https://www.marketscreener.com/news/eli-lilly-expands-peptidream-partnership-with-65-million-upfront-payment-ce7850dddb8bf623",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "$65M payment is immaterial for Lilly; cost not revenue.",
+  "why": "AI: $65M payment is immaterial for Lilly; cost not revenue."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "AXON",
+  "headline": "Axon Reports Performance Data for Drone as First Responder Programs",
+  "url": "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Marketing performance data, not a financial catalyst.",
+  "why": "AI: Marketing performance data, not a financial catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "NVDA",
+  "headline": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
+  "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Export-control testimony is a risk, and stock already up 7.4%.",
+  "why": "AI: Export-control testimony is a risk, and stock already up 7.4%."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "SNDK",
+  "headline": "Wells Fargo Initiates Coverage on SanDisk with Hold Rating",
+  "url": "https://www.moomoo.com/news/post/1007905336/wells-fargo-initiates-sandisk-sndkus-with-hold-rating-announces-target",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Hold initiation is not bullish.",
+  "why": "AI: Hold initiation is not bullish."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "IRDM",
+  "headline": "Rocket Lab Completes Acquisition of Iridium Communications",
+  "url": "https://www.newswire.ca/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-831292880.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Deal completed; the price is already fixed by the deal terms.",
+  "why": "AI: Deal completed; the price is already fixed by the deal terms."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WYNN",
+  "headline": "Wells Fargo Adjusts Wynn Resorts Price Target",
+  "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-wynn-resorts-price-target-to-118-from-122-ce7850ddd889f327",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Price target cut is negative.",
+  "why": "AI: Price target cut is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WYNN",
+  "headline": "Barclays Adjusts Wynn Resorts Price Target",
+  "url": "https://www.marketscreener.com/news/barclays-adjusts-wynn-resorts-price-target-to-111-from-120-ce7850ddd980f021",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Price target cut is negative.",
+  "why": "AI: Price target cut is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CASY",
+  "headline": "Capital One Securities Reaffirms Sell Rating on Casey's General Stores",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/casey-s-general-stores-inc-capital-one-securities-bekraeftigt-seine-verkaufsbewertung-ce7850dddb88f524",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Sell rating reaffirmed.",
+  "why": "AI: Sell rating reaffirmed."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HSIC",
+  "headline": "Baird Adjusts Henry Schein Price Target to $106 From $107",
+  "url": "https://www.marketscreener.com/news/baird-adjusts-henry-schein-price-target-to-106-from-107-ce7850ddd881f525",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Baird trimmed its target from $107 to $106, a minor cut that is not a positive catalyst.",
+  "why": "AI: Baird trimmed its target from $107 to $106, a minor cut that is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "SLG",
+  "headline": "SL Green Realty Corp. Declares Quarterly Common and Preferred Stock Dividends",
+  "url": "https://www.morningstar.com/news/globe-newswire/9897983/sl-green-realty-corp-announces-common-stock-and-preferred-stock-dividends",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine quarterly dividend declaration with no new information.",
+  "why": "AI: This is a routine quarterly dividend declaration with no new information."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HBAN",
+  "headline": "JPMorgan Adjusts Huntington Bancshares Price Target to $16.50 From $18.00",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-huntington-bancshares-price-target-to-16-50-from-18-ce7850ddd88ef02d",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "JPMorgan lowered its target to $16.50 from $18.00, which is negative news.",
+  "why": "AI: JPMorgan lowered its target to $16.50 from $18.00, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CFG",
+  "headline": "JPMorgan Adjusts Citizens Financial Price Target to $66.50 From $72.50",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-citizens-financial-price-target-to-66-50-from-72-50-ce7850dddb8bf121",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "JPMorgan lowered its target to $66.50 from $72.50, which is negative news.",
+  "why": "AI: JPMorgan lowered its target to $66.50 from $72.50, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "EQPT",
+  "headline": "EquipmentShare Named to Forbes' 'America's Best-In-State Companies 2027' List",
+  "url": "https://www.businesswire.com/newsroom/industry/automotive",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "A Forbes list recognition is not a material financial event.",
+  "why": "AI: A Forbes list recognition is not a material financial event."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TFC",
+  "headline": "JPMorgan Adjusts Price Target on Truist Financial to $48.50 From $51.50",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-truist-financial-to-48-50-from-51-50-ce7850dddb8bff2c",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "JPMorgan lowered its target to $48.50 from $51.50, which is negative news.",
+  "why": "AI: JPMorgan lowered its target to $48.50 from $51.50, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ZBH",
+  "headline": "Baird Adjusts Price Target on Zimmer Biomet",
+  "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-zimmer-biomet-to-112-from-114-ce7850ddd881f022",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Baird cut its target from $114 to $112, a minor negative.",
+  "why": "AI: Baird cut its target from $114 to $112, a minor negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ISRG",
+  "headline": "Baird Adjusts Intuitive Surgical Price Target to $530 From $550",
+  "url": "https://www.marketscreener.com/news/baird-adjusts-intuitive-surgical-price-target-to-530-from-550-ce7850ddd881f62d",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Baird lowered its target to $530 from $550, which is negative news.",
+  "why": "AI: Baird lowered its target to $530 from $550, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HGTY",
+  "headline": "Hagerty Selects Vertafore's PL Rating\u2122 for Personal Lines Insurance",
+  "url": "https://www.prnewswire.com/news-releases/vertafores-industry-leading-personal-lines-rater-connects-hagerty-with-more-than-10-000-independent-agents-302969946.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Hagerty choosing a software vendor is immaterial to the stock.",
+  "why": "AI: Hagerty choosing a software vendor is immaterial to the stock."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BAC",
+  "headline": "JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-bank-of-america-to-56-50-from-59-50-ce7850dddb8bf02c",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "JPMorgan lowered its target to $56.50 from $59.50, which is negative news.",
+  "why": "AI: JPMorgan lowered its target to $56.50 from $59.50, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "KEY",
+  "headline": "JPMorgan Adjusts KeyCorp Price Target to $21.50 From $23.50",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-keycorp-price-target-to-21-50-from-23-50-ce7850ddd88ef12d",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "JPMorgan lowered its target to $21.50 from $23.50, which is negative news.",
+  "why": "AI: JPMorgan lowered its target to $21.50 from $23.50, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PTCT",
+  "headline": "PTC Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "url": "https://www.prnewswire.com/news-releases/health-latest-news/medical-pharmaceuticals-list/",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "A conference presentation announcement is not a catalyst.",
+  "why": "AI: A conference presentation announcement is not a catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PFE",
+  "headline": "Argus Adjusts Pfizer Price Target to $34",
+  "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-pfizer-to-34-from-40-ce7850ddd88ef123",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Argus cut its target to $34 from $40 despite keeping its Buy rating, which is negative news.",
+  "why": "AI: Argus cut its target to $34 from $40 despite keeping its Buy rating, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PJT",
+  "headline": "PJT Partners Served as Financial Advisor to Morgan Stanley Infrastructure Partners in Colovore Investment",
+  "url": "https://finviz.com/news/434796/morgan-stanley-infrastructure-partners-invests-in-us-data-center-owner-and-developer-colovore",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "PJT serving as advisor on a single deal is routine and immaterial.",
+  "why": "AI: PJT serving as advisor on a single deal is routine and immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PYPL",
+  "headline": "Autonomous Research Adjusts PayPal Price Target to $46 From $51",
+  "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-paypal-price-target-to-46-from-51-ce7850ddd88df427",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Autonomous Research cut its target to $46 from $51, which is negative news.",
+  "why": "AI: Autonomous Research cut its target to $46 from $51, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "LDOS",
+  "headline": "Leidos Appoints Michael Sion as Chief Strategy and Development Officer",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/leidos-names-michal-sion-new-strategy-and-development-officer-1036845769",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "A strategy officer appointment is not a price catalyst.",
+  "why": "AI: A strategy officer appointment is not a price catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "GS",
+  "headline": "Goldman Sachs Initiates Coverage on RS Group with Buy Rating",
+  "url": "https://www.marketscreener.com/news/goldman-sachs-kicks-off-rs-group-coverage-with-buy-rating-ce7850ddd88dfe24",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Goldman is the analyst here, not the subject; no GS event.",
+  "why": "AI: Goldman is the analyst here, not the subject; no GS event."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MA",
+  "headline": "Autonomous Research Adjusts Mastercard Price Target",
+  "url": "https://www.marketscreener.com/news/autonomous-research-adjusts-mastercard-price-target-to-700-from-704-ce7850ddd980f123",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Small price target cut, negative.",
+  "why": "AI: Small price target cut, negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PGR",
+  "headline": "Jefferies Adjusts Price Target on The Progressive Corporation",
+  "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-progressive-to-230-from-231-ce7850ddd88df320",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Trivial price target cut.",
+  "why": "AI: Trivial price target cut."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CSGP",
+  "headline": "Homes.com Releases November 2026 Housing Market Analysis",
+  "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Routine monthly housing report.",
+  "why": "AI: Routine monthly housing report."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TTWO",
+  "headline": "Global Fortune Wealth Management Initiates Coverage on Take-Two Interactive",
+  "url": "https://www.moomoo.com/hant/news/post/1007892156",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Neutral initiation from minor firm.",
+  "why": "AI: Neutral initiation from minor firm."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HON",
+  "headline": "BNP Paribas Adjusts Price Target on Honeywell International to $230 From $240",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-honeywell-international-to-230-from-240-ce7850ddd889f325",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Price target cut.",
+  "why": "AI: Price target cut."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "DHR",
+  "headline": "Genedata Announces Partnership with Astellas",
+  "url": "https://www.prnewswire.com/apac/news-releases/genedata-announces-new-partnership-to-automate-cmc-operations-302969873.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Small subsidiary partnership, immaterial.",
+  "why": "AI: Small subsidiary partnership, immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CBOE",
+  "headline": "Bank of Montreal Launches New Canadian Depositary Receipts on Cboe Canada",
+  "url": "https://www.newswire.ca/news-releases/bmo-launches-two-new-cdrs-with-exposure-to-analog-devices-and-spacex-889997955.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Routine new listing, immaterial.",
+  "why": "AI: Routine new listing, immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CBOE",
+  "headline": "WisdomTree Launches AI Infrastructure ETF on Cboe BZX Exchange",
+  "url": "https://www.fidelity.com/news/article/technology/202612170600BIZWIRE_USPR_____20261217_BW050164",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Routine ETF listing, immaterial.",
+  "why": "AI: Routine ETF listing, immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "MS",
+  "headline": "Morgan Stanley Infrastructure Partners Invests in Data Center Operator Colovore",
+  "url": "https://finviz.com/news/434796/morgan-stanley-infrastructure-partners-invests-in-us-data-center-owner-and-developer-colovore",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Small fund investment, immaterial to MS.",
+  "why": "AI: Small fund investment, immaterial to MS."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "CVS",
+  "headline": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures",
+  "url": "https://www.businesswire.com/newsroom/industry/health",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Small venture round, immaterial.",
+  "why": "AI: Small venture round, immaterial."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "GRMN",
+  "headline": "Garmin Launches Varia RearVue 820 Smart Tail Light",
+  "url": "https://endurance.biz/category/industry-news/",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Minor accessory launch.",
+  "why": "AI: Minor accessory launch."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "JEF",
+  "headline": "Jefferies Adjusts Price Target for Brown & Brown",
+  "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-brown-brown-price-target-to-72-from-68-ce7850ddd88df125",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The story is about Brown & Brown, not Jefferies; the ticker is mismatched.",
+  "why": "AI: The story is about Brown & Brown, not Jefferies; the ticker is mismatched."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WT",
+  "headline": "Morgan Stanley Adjusts WisdomTree Price Target to $23",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-wisdomtree-pt-to-23-from-25-maintains-equalweight-rating-ce7850ddd88ef120",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered, which is negative.",
+  "why": "AI: Price target was lowered, which is negative."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TROW",
+  "headline": "Morgan Stanley Adjusts T. Rowe Price Group Price Target to $105 From $112",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-t-rowe-price-group-pt-to-105-from-112-maintains-equalweight-rating-ce7850ddd88ef520",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was cut from $112 to $105.",
+  "why": "AI: Price target was cut from $112 to $105."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TER",
+  "headline": "Susquehanna Adjusts Teradyne Price Target to $500 From $550",
+  "url": "https://www.marketscreener.com/news/susquehanna-adjusts-teradyne-price-target-to-500-from-550-ce7850ddd981f122",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was cut from $550 to $500.",
+  "why": "AI: Price target was cut from $550 to $500."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "HIG",
+  "headline": "Jefferies Adjusts Price Target on The Hartford",
+  "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-hartford-insurance-group-to-136-from-139-ce7850ddd88df327",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered from $139 to $136.",
+  "why": "AI: Price target was lowered from $139 to $136."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "SEI",
+  "headline": "Morgan Stanley Adjusts Price Target on Solaris Energy Infrastructure to $98 From $102",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-solaris-energy-infrastructure-to-98-from-102-keeps-overwei-ce7850ddd88ff424",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered from $102 to $98.",
+  "why": "AI: Price target was lowered from $102 to $98."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "AAMI",
+  "headline": "Morgan Stanley Adjusts Acadian Asset Management Price Target",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-acadian-asset-management-pt-to-104-from-110-maintains-overweight-rating-ce7850ddd88ff122",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was cut from $110 to $104.",
+  "why": "AI: Price target was cut from $110 to $104."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PIPR",
+  "headline": "Piper Sandler Adjusts Henry Schein Price Target",
+  "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-henry-schein-price-target-to-110-from-104-ce7850ddd881f323",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The story is about Henry Schein, not Piper Sandler; the ticker is mismatched.",
+  "why": "AI: The story is about Henry Schein, not Piper Sandler; the ticker is mismatched."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "WSM",
+  "headline": "Argus Research Adjusts Williams-Sonoma Price Target to $215 From $250",
+  "url": "https://www.marketscreener.com/news/argus-research-adjusts-williams-sonoma-price-target-to-215-from-250-ce7850ddd88efe24",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered from $250 to $215.",
+  "why": "AI: Price target was lowered from $250 to $215."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ON",
+  "headline": "Wells Fargo Adjusts Price Target on ON Semiconductor to $85 From $90",
+  "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-on-semiconductor-to-85-from-90-ce7850ddd889f324",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered from $90 to $85.",
+  "why": "AI: Price target was lowered from $90 to $85."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "RF",
+  "headline": "JPMorgan Adjusts Price Target on Regions Financial to $29 From $31",
+  "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-regions-financial-to-29-from-31-ce7850dddb8bfe24",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered from $31 to $29.",
+  "why": "AI: Price target was lowered from $31 to $29."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "THC",
+  "headline": "Tenet Healthcare Insider Sells Shares Worth $1.43 Million",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-tenet-healthcare-verkaufte-aktien-im-wert-von-1-432-500-usd-wie-aus-einer-aktuellen-sec-ce7850dcd18ff426",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Insider selling of about $1.43 million is not a positive catalyst.",
+  "why": "AI: Insider selling of about $1.43 million is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "ROK",
+  "headline": "BNP Paribas Adjusts Price Target on Rockwell Automation to $470 From $520",
+  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-rockwell-automation-to-470-from-520-ce7850ddd88ff120",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target was lowered from $520 to $470.",
+  "why": "AI: Price target was lowered from $520 to $470."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "RVMD",
+  "headline": "Revolution Medicines Insider Sells Shares Worth $1.78 Million",
+  "url": "https://www.moomoo.com/ja/news/post/1007897335",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Insider selling of about $1.78 million is not a positive catalyst.",
+  "why": "AI: Insider selling of about $1.78 million is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "PPC",
+  "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
+  "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Investigation is bad news.",
+  "why": "AI: Investigation is bad news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "FIG",
+  "headline": "Morgan Stanley Adjusts Price Target on Figma to $20 From $33",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-figma-to-20-from-33-ce7850ddd88ef421",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Morgan Stanley cut its target sharply to $20 from $33, which is negative news.",
+  "why": "AI: Morgan Stanley cut its target sharply to $20 from $33, which is negative news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "LFST",
+  "headline": "LifeStance Health Releases Survey Findings on Holiday Mental Health Pressures",
+  "url": "https://www.prnewswire.com/news-releases/health-latest-news/mental-health-list/",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "A mental health survey release has no financial impact.",
+  "why": "AI: A mental health survey release has no financial impact."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TD",
+  "headline": "TD Bank Cited in DOJ Investigation Regarding Debanking Practices",
+  "url": "https://www.moomoo.com/news/post/1007900664/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Negative regulatory news.",
+  "why": "AI: Negative regulatory news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "BCE",
+  "headline": "BCE Inc. Reports Results of Series AK and AL Preferred Share Conversions",
+  "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/dividends-list/",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Routine preferred share administrative item.",
+  "why": "AI: Routine preferred share administrative item."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "LVS",
+  "headline": "Barclays Adjusts Las Vegas Sands Price Target to $45 From $50",
+  "url": "https://www.moomoo.com/news/post/1007913266/barclays-adjusts-las-vegas-sands-price-target-to-45-from",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Price target cut.",
+  "why": "AI: Price target cut."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "FIS",
+  "headline": "Autonomous Research Downgrades Fidelity National Information Services to Neutral",
+  "url": "https://www.marketscreener.com/news/autonomous-research-downgrades-fidelity-national-information-services-to-neutral-from-buy-28-price-ce7850ddd981fe24",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Downgrade to Neutral is bad news.",
+  "why": "AI: Downgrade to Neutral is bad news."
+ },
+ {
+  "t": "2026-12-17T14:35:08+00:00",
+  "symbol": "TROW",
+  "headline": "T. Rowe Price Economist Comments on Bank of England Policy",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-difficile-capire-riluttanza-boe-ad-alzare-tassi-t-rowe-price-202612171524018777",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Economist comment on Bank of England policy is macro opinion, not a company event.",
+  "why": "AI: Economist comment on Bank of England policy is macro opinion, not a company event."
  }
 ]
