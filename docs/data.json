@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T17:57:05+00:00",
+ "generated": "2026-12-17T18:01:40+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T17:57:05+00:00",
-  "last_run": "2026-12-17T17:57:04+00:00",
+  "last_success": "2026-12-17T18:01:40+00:00",
+  "last_run": "2026-12-17T18:01:38+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,14 +26,14 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 100052.7,
+  "equity": 100052.26,
   "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": 0.053,
-  "spy_pct": 3.951,
-  "day_pct": 0.053,
-  "spy_now": 716.66,
+  "total_pct": 0.052,
+  "spy_pct": 3.992,
+  "day_pct": 0.052,
+  "spy_now": 716.93,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
@@ -202,6 +202,10 @@
   {
    "t": "2026-12-17T17:45:00+00:00",
    "pct": 0.036
+  },
+  {
+   "t": "2026-12-17T18:00:00+00:00",
+   "pct": 0.054
   }
  ],
  "spy": [
@@ -367,16 +371,20 @@
   },
   {
    "t": "2026-12-17T17:45:00Z",
-   "pct": 3.95
+   "pct": 3.945
+  },
+  {
+   "t": "2026-12-17T18:00:00Z",
+   "pct": 3.971
   }
  ],
  "positions": [
   {
    "symbol": "CTAS",
    "qty": 22.0,
-   "value": 4930.64,
+   "value": 4930.2,
    "pct": 4.93,
-   "pl_pct": 1.08,
+   "pl_pct": 1.07,
    "planned_exit": "sell at 3:15 pm New York time today"
   }
  ],
