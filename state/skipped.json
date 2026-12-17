@@ -2718,5 +2718,85 @@
   "confidence": 30,
   "ai_view": "Morgan Stanley lowered its target sharply, which is negative news.",
   "why": "AI: Morgan Stanley lowered its target sharply, which is negative news."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "AEBI",
+  "headline": "Aebi Schmidt Secures Third High-Performance Snow Blower Order from Bane NOR",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423433/0/en/aebi-schmidt-group-to-supply-third-high-performance-snow-blower-for-norway-s-rail-network-worth-more-than-usd-10-million.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The Bane NOR order is just over $10M, which is small relative to company revenue. It is also a repeat order, so it is unlikely to move the stock further after today's 3.3% gain.",
+  "why": "AI: The Bane NOR order is just over $10M, which is small relative to company revenue. It is also a repeat order, so it is unlikely to move the stock further after today's 3.3% gain."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "LAES",
+  "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
+  "url": "https://www.morningstar.com/news/globe-newswire/9898084/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Moving the US subsidiary to Dallas is an administrative step with no revenue impact. Not a strong catalyst.",
+  "why": "AI: Moving the US subsidiary to Dallas is an administrative step with no revenue impact. Not a strong catalyst."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "LINK",
+  "headline": "LINK Mobility Appoints New CEO",
+  "url": "https://es.marketscreener.com/noticias/link-mobility-nombra-nuevo-consejero-delegado-ce7850ddd98bf721",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "CEO appointment with no details on who it is or why. Not a clear positive catalyst, and the ticker mapping to LINK Mobility is uncertain.",
+  "why": "AI: CEO appointment with no details on who it is or why. Not a clear positive catalyst, and the ticker mapping to LINK Mobility is uncertain."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "OVS",
+  "headline": "Equita Sim Raises Target Price for OVS",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ovs-equita-sim-alza-target-price-202612171716013034",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Equita made a tiny target raise (6.1 to 6.2 EUR) and kept its hold rating. The quoted price does not match OVS's euro price, so the ticker mapping is doubtful.",
+  "why": "AI: Equita made a tiny target raise (6.1 to 6.2 EUR) and kept its hold rating. The quoted price does not match OVS's euro price, so the ticker mapping is doubtful."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "BILL",
+  "headline": "Danske Bank Raises Price Target for Billerud",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The story is about Billerud (Sweden), but BILL is Bill Holdings, so the ticker is mismatched. The target raise is also minor.",
+  "why": "AI: The story is about Billerud (Sweden), but BILL is Bill Holdings, so the ticker is mismatched. The target raise is also minor."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "ATO",
+  "headline": "Atos Named a Leader in ISG Provider Lens Google Cloud Partner Ecosystem Report",
+  "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW033153",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The story is about Atos, but ATO is Atmos Energy, so the ticker is mismatched. An analyst-report recognition is not a material event anyway.",
+  "why": "AI: The story is about Atos, but ATO is Atmos Energy, so the ticker is mismatched. An analyst-report recognition is not a material event anyway."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "ACAD",
+  "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The story is about AcadeMedia, but ACAD is Acadia Pharmaceuticals, so the ticker is mismatched. Buying two preschools is also immaterial.",
+  "why": "AI: The story is about AcadeMedia, but ACAD is Acadia Pharmaceuticals, so the ticker is mismatched. Buying two preschools is also immaterial."
+ },
+ {
+  "t": "2026-12-17T16:33:37+00:00",
+  "symbol": "ABG",
+  "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock.",
+  "why": "AI: Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock."
  }
 ]

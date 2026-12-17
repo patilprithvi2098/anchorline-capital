@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T16:29:03+00:00",
+ "generated": "2026-12-17T16:33:48+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T16:29:03+00:00",
-  "last_run": "2026-12-17T16:29:00+00:00",
+  "last_success": "2026-12-17T16:33:48+00:00",
+  "last_run": "2026-12-17T16:33:35+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,18 +26,18 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 99988.9,
+  "equity": 99998.8,
   "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": -0.011,
-  "spy_pct": 3.638,
-  "day_pct": -0.011,
-  "spy_now": 714.5,
+  "total_pct": -0.001,
+  "spy_pct": 3.708,
+  "day_pct": -0.001,
+  "spy_now": 714.99,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 272,
+ "skipped_total": 280,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -178,6 +178,10 @@
   {
    "t": "2026-12-17T16:15:00+00:00",
    "pct": -0.014
+  },
+  {
+   "t": "2026-12-17T16:30:00+00:00",
+   "pct": -0.011
   }
  ],
  "spy": [
@@ -319,16 +323,20 @@
   },
   {
    "t": "2026-12-17T16:15:00Z",
-   "pct": 3.636
+   "pct": 3.628
+  },
+  {
+   "t": "2026-12-17T16:30:00Z",
+   "pct": 3.703
   }
  ],
  "positions": [
   {
    "symbol": "CTAS",
    "qty": 22.0,
-   "value": 4868.71,
-   "pct": 4.87,
-   "pl_pct": -0.19,
+   "value": 4879.27,
+   "pct": 4.88,
+   "pl_pct": 0.03,
    "planned_exit": "sell at 3:15 pm New York time today"
   }
  ],
@@ -362,86 +370,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "HBAN",
-   "headline": "JPMorgan Adjusts Huntington Bancshares Price Target to $16.50 From $18.00",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-huntington-bancshares-price-target-to-16-50-from-18-ce7850ddd88ef02d",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "JPMorgan lowered its target to $16.50 from $18.00, which is negative news.",
-   "why": "AI: JPMorgan lowered its target to $16.50 from $18.00, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "CFG",
-   "headline": "JPMorgan Adjusts Citizens Financial Price Target to $66.50 From $72.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-citizens-financial-price-target-to-66-50-from-72-50-ce7850dddb8bf121",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "JPMorgan lowered its target to $66.50 from $72.50, which is negative news.",
-   "why": "AI: JPMorgan lowered its target to $66.50 from $72.50, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "EQPT",
-   "headline": "EquipmentShare Named to Forbes' 'America's Best-In-State Companies 2027' List",
-   "url": "https://www.businesswire.com/newsroom/industry/automotive",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "A Forbes list recognition is not a material financial event.",
-   "why": "AI: A Forbes list recognition is not a material financial event."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "TFC",
-   "headline": "JPMorgan Adjusts Price Target on Truist Financial to $48.50 From $51.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-truist-financial-to-48-50-from-51-50-ce7850dddb8bff2c",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "JPMorgan lowered its target to $48.50 from $51.50, which is negative news.",
-   "why": "AI: JPMorgan lowered its target to $48.50 from $51.50, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "ZBH",
-   "headline": "Baird Adjusts Price Target on Zimmer Biomet",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-zimmer-biomet-to-112-from-114-ce7850ddd881f022",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Baird cut its target from $114 to $112, a minor negative.",
-   "why": "AI: Baird cut its target from $114 to $112, a minor negative."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "ISRG",
-   "headline": "Baird Adjusts Intuitive Surgical Price Target to $530 From $550",
-   "url": "https://www.marketscreener.com/news/baird-adjusts-intuitive-surgical-price-target-to-530-from-550-ce7850ddd881f62d",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Baird lowered its target to $530 from $550, which is negative news.",
-   "why": "AI: Baird lowered its target to $530 from $550, which is negative news."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "HGTY",
-   "headline": "Hagerty Selects Vertafore's PL Rating\u2122 for Personal Lines Insurance",
-   "url": "https://www.prnewswire.com/news-releases/vertafores-industry-leading-personal-lines-rater-connects-hagerty-with-more-than-10-000-independent-agents-302969946.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Hagerty choosing a software vendor is immaterial to the stock.",
-   "why": "AI: Hagerty choosing a software vendor is immaterial to the stock."
-  },
-  {
-   "t": "2026-12-17T14:35:08+00:00",
-   "symbol": "BAC",
-   "headline": "JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-bank-of-america-to-56-50-from-59-50-ce7850dddb8bf02c",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "JPMorgan lowered its target to $56.50 from $59.50, which is negative news.",
-   "why": "AI: JPMorgan lowered its target to $56.50 from $59.50, which is negative news."
-  },
   {
    "t": "2026-12-17T14:35:08+00:00",
    "symbol": "KEY",
@@ -1161,12 +1089,92 @@
    "confidence": 30,
    "ai_view": "Morgan Stanley lowered its target sharply, which is negative news.",
    "why": "AI: Morgan Stanley lowered its target sharply, which is negative news."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "AEBI",
+   "headline": "Aebi Schmidt Secures Third High-Performance Snow Blower Order from Bane NOR",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423433/0/en/aebi-schmidt-group-to-supply-third-high-performance-snow-blower-for-norway-s-rail-network-worth-more-than-usd-10-million.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The Bane NOR order is just over $10M, which is small relative to company revenue. It is also a repeat order, so it is unlikely to move the stock further after today's 3.3% gain.",
+   "why": "AI: The Bane NOR order is just over $10M, which is small relative to company revenue. It is also a repeat order, so it is unlikely to move the stock further after today's 3.3% gain."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "LAES",
+   "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
+   "url": "https://www.morningstar.com/news/globe-newswire/9898084/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "Moving the US subsidiary to Dallas is an administrative step with no revenue impact. Not a strong catalyst.",
+   "why": "AI: Moving the US subsidiary to Dallas is an administrative step with no revenue impact. Not a strong catalyst."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "LINK",
+   "headline": "LINK Mobility Appoints New CEO",
+   "url": "https://es.marketscreener.com/noticias/link-mobility-nombra-nuevo-consejero-delegado-ce7850ddd98bf721",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "CEO appointment with no details on who it is or why. Not a clear positive catalyst, and the ticker mapping to LINK Mobility is uncertain.",
+   "why": "AI: CEO appointment with no details on who it is or why. Not a clear positive catalyst, and the ticker mapping to LINK Mobility is uncertain."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "OVS",
+   "headline": "Equita Sim Raises Target Price for OVS",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ovs-equita-sim-alza-target-price-202612171716013034",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Equita made a tiny target raise (6.1 to 6.2 EUR) and kept its hold rating. The quoted price does not match OVS's euro price, so the ticker mapping is doubtful.",
+   "why": "AI: Equita made a tiny target raise (6.1 to 6.2 EUR) and kept its hold rating. The quoted price does not match OVS's euro price, so the ticker mapping is doubtful."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "BILL",
+   "headline": "Danske Bank Raises Price Target for Billerud",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The story is about Billerud (Sweden), but BILL is Bill Holdings, so the ticker is mismatched. The target raise is also minor.",
+   "why": "AI: The story is about Billerud (Sweden), but BILL is Bill Holdings, so the ticker is mismatched. The target raise is also minor."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "ATO",
+   "headline": "Atos Named a Leader in ISG Provider Lens Google Cloud Partner Ecosystem Report",
+   "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW033153",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The story is about Atos, but ATO is Atmos Energy, so the ticker is mismatched. An analyst-report recognition is not a material event anyway.",
+   "why": "AI: The story is about Atos, but ATO is Atmos Energy, so the ticker is mismatched. An analyst-report recognition is not a material event anyway."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "ACAD",
+   "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The story is about AcadeMedia, but ACAD is Acadia Pharmaceuticals, so the ticker is mismatched. Buying two preschools is also immaterial.",
+   "why": "AI: The story is about AcadeMedia, but ACAD is Acadia Pharmaceuticals, so the ticker is mismatched. Buying two preschools is also immaterial."
+  },
+  {
+   "t": "2026-12-17T16:33:37+00:00",
+   "symbol": "ABG",
+   "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock.",
+   "why": "AI: Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock."
   }
  ],
  "trust": {},
  "costs": {
   "2026-12-16": 0.2446,
-  "2026-12-17": 0.4078
+  "2026-12-17": 0.4342
  },
  "events": [
   {
