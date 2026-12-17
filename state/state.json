@@ -934,7 +934,8 @@
   146608952,
   146608951,
   146608950,
-  146608949
+  146608949,
+  146611737
  ],
  "seen_mail": [
   "<GJJtrimAXxWJgksc8Bkw2Q@notifications.google.com>",
@@ -1025,13 +1026,13 @@
    "CTAS"
   ]
  },
- "last_run": "2026-12-17T16:33:35+00:00",
+ "last_run": "2026-12-17T16:38:21+00:00",
  "start_equity": 100000.0,
  "start_date": "2026-12-16",
  "spy_start": 689.42,
- "last_success": "2026-12-17T16:33:48+00:00",
+ "last_success": "2026-12-17T16:38:26+00:00",
  "last_error": "",
- "news_cursor": "2026-12-17T16:33:37+00:00",
+ "news_cursor": "2026-12-17T16:38:26+00:00",
  "assets": {
   "MS": true,
   "LMT": true,
