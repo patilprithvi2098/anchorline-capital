@@ -17,7 +17,7 @@
   "price_seen": 223.5,
   "size_pct": 4.92,
   "buy_order_id": "b92c3fed-753d-4483-8352-349124619d6d",
-  "status": "open",
+  "status": "closed",
   "spy_entry": 706.68,
   "planned_exit": "sell at 3:15 pm New York time today",
   "sells": [
@@ -25,11 +25,19 @@
     "order_id": "ae559a0d-c891-40e1-ba1b-74d87edccf43",
     "why": "planned exit time reached",
     "spy": 718.32,
-    "price": null
+    "price": 224.08,
+    "qty": 22.0,
+    "at": "2026-12-17T20:15:43.265499732Z"
    }
   ],
   "entry_price": 221.724546,
   "filled_at": "2026-12-17T14:37:35.081439896Z",
-  "exit_reason": "planned exit time reached"
+  "exit_reason": "planned exit time reached",
+  "exit_price": 224.08,
+  "closed_at": "2026-12-17T20:15:43.265499732Z",
+  "pnl": 51.82,
+  "ret_pct": 1.06,
+  "spy_ret_pct": 1.65,
+  "beat_spy": false
  }
 ]
