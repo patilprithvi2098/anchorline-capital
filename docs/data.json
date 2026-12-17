@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T14:37:03+00:00",
+ "generated": "2026-12-17T14:41:38+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-17T14:37:03+00:00",
-  "last_run": "2026-12-17T14:35:05+00:00",
+  "last_success": "2026-12-17T14:41:37+00:00",
+  "last_run": "2026-12-17T14:41:36+00:00",
   "last_error": ""
  },
  "limits": {
@@ -26,14 +26,14 @@
   "daily_ai_cap_usd": 3.0
  },
  "account": {
-  "equity": 100000.0,
-  "cash": 95083.0,
+  "equity": 99973.72,
+  "cash": 95122.06,
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
-  "total_pct": 0.0,
-  "spy_pct": 2.475,
-  "day_pct": 0.0,
-  "spy_now": 706.68,
+  "total_pct": -0.026,
+  "spy_pct": 2.659,
+  "day_pct": -0.026,
+  "spy_now": 707.75,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
@@ -263,10 +263,19 @@
   },
   {
    "t": "2026-12-17T14:30:00Z",
-   "pct": 2.504
+   "pct": 2.673
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "symbol": "CTAS",
+   "qty": 22.0,
+   "value": 4849.02,
+   "pct": 4.85,
+   "pl_pct": -0.59,
+   "planned_exit": "sell at 3:15 pm New York time today"
+  }
+ ],
  "trades": [
   {
    "id": "al-146456064-CTAS",
@@ -280,12 +289,12 @@
    "confidence": 62,
    "reason": "Cintas reported Q2 revenue of $3.07B above expectations and raised full-year guidance. Stock is up only 2.8%, so there is room for further gains.",
    "opened_at": "2026-12-17T14:35:08+00:00",
-   "filled_at": null,
-   "qty": 22,
-   "entry_price": null,
+   "filled_at": "2026-12-17T14:37:35.081439896Z",
+   "qty": 22.0,
+   "entry_price": 221.724546,
    "size_pct": 4.92,
    "planned_exit": "sell at 3:15 pm New York time today",
-   "status": "ordered",
+   "status": "open",
    "closed_at": null,
    "exit_price": null,
    "exit_reason": null,

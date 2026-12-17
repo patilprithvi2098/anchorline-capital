@@ -13,13 +13,15 @@
   "reason": "Cintas reported Q2 revenue of $3.07B above expectations and raised full-year guidance. Stock is up only 2.8%, so there is room for further gains.",
   "gate": "passed all limits; 22 shares \u2248 4.9% of portfolio",
   "opened_at": "2026-12-17T14:35:08+00:00",
-  "qty": 22,
+  "qty": 22.0,
   "price_seen": 223.5,
   "size_pct": 4.92,
   "buy_order_id": "b92c3fed-753d-4483-8352-349124619d6d",
-  "status": "ordered",
+  "status": "open",
   "spy_entry": 706.68,
   "planned_exit": "sell at 3:15 pm New York time today",
-  "sells": []
+  "sells": [],
+  "entry_price": 221.724546,
+  "filled_at": "2026-12-17T14:37:35.081439896Z"
  }
 ]
