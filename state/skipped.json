@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "KRYS",
-  "headline": "Krystal Biotech Price Target Raised Following Positive Study Results",
-  "url": "https://cbonds.com/news/4235733/",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Vague analyst target raise on study results; the results are likely old news.",
-  "why": "AI: Vague analyst target raise on study results; the results are likely old news."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "SRE",
-  "headline": "BofA Adjusts Price Target on Sempra to $92 From $88, Keeps Buy Rating",
-  "url": "https://www.marketscreener.com/news/bofa-adjusts-price-target-on-sempra-to-92-from-88-keeps-buy-rating-ce7850ddd88ef22c",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Modest price target raise only.",
-  "why": "AI: Modest price target raise only."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
   "symbol": "VCTR",
   "headline": "Morgan Stanley Adjusts Victory Capital Price Target to $123",
   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-victory-capital-pt-to-123-from-109-maintains-equalweight-rating-ce7850ddd88ef22d",
@@ -3998,5 +3978,25 @@
   "confidence": 10,
   "ai_view": "A small regional expansion in Ghana by a Schneider unit is immaterial to a company of Schneider's size. It is also unclear that the SU ticker maps to Schneider (SU is Suncor on the NYSE).",
   "why": "AI: A small regional expansion in Ghana by a Schneider unit is immaterial to a company of Schneider's size. It is also unclear that the SU ticker maps to Schneider (SU is Suncor on the NYSE)."
+ },
+ {
+  "t": "2026-12-18T18:06:50+00:00",
+  "symbol": "DLN",
+  "headline": "UBS Boosts Derwent London Price Target, Maintains Sell Rating",
+  "url": "https://www.marketscreener.com/news/ubs-boosts-derwent-london-pt-keeps-sell-rating-ce7850d2d88af225",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "UBS raised its price target but kept a Sell rating, so this is not a real upgrade. It is also a UK listing, and the story gives no clear upward catalyst.",
+  "why": "AI: UBS raised its price target but kept a Sell rating, so this is not a real upgrade. It is also a UK listing, and the story gives no clear upward catalyst."
+ },
+ {
+  "t": "2026-12-18T18:06:50+00:00",
+  "symbol": "MANU",
+  "headline": "Manchester United in Talks With Football Regulator After Fan Protest Disrupts Match",
+  "url": "https://www.marketscreener.com/news/manchester-united-in-talks-with-football-regulator-after-fan-protest-disrupts-match-ce7850d2d88dff22",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Talks with the regulator after a fan protest disrupted a match are negative or neutral news. There is no catalyst that would lift the price.",
+  "why": "AI: Talks with the regulator after a fan protest disrupted a match are negative or neutral news. There is no catalyst that would lift the price."
  }
 ]
