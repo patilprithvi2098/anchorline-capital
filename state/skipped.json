@@ -1,135 +1,5 @@
 [
  {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "DPC",
-  "headline": "Morgan Stanley Adjusts Price Target on DPC Holdings PLC",
-  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-dpc-holdings-plc-to-42-from-47-maintains-equalweight-ratin-ce7850dcd888f124",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Morgan Stanley lowered its target from $47 to $42 and kept Equalweight. That is negative or neutral, not a catalyst.",
-  "why": "AI: Morgan Stanley lowered its target from $47 to $42 and kept Equalweight. That is negative or neutral, not a catalyst."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "EG",
-  "headline": "Citigroup Adjusts Price Target on Everest Group, Ltd.",
-  "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-everest-to-435-from-445-ce7850dcd88df424",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Citigroup cut its target from $445 to $435, which is mildly negative.",
-  "why": "AI: Citigroup cut its target from $445 to $435, which is mildly negative."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "ALL",
-  "headline": "The Allstate Corporation Announces New $5 Billion Share Repurchase Program",
-  "url": "https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html",
-  "source": "fiscal.ai",
-  "confidence": 58,
-  "ai_view": "Allstate authorized a new $5B buyback (~8% of market cap) after its $4B program, a meaningful capital return that should support shares.",
-  "why": "Limit: confidence 58 below 60 needed for this source"
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "NDAQ",
-  "headline": "Keefe, Bruyette & Woods Upgrades Nasdaq to Outperform",
-  "url": "https://www.marketscreener.com/news/keefe-bruyette-woods-upgrades-nasdaq-to-outperform-from-market-perform-price-target-is-130-ce7850ddd98ffe2c",
-  "source": "fiscal.ai",
-  "confidence": 57,
-  "ai_view": "KBW upgraded Nasdaq to Outperform with a $130 target, about 18% above the price. A major upgrade with the stock up only 1% should support further gains.",
-  "why": "Limit: confidence 57 below 60 needed for this source"
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "UBSI",
-  "headline": "Raymond James Upgrades United Bankshares to Strong Buy",
-  "url": "https://www.marketscreener.com/news/raymond-james-upgrades-united-bankshares-to-strong-buy-from-outperform-price-target-52-ce7850dcd08af620",
-  "source": "fiscal.ai",
-  "confidence": 56,
-  "ai_view": "Raymond James upgraded United Bankshares to Strong Buy with a $52 target, about 27% upside. A fresh upgrade on a mid-cap bank with the stock up only 1.2% could draw buying into the afternoon.",
-  "why": "Limit: confidence 56 below 60 needed for this source"
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "FDS",
-  "headline": "FactSet Board Approves $1 Billion Share Repurchase Authorization",
-  "url": "https://www.nasdaq.com/articles/factset-q1-net-income-rises-reaffirms-fy27-outlook",
-  "source": "fiscal.ai",
-  "confidence": 56,
-  "ai_view": "FactSet approved a new $1 billion buyback, roughly 8% of its market cap. A large repurchase should support the shares beyond today's 4% gain.",
-  "why": "Limit: confidence 56 below 60 needed for this source"
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "WULF",
-  "headline": "TeraWulf Announces Anthropic Lease and Sale of Abernathy Joint Venture Interest",
-  "url": "https://stockanalysis.com/private/fluidstack/",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "Stock is already up 7.6%, so the Anthropic lease news is largely priced in.",
-  "why": "AI: Stock is already up 7.6%, so the Anthropic lease news is largely priced in."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "FISV",
-  "headline": "Autonomous Research Upgrades Fiserv to Outperform",
-  "url": "https://www.marketscreener.com/news/autonomous-research-upgrades-fiserv-to-outperform-57-price-target-ce7850ddd981ff2c",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "Upgrade from a smaller firm, and the stock is down today, so the effect is muted.",
-  "why": "AI: Upgrade from a smaller firm, and the stock is down today, so the effect is muted."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "WAB",
-  "headline": "Wabtec Signs $370 Million Locomotive Agreement with Grupo Mexico Transportes",
-  "url": "https://www.barchart.com/press-releases/9326329/wabtec-signs-370-million-locomotive-agreement-with-grupo-mexico-transportes",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "A $370M contract is small relative to Wabtec's roughly $10B+ revenue.",
-  "why": "AI: A $370M contract is small relative to Wabtec's roughly $10B+ revenue."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "ATEX",
-  "headline": "Oppenheimer Initiates Coverage on Anterix With Outperform Rating",
-  "url": "https://www.marketscreener.com/news/oppenheimer-initiates-coverage-on-anterix-with-outperform-rating-170-price-target-ce7850ddd98fff2c",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Outperform initiation is already reflected in the 6.7% move today.",
-  "why": "AI: Outperform initiation is already reflected in the 6.7% move today."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "ONDS",
-  "headline": "Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operations",
-  "url": "https://www.morningstar.com/news/accesswire/1554905msn/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "FAA drone waiver for a subsidiary is a modest catalyst and the stock is already up 6.7%.",
-  "why": "AI: FAA drone waiver for a subsidiary is a modest catalyst and the stock is already up 6.7%."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "MDA",
-  "headline": "MDA Space Signs Multi-Year Radar Data Contract with New India Customer",
-  "url": "https://stockhouse.com/news/newswire/2026/12/17/mda-space-signs-multi-year-radar-data-contract-with-new-india-customer",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Contract size is not disclosed, so the impact is unclear.",
-  "why": "AI: Contract size is not disclosed, so the impact is unclear."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "WK",
-  "headline": "EY and Workiva Announce Strategic Alliance",
-  "url": "https://www.prnewswire.com/news-releases/ey-announces-alliance-with-workiva-to-help-cfos-accelerate-ai-transformation-with-trust-and-control-302969765.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Alliance has no financial terms, so the impact is vague.",
-  "why": "AI: Alliance has no financial terms, so the impact is vague."
- },
- {
   "t": "2026-12-17T14:35:08+00:00",
   "symbol": "TDS",
   "headline": "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets",
@@ -3998,5 +3868,135 @@
   "confidence": 20,
   "ai_view": "Wedbush downgraded Criteo to Neutral; a downgrade is negative news.",
   "why": "AI: Wedbush downgraded Criteo to Neutral; a downgrade is negative news."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "ITUB",
+  "headline": "HSBC Upgrades Ita\u00fa Unibanco Holding to Buy",
+  "url": "https://www.moomoo.com/hans/news/post/1008049413",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "HSBC upgrade to Buy is positive but a single broker upgrade on a large bank usually yields a modest, uncertain move; stock only +0.8%.",
+  "why": "AI: HSBC upgrade to Buy is positive but a single broker upgrade on a large bank usually yields a modest, uncertain move; stock only +0.8%."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "CAST",
+  "headline": "Castellum Divests Six Properties in Sweden",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/emilshus-uebernimmt-sechs-schwedische-gewerbeimmobilien-fuer-276-mio-sek-ce7850ddd08bff2c",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Small property sale (258M SEK) of Castellum; ticker mapping to $0.75 US listing is questionable and the event is minor.",
+  "why": "AI: Small property sale (258M SEK) of Castellum; ticker mapping to $0.75 US listing is questionable and the event is minor."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "MTX",
+  "headline": "MTU Aero Engines Submits Preliminary Expression of Interest for Melrose Industries",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427688-mtu-aero-interessiert-sich-fuer-britischen-luftfahrtkonzern-melrose-015.htm",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "MTU is the potential acquirer, not the target; acquirers typically don't rise on bids.",
+  "why": "AI: MTU is the potential acquirer, not the target; acquirers typically don't rise on bids."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "CAST",
+  "headline": "Susquehanna International Group Increases Ownership in Castellum",
+  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_ae23926a-959f-473c-9c25-d6f42fd5b4e9",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Routine ownership disclosure by a market maker; not a price-moving event.",
+  "why": "AI: Routine ownership disclosure by a market maker; not a price-moving event."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "KLAR",
+  "headline": "Klarna Bank Faces Expanded Regulatory Requirements After Deposit Growth in Sweden",
+  "url": "https://www.marketscreener.com/news/klarna-bank-faces-expanded-regulatory-requirements-after-deposit-growth-in-sweden-ce7850d2db88f72c",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Systemically important designation brings stricter requirements; not positive news.",
+  "why": "AI: Systemically important designation brings stricter requirements; not positive news."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "LTM",
+  "headline": "LATAM Airlines Taps Safran Electrical & Power for APU Generators Support on Entire Airbus Fleet",
+  "url": "https://www.marketscreener.com/news/latam-airlines-taps-safran-electrical-power-for-apu-generators-support-on-entire-airbus-fleet-ce7850d2d88af220",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Maintenance contract where LATAM is the customer; no revenue boost for LATAM.",
+  "why": "AI: Maintenance contract where LATAM is the customer; no revenue boost for LATAM."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "BNR",
+  "headline": "AlsterResearch Upgrades Brenntag to Buy Rating",
+  "url": "https://www.marketscreener.com/news/alsterresearch-upgrades-brenntag-to-buy-rating-ce7850d2d88af72c",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Stock already up 23.6% today and the ticker likely mismatched; move priced in.",
+  "why": "AI: Stock already up 23.6% today and the ticker likely mismatched; move priced in."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "RAA",
+  "headline": "RATIONAL Aktiengesellschaft: Directors' Dealings Notification",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_852cce38-60ee-41b7-8029-51dd23b72ddd",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Indirect partnership-interest transfer by an associated party; not a meaningful signal.",
+  "why": "AI: Indirect partnership-interest transfer by an associated party; not a meaningful signal."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "DAN",
+  "headline": "AlphaValue/Baader Europe Downgrades Danieli & C. Officine Meccaniche S.p.A.",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/danieli-c-officine-meccaniche-s-p-a-herabstufung-von-kaufen-auf-verkaufen-durch-alphavalue-baa-ce7850d2d88cfe2d",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Downgrade to Sell is bad news, and the ticker appears mismatched (already +9.8%).",
+  "why": "AI: Downgrade to Sell is bad news, and the ticker appears mismatched (already +9.8%)."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "MB",
+  "headline": "Mediobanca Research Raises Target Price for Seco",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-seco-mb-alza-target-price-202612181500027601",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story is about Seco, not Mediobanca; ticker mismatch.",
+  "why": "AI: Story is about Seco, not Mediobanca; ticker mismatch."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "MB",
+  "headline": "Mediobanca Research Increases Eni Target Price",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story is about Eni, not Mediobanca; ticker mismatch.",
+  "why": "AI: Story is about Eni, not Mediobanca; ticker mismatch."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "MB",
+  "headline": "Mediobanca Research Maintains Neutral Rating on Sesa",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-sesa-giudizi-confermati-dagli-analisti-dopo-i-conti-202612181132022629",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story is about Sesa neutral rating; not about Mediobanca.",
+  "why": "AI: Story is about Sesa neutral rating; not about Mediobanca."
+ },
+ {
+  "t": "2026-12-18T17:06:21+00:00",
+  "symbol": "SPG",
+  "headline": "Director's Dealings: Share Transaction by CEO and Associated Party",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-springer-nature-ag-&-co-kgaa-gvh-vermoegensverwaltungsgesellschaft-xxxiii-mbh-erwerb-von-aktien-von-franciscus-vrancken-peeters-dem-vorstandsvorsitzenden-des-emittenten-1036847808",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "CEO share sale at a German company, apparently mismatched to SPG; not positive.",
+  "why": "AI: CEO share sale at a German company, apparently mismatched to SPG; not positive."
  }
 ]
