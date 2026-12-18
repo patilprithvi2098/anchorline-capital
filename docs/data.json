@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T15:33:03+00:00",
+ "generated": "2026-12-18T15:37:40+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-18T15:33:02+00:00",
-  "last_run": "2026-12-18T15:32:56+00:00",
+  "last_success": "2026-12-18T15:37:40+00:00",
+  "last_run": "2026-12-18T15:37:36+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.533,
+  "spy_pct": 4.724,
   "day_pct": 0.0,
-  "spy_now": 720.685,
+  "spy_now": 721.94,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 451,
+ "skipped_total": 452,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -507,7 +507,7 @@
   },
   {
    "t": "2026-12-18T15:30:00Z",
-   "pct": 4.537
+   "pct": 4.689
   }
  ],
  "positions": [],
@@ -541,16 +541,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "SO",
-   "headline": "Mizuho Securities Adjusts Southern Company Price Target to $100 From $106",
-   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-southern-company-price-target-to-100-from-106-ce7850d2d88ff324",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Target lowered; negative.",
-   "why": "AI: Target lowered; negative."
-  },
   {
    "t": "2026-12-18T14:35:02+00:00",
    "symbol": "NA",
@@ -1340,6 +1330,16 @@
    "confidence": 30,
    "ai_view": "This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price.",
    "why": "AI: This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price."
+  },
+  {
+   "t": "2026-12-18T15:37:38+00:00",
+   "symbol": "RACE",
+   "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
+   "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The story is HSBC analyst commentary that the F80 ramp-up will drive Ferrari's FY27 profit. It is not a rating upgrade or a new company event, and the F80 ramp is already known, so it is unlikely to push the stock past the S&P 500 today.",
+   "why": "AI: The story is HSBC analyst commentary that the F80 ramp-up will drive Ferrari's FY27 profit. It is not a rating upgrade or a new company event, and the F80 ramp is already known, so it is unlikely to push the stock past the S&P 500 today."
   }
  ],
  "trust": {
@@ -1348,7 +1348,7 @@
  "costs": {
   "2026-12-16": 0.2446,
   "2026-12-17": 0.4892,
-  "2026-12-18": 0.3405
+  "2026-12-18": 0.3484
  },
  "events": [
   {

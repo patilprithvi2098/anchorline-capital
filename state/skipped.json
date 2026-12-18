@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-16T16:02:50+00:00",
-  "symbol": "CLBT",
-  "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
-  "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Cellebrite is the buyer spending $60M cash; not a clear upward catalyst.",
-  "why": "AI: Cellebrite is the buyer spending $60M cash; not a clear upward catalyst."
- },
- {
-  "t": "2026-12-16T16:02:50+00:00",
   "symbol": "AMZN",
   "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
@@ -3998,5 +3988,15 @@
   "confidence": 30,
   "ai_view": "This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price.",
   "why": "AI: This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price."
+ },
+ {
+  "t": "2026-12-18T15:37:38+00:00",
+  "symbol": "RACE",
+  "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
+  "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "The story is HSBC analyst commentary that the F80 ramp-up will drive Ferrari's FY27 profit. It is not a rating upgrade or a new company event, and the F80 ramp is already known, so it is unlikely to push the stock past the S&P 500 today.",
+  "why": "AI: The story is HSBC analyst commentary that the F80 ramp-up will drive Ferrari's FY27 profit. It is not a rating upgrade or a new company event, and the F80 ramp is already known, so it is unlikely to push the stock past the S&P 500 today."
  }
 ]
