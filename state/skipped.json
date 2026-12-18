@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-16T16:02:50+00:00",
-  "symbol": "AXP",
-  "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
-  "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "Card award; not material.",
-  "why": "AI: Card award; not material."
- },
- {
-  "t": "2026-12-16T16:02:50+00:00",
   "symbol": "AMD",
   "headline": "Deloitte and AMD Announce Strategic Relationship",
   "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
@@ -3998,5 +3988,15 @@
   "confidence": 15,
   "ai_view": "Small partner's FDA filing; immaterial to Thermo Fisher.",
   "why": "AI: Small partner's FDA filing; immaterial to Thermo Fisher."
+ },
+ {
+  "t": "2026-12-18T15:04:33+00:00",
+  "symbol": "ACN",
+  "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock.",
+  "why": "AI: Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock."
  }
 ]

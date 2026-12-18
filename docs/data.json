@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T14:59:50+00:00",
+ "generated": "2026-12-18T15:04:35+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-18T14:59:50+00:00",
-  "last_run": "2026-12-18T14:59:49+00:00",
+  "last_success": "2026-12-18T15:04:35+00:00",
+  "last_run": "2026-12-18T15:04:26+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.161,
+  "spy_pct": 4.135,
   "day_pct": 0.0,
-  "spy_now": 718.105,
+  "spy_now": 717.975,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 446,
+ "skipped_total": 447,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -262,6 +262,10 @@
   {
    "t": "2026-12-18T14:45:00+00:00",
    "pct": 0.052
+  },
+  {
+   "t": "2026-12-18T15:00:00+00:00",
+   "pct": 0.052
   }
  ],
  "spy": [
@@ -483,7 +487,11 @@
   },
   {
    "t": "2026-12-18T14:45:00Z",
-   "pct": 4.143
+   "pct": 4.164
+  },
+  {
+   "t": "2026-12-18T15:00:00Z",
+   "pct": 4.134
   }
  ],
  "positions": [],
@@ -517,16 +525,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "JEF",
-   "headline": "Oppenheimer Adjusts Price Target on Jefferies Financial to $65 From $71",
-   "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-price-target-on-jefferies-financial-to-65-from-71-keeps-outperform-rating-ce7850d2d88afe23",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Target lowered; negative.",
-   "why": "AI: Target lowered; negative."
-  },
   {
    "t": "2026-12-18T14:35:02+00:00",
    "symbol": "AEE",
@@ -1316,6 +1314,16 @@
    "confidence": 15,
    "ai_view": "Small partner's FDA filing; immaterial to Thermo Fisher.",
    "why": "AI: Small partner's FDA filing; immaterial to Thermo Fisher."
+  },
+  {
+   "t": "2026-12-18T15:04:33+00:00",
+   "symbol": "ACN",
+   "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock.",
+   "why": "AI: Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock."
   }
  ],
  "trust": {
@@ -1324,7 +1332,7 @@
  "costs": {
   "2026-12-16": 0.2446,
   "2026-12-17": 0.4892,
-  "2026-12-18": 0.3178
+  "2026-12-18": 0.3249
  },
  "events": [
   {
