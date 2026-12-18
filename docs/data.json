@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T15:28:23+00:00",
+ "generated": "2026-12-18T15:33:03+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-18T15:28:22+00:00",
-  "last_run": "2026-12-18T15:27:53+00:00",
+  "last_success": "2026-12-18T15:33:02+00:00",
+  "last_run": "2026-12-18T15:32:56+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.66,
+  "spy_pct": 4.533,
   "day_pct": 0.0,
-  "spy_now": 721.545,
+  "spy_now": 720.685,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 447,
+ "skipped_total": 451,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -270,6 +270,10 @@
   {
    "t": "2026-12-18T15:15:00+00:00",
    "pct": 0.052
+  },
+  {
+   "t": "2026-12-18T15:30:00+00:00",
+   "pct": 0.052
   }
  ],
  "spy": [
@@ -499,7 +503,11 @@
   },
   {
    "t": "2026-12-18T15:15:00Z",
-   "pct": 4.651
+   "pct": 4.668
+  },
+  {
+   "t": "2026-12-18T15:30:00Z",
+   "pct": 4.537
   }
  ],
  "positions": [],
@@ -533,46 +541,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "AEE",
-   "headline": "Mizuho Adjusts Price Target on Ameren to $118",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-ameren-to-118-from-123-ce7850d2d881ff27",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Target lowered; negative.",
-   "why": "AI: Target lowered; negative."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "CAT",
-   "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
-   "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Target cut sharply; negative.",
-   "why": "AI: Target cut sharply; negative."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "PPL",
-   "headline": "Mizuho Securities Adjusts PPL Price Target to $34 From $38",
-   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-ppl-price-target-to-34-from-38-ce7850d2d881f122",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Target lowered; negative.",
-   "why": "AI: Target lowered; negative."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "NA",
-   "headline": "National Bank Investments Announces Updated 2026 Annual Reinvested Capital Gains and Income Distributions",
-   "url": "https://www.newswire.ca/news-releases/national-bank-investments-announces-updated-estimated-2026-annual-reinvested-distributions-for-nbi-etfs-and-etf-series-of-nbi-funds-871068499.html",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Fund distribution notice; not a company event.",
-   "why": "AI: Fund distribution notice; not a company event."
-  },
   {
    "t": "2026-12-18T14:35:02+00:00",
    "symbol": "SO",
@@ -1332,6 +1300,46 @@
    "confidence": 20,
    "ai_view": "Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock.",
    "why": "AI: Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock."
+  },
+  {
+   "t": "2026-12-18T15:32:58+00:00",
+   "symbol": "DRTS",
+   "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
+   "source": "fiscal.ai",
+   "confidence": 58,
+   "ai_view": "Alpha Tau treated the first patients in its U.S. ReFOCUS prostate study, which triggered a $20M milestone payment from Tolmar. That is material non-dilutive cash for a small-cap, and the stock is up only 0.6% so far.",
+   "why": "Limit: confidence 58 below 62 needed for this source"
+  },
+  {
+   "t": "2026-12-18T15:32:58+00:00",
+   "symbol": "E",
+   "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "A target price raise by Mediobanca with no specifics is a minor event for a large-cap oil major. It is unlikely to drive outperformance over a few hours.",
+   "why": "AI: A target price raise by Mediobanca with no specifics is a minor event for a large-cap oil major. It is unlikely to drive outperformance over a few hours."
+  },
+  {
+   "t": "2026-12-18T15:32:58+00:00",
+   "symbol": "EQNR",
+   "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
+   "url": "https://www.moomoo.com/ja/news/post/1008014112",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "An LNG supply of about 300k tonnes a year is small relative to Equinor's size. The stock is already up 2.4% today, likely on the energy sector.",
+   "why": "AI: An LNG supply of about 300k tonnes a year is small relative to Equinor's size. The stock is already up 2.4% today, likely on the energy sector."
+  },
+  {
+   "t": "2026-12-18T15:32:58+00:00",
+   "symbol": "GLE",
+   "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Increases Stake in Rotork P.L.C.",
+   "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price.",
+   "why": "AI: This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price."
   }
  ],
  "trust": {
@@ -1340,7 +1348,7 @@
  "costs": {
   "2026-12-16": 0.2446,
   "2026-12-17": 0.4892,
-  "2026-12-18": 0.3249
+  "2026-12-18": 0.3405
  },
  "events": [
   {
