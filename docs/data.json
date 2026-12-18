@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T17:29:34+00:00",
+ "generated": "2026-12-18T17:34:15+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-18T17:29:34+00:00",
-  "last_run": "2026-12-18T17:29:31+00:00",
+  "last_success": "2026-12-18T17:34:15+00:00",
+  "last_run": "2026-12-18T17:34:06+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.566,
+  "spy_pct": 5.551,
   "day_pct": 0.0,
-  "spy_now": 727.91,
+  "spy_now": 727.63,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 504,
+ "skipped_total": 512,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -302,6 +302,10 @@
   {
    "t": "2026-12-18T17:15:00+00:00",
    "pct": 0.052
+  },
+  {
+   "t": "2026-12-18T17:30:00+00:00",
+   "pct": 0.052
   }
  ],
  "spy": [
@@ -563,7 +567,11 @@
   },
   {
    "t": "2026-12-18T17:15:00Z",
-   "pct": 5.596
+   "pct": 5.595
+  },
+  {
+   "t": "2026-12-18T17:30:00Z",
+   "pct": 5.552
   }
  ],
  "positions": [],
@@ -597,86 +605,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "LOW",
-   "headline": "Hisense Announces Lowe's-Exclusive Kitchen Upgrades",
-   "url": "https://www.prnewswire.com/news-releases/hisense-makes-holiday-hosting-easier-with-two-lowes-exclusive-kitchen-upgrades-302971702.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Exclusive appliance launch is immaterial for Lowe's.",
-   "why": "AI: Exclusive appliance launch is immaterial for Lowe's."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "T",
-   "headline": "Siyata PTT Launches SD7 Ultra 5G Handset for FirstNet",
-   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Third-party handset launch on FirstNet; immaterial to AT&T.",
-   "why": "AI: Third-party handset launch on FirstNet; immaterial to AT&T."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "DVN",
-   "headline": "Devon Energy Announces Mandatory Conversion of Series A Preferred Stock",
-   "url": "https://www.morningstar.com/news/globe-newswire/9898709/devon-announces-mandatory-conversion-of-8-18-series-a-cumulative-perpetual-convertible-preferred-stock",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Mechanical preferred conversion, possibly dilutive.",
-   "why": "AI: Mechanical preferred conversion, possibly dilutive."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "CCL",
-   "headline": "Holland America Line Announces 2028-29 Year-Round Europe Cruise Itineraries",
-   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_389b0d50-b0a0-46c0-8826-e71c4433796a",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine itinerary announcement.",
-   "why": "AI: Routine itinerary announcement."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "FISV",
-   "headline": "Fiserv Launches Post-Quantum Security Practice",
-   "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Minor service practice launch.",
-   "why": "AI: Minor service practice launch."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "NVDA",
-   "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
-   "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Export compliance request; not positive.",
-   "why": "AI: Export compliance request; not positive."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "ULTA",
-   "headline": "Osmosis Beauty Launches Products on Ulta.com",
-   "url": "https://www.prnewswire.com/news-releases/osmosis-accelerates-retail-expansion-with-ulta-partnership-302971346.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Small brand added to site; immaterial.",
-   "why": "AI: Small brand added to site; immaterial."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "RTX",
-   "headline": "RTX Awards Tomahawk Component Subcontract to GM Defense",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "RTX awarding a subcontract is not new revenue for RTX.",
-   "why": "AI: RTX awarding a subcontract is not new revenue for RTX."
-  },
   {
    "t": "2026-12-18T14:35:02+00:00",
    "symbol": "GOOG",
@@ -1396,6 +1324,86 @@
    "confidence": 10,
    "ai_view": "CEO share sale at a German company, apparently mismatched to SPG; not positive.",
    "why": "AI: CEO share sale at a German company, apparently mismatched to SPG; not positive."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "ACN",
+   "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
+   "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Mixed price target adjustments after results that are already reflected in the +5.1% move; direction of changes unclear.",
+   "why": "AI: Mixed price target adjustments after results that are already reflected in the +5.1% move; direction of changes unclear."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "YOU",
+   "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
+   "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Routine survey data on Veganuary; not a company-level financial event.",
+   "why": "AI: Routine survey data on Veganuary; not a company-level financial event."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "YOU",
+   "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
+   "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Routine shopping survey publication; no impact on YouGov's fundamentals.",
+   "why": "AI: Routine shopping survey publication; no impact on YouGov's fundamentals."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "YOU",
+   "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
+   "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Routine beer rankings release; not material news.",
+   "why": "AI: Routine beer rankings release; not material news."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "AMS",
+   "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Routine Form 8.5 dealing disclosure by a trader; no new event.",
+   "why": "AI: Routine Form 8.5 dealing disclosure by a trader; no new event."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "AZN",
+   "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Ongoing early-stage Phase 1/2 trial; not material for a large pharma company.",
+   "why": "AI: Ongoing early-stage Phase 1/2 trial; not material for a large pharma company."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "FSTA",
+   "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Director bought only 32 shares; immaterial.",
+   "why": "AI: Director bought only 32 shares; immaterial."
+  },
+  {
+   "t": "2026-12-18T17:34:09+00:00",
+   "symbol": "CPRI",
+   "headline": "Baird Downgrades Capri Holdings to Neutral",
+   "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Baird downgraded Capri to Neutral; bad news, not a buy catalyst.",
+   "why": "AI: Baird downgraded Capri to Neutral; bad news, not a buy catalyst."
   }
  ],
  "trust": {
@@ -1404,7 +1412,7 @@
  "costs": {
   "2026-12-16": 0.2446,
   "2026-12-17": 0.4892,
-  "2026-12-18": 0.4739
+  "2026-12-18": 0.4956
  },
  "events": [
   {

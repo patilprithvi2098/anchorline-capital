@@ -1,86 +1,6 @@
 [
  {
   "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "TDS",
-  "headline": "Hawk Ridge Capital Management Calls for Sale Process of Array Digital Infrastructure Assets",
-  "url": "https://www.moomoo.com/news/post/1007902276/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Activist letter targets Array, not directly TDS; the effect is speculative.",
-  "why": "AI: Activist letter targets Array, not directly TDS; the effect is speculative."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "ANET",
-  "headline": "UBS Identifies Arista Networks as a Top Pick for AI Infrastructure",
-  "url": "https://www.milanofinanza.it/news/ubs-svela-11-azioni-top-per-il-2027-upside-potenziale-fino-al-68-202612171134481583",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "UBS named Arista a top AI pick, but this is not a rating change. The stock is already up 2.9% today.",
-  "why": "AI: UBS named Arista a top AI pick, but this is not a rating change. The stock is already up 2.9% today."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "REGN",
-  "headline": "BMO Capital Adjusts Regeneron Pharmaceuticals Price Target to $1,200 From $1,050",
-  "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-regeneron-pharmaceuticals-price-target-to-1-200-from-1-050-ce7850ddd881f523",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Target raise without a rating change is a modest catalyst.",
-  "why": "AI: Target raise without a rating change is a modest catalyst."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "DGX",
-  "headline": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
-  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_0441378c-393f-4ea1-8478-8552552ef451",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Apple Health integration is unlikely to move earnings materially.",
-  "why": "AI: Apple Health integration is unlikely to move earnings materially."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "GEHC",
-  "headline": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance",
-  "url": "https://www.businesswire.com/newsroom/industry/health",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "The partnership has no disclosed value and is likely immaterial.",
-  "why": "AI: The partnership has no disclosed value and is likely immaterial."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "HAL",
-  "headline": "Shell Selects Halliburton for Deepwater Completions Project in Malaysia",
-  "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Contract value undisclosed and likely small relative to Halliburton's size.",
-  "why": "AI: Contract value undisclosed and likely small relative to Halliburton's size."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "VLTO",
-  "headline": "BNP Paribas Adjusts Price Target on Veralto to $145 From $130",
-  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-veralto-to-145-from-130-ce7850ddd888f625",
-  "source": "fiscal.ai",
-  "confidence": 38,
-  "ai_view": "Price target raise without a rating change is a weak catalyst.",
-  "why": "AI: Price target raise without a rating change is a weak catalyst."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "KIM",
-  "headline": "Mizuho Adjusts Price Target on Kimco Realty to $26 From $23",
-  "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-kimco-realty-to-26-from-23-ce7850ddd98ef324",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Price target raise without a rating change; modest catalyst, and the stock is down today.",
-  "why": "AI: Price target raise without a rating change; modest catalyst, and the stock is down today."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
   "symbol": "BULL",
   "headline": "Webull Expands Partnership with X to Integrate Real-Time Market Sentiment",
   "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html",
@@ -3998,5 +3918,85 @@
   "confidence": 10,
   "ai_view": "CEO share sale at a German company, apparently mismatched to SPG; not positive.",
   "why": "AI: CEO share sale at a German company, apparently mismatched to SPG; not positive."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "ACN",
+  "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
+  "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Mixed price target adjustments after results that are already reflected in the +5.1% move; direction of changes unclear.",
+  "why": "AI: Mixed price target adjustments after results that are already reflected in the +5.1% move; direction of changes unclear."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "YOU",
+  "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
+  "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine survey data on Veganuary; not a company-level financial event.",
+  "why": "AI: Routine survey data on Veganuary; not a company-level financial event."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "YOU",
+  "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
+  "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine shopping survey publication; no impact on YouGov's fundamentals.",
+  "why": "AI: Routine shopping survey publication; no impact on YouGov's fundamentals."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "YOU",
+  "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
+  "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine beer rankings release; not material news.",
+  "why": "AI: Routine beer rankings release; not material news."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "AMS",
+  "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
+  "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine Form 8.5 dealing disclosure by a trader; no new event.",
+  "why": "AI: Routine Form 8.5 dealing disclosure by a trader; no new event."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "AZN",
+  "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
+  "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Ongoing early-stage Phase 1/2 trial; not material for a large pharma company.",
+  "why": "AI: Ongoing early-stage Phase 1/2 trial; not material for a large pharma company."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "FSTA",
+  "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Director bought only 32 shares; immaterial.",
+  "why": "AI: Director bought only 32 shares; immaterial."
+ },
+ {
+  "t": "2026-12-18T17:34:09+00:00",
+  "symbol": "CPRI",
+  "headline": "Baird Downgrades Capri Holdings to Neutral",
+  "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Baird downgraded Capri to Neutral; bad news, not a buy catalyst.",
+  "why": "AI: Baird downgraded Capri to Neutral; bad news, not a buy catalyst."
  }
 ]
