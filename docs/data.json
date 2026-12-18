@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T16:28:54+00:00",
+ "generated": "2026-12-18T16:33:38+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-18T16:28:54+00:00",
-  "last_run": "2026-12-18T16:28:53+00:00",
+  "last_success": "2026-12-18T16:33:38+00:00",
+  "last_run": "2026-12-18T16:33:27+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.339,
+  "spy_pct": 5.37,
   "day_pct": 0.0,
-  "spy_now": 726.23,
+  "spy_now": 726.435,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 481,
+ "skipped_total": 491,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -286,6 +286,10 @@
   {
    "t": "2026-12-18T16:15:00+00:00",
    "pct": 0.052
+  },
+  {
+   "t": "2026-12-18T16:30:00+00:00",
+   "pct": 0.052
   }
  ],
  "spy": [
@@ -531,7 +535,11 @@
   },
   {
    "t": "2026-12-18T16:15:00Z",
-   "pct": 5.31
+   "pct": 5.32
+  },
+  {
+   "t": "2026-12-18T16:30:00Z",
+   "pct": 5.366
   }
  ],
  "positions": [],
@@ -565,106 +573,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "KO",
-   "headline": "Bank of America Securities Raises Price Target for The Coca-Cola Company",
-   "url": "https://www.moomoo.com/ja/news/post/1008043984/bofa-securities-maintains-coca-cola-kous-with-buy-rating-raises",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Price target raise on reiterated rating; weak catalyst.",
-   "why": "AI: Price target raise on reiterated rating; weak catalyst."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "ARAY",
-   "headline": "Accuray Incorporated Reports Q4 2026 Earnings",
-   "url": "https://toalpha.tw/en/us/ARAY",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Already up 10.9% today, and the story gives no beat details.",
-   "why": "AI: Already up 10.9% today, and the story gives no beat details."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "GPOR",
-   "headline": "Mizuho Securities Downgrades Gulfport Energy to Neutral",
-   "url": "https://www.moomoo.com/ja/news/post/1008053234",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Downgrade to neutral is negative news.",
-   "why": "AI: Downgrade to neutral is negative news."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "BKD",
-   "headline": "BofA Securities Adjusts Brookdale Senior Living Price Target",
-   "url": "https://www.moomoo.com/hans/news/post/1008054885",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target lowered; negative.",
-   "why": "AI: Price target lowered; negative."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "ED",
-   "headline": "Mizuho Adjusts Price Target on Consolidated Edison to $117 From $124",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-consolidated-edison-to-117-from-124-ce7850d2d881f022",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target lowered; negative.",
-   "why": "AI: Price target lowered; negative."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "MGM",
-   "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
-   "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-mgm-resorts-international-to-44-from-46-ce7850d2d88af126",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target lowered.",
-   "why": "AI: Price target lowered."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "ARE",
-   "headline": "Voyageur Services and Aecon Announce Indigenous-Led Partnership",
-   "url": "https://www.einnews.com/pr_news/963311810/voyageur-services-and-aecon-form-indigenous-led-partnership-for-integrated-solutions-for-civil-energy-defence-projects",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Story is about Aecon, not Alexandria; symbol mismatch.",
-   "why": "AI: Story is about Aecon, not Alexandria; symbol mismatch."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "WYNN",
-   "headline": "Macquarie Adjusts Price Target on Wynn Resorts to $120 From $128",
-   "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-wynn-resorts-to-120-from-128-ce7850d2d888ff25",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target lowered.",
-   "why": "AI: Price target lowered."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "LYB",
-   "headline": "Citigroup Adjusts Price Target on LyondellBasell Industries to $50 From $62",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-lyondellbasell-industries-to-50-from-62-ce7850d2d889f623",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Citigroup cut target to $50 from $62; negative.",
-   "why": "AI: Citigroup cut target to $50 from $62; negative."
-  },
-  {
-   "t": "2026-12-18T14:35:02+00:00",
-   "symbol": "IFF",
-   "headline": "Citigroup Adjusts Price Target on International Flavors & Fragrances to $95 From $105",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-international-flavors-fragrances-to-95-from-105-ce7850d2d888fe25",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target cut is bad news.",
-   "why": "AI: Price target cut is bad news."
-  },
   {
    "t": "2026-12-18T14:35:02+00:00",
    "symbol": "APD",
@@ -1364,6 +1272,106 @@
    "confidence": 30,
    "ai_view": "Price target was lowered.",
    "why": "AI: Price target was lowered."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "ADSE",
+   "headline": "ADS-TEC Energy Reports Over 300% Growth in Battery Storage Order Intake",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/batteries",
+   "source": "fiscal.ai",
+   "confidence": 57,
+   "ai_view": "ADS-TEC says 2026 battery storage order intake exceeded EUR 40M, up more than 300% from 2025. This is new company-specific growth news, and the stock is flat so far today.",
+   "why": "Limit: confidence 57 below 62 needed for this source"
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "ADSE",
+   "headline": "ADS-TEC Energy Secures Building Permit for Large-Scale Battery Storage Project",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ads-tec-energy-secures-building-permit-for-one-of-europes-largest-battery-storage-projects-1036847332",
+   "source": "fiscal.ai",
+   "confidence": 50,
+   "ai_view": "Positive permit for a 1 GW battery project, but we are already buying ADSE on the order-intake story, so this would duplicate the position.",
+   "why": "AI: Positive permit for a 1 GW battery project, but we are already buying ADSE on the order-intake story, so this would duplicate the position."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "AIR",
+   "headline": "VietJet Resumes Aircraft Deliveries from Airbus and Boeing Following Settlement",
+   "url": "https://www.moomoo.com/hans/news/post/1008029344/market-chatter-boeing-airbus-aircraft-deliveries-to-vietjet-set-to",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The ticker AIR is AAR Corp, not Airbus, and the story is about VietJet resuming deliveries, which is not material for this stock.",
+   "why": "AI: The ticker AIR is AAR Corp, not Airbus, and the story is about VietJet resuming deliveries, which is not material for this stock."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "AIR",
+   "headline": "Airbus Delivers First of Two A350-900 Aircraft to Aircalin",
+   "url": "https://www.marketscreener.com/news/airbus-delivers-first-of-two-a350-900-aircraft-to-new-caledonia-s-aircalin-ce7850d2db8ef32d",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A routine Airbus delivery, and AIR is AAR Corp, not Airbus, so the ticker does not match the company.",
+   "why": "AI: A routine Airbus delivery, and AIR is AAR Corp, not Airbus, so the ticker does not match the company."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "ATO",
+   "headline": "Atos Group Appoints Mahesh Chandra as Head of North America",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424437/0/fr/atos-group-nomme-mahesh-chandra-directeur-am%C3%A9rique-du-nord.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "ATO is Atmos Energy, not Atos Group, and a regional executive appointment is not a price catalyst.",
+   "why": "AI: ATO is Atmos Energy, not Atos Group, and a regional executive appointment is not a price catalyst."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "DEO",
+   "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
+   "url": "https://www.prnewswire.com/news-releases/show-up-not-show-off-what-holiday-guests-really-want-according-to-new-research-302971805.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A marketing survey for a product line is not material news.",
+   "why": "AI: A marketing survey for a product line is not material news."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "BCS",
+   "headline": "Barclays Adjusts Moncler Price Target",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "This is Barclays' price target on Moncler, which says nothing about Barclays' own business.",
+   "why": "AI: This is Barclays' price target on Moncler, which says nothing about Barclays' own business."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "BCS",
+   "headline": "Barclays Private Bank Releases 2027 Bond Market Outlook",
+   "url": "https://www.finanzen.ch/nachrichten/obligationen/barclays-analyse-die-top-chancen-und-die-groessten-risiken-fuer-anleihen-in-2027-1036845029",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A bond market outlook is macro commentary, not a company event.",
+   "why": "AI: A bond market outlook is macro commentary, not a company event."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "HACK",
+   "headline": "Notice of Extra General Meeting for Hacksaw AB",
+   "url": "https://www.morningstar.com/news/accesswire/1555550msn/notice-of-extra-general-meeting-in-hacksaw-ab",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "HACK is a cybersecurity ETF, not Hacksaw AB, and a meeting notice is not a catalyst.",
+   "why": "AI: HACK is a cybersecurity ETF, not Hacksaw AB, and a meeting notice is not a catalyst."
+  },
+  {
+   "t": "2026-12-18T16:33:29+00:00",
+   "symbol": "CRTO",
+   "headline": "Wedbush Downgrades Criteo S.A. to Neutral",
+   "url": "https://www.marketscreener.com/news/wedbush-downgrades-criteo-sa-to-neutral-from-outperform-adjusts-price-target-to-27-50-from-21-ce7850d2d98cf523",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Wedbush downgraded Criteo to Neutral; a downgrade is negative news.",
+   "why": "AI: Wedbush downgraded Criteo to Neutral; a downgrade is negative news."
   }
  ],
  "trust": {
@@ -1372,7 +1380,7 @@
  "costs": {
   "2026-12-16": 0.2446,
   "2026-12-17": 0.4892,
-  "2026-12-18": 0.412
+  "2026-12-18": 0.4404
  },
  "events": [
   {

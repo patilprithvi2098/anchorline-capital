@@ -1,105 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:36:29+00:00",
-  "symbol": "FAN",
-  "headline": "Barclays Reaffirms Buy Rating for Volution Group plc",
-  "url": "https://de.marketscreener.com/boerse-nachrichten/volution-group-plc-barclays-bekraeftigt-seine-kaufempfehlung-ce7850dcd888f726",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Barclays reiterated an existing Buy rating, which is not new information. The ticker also appears to be mismatched with an ETF.",
-  "why": "AI: Barclays reiterated an existing Buy rating, which is not new information. The ticker also appears to be mismatched with an ETF."
- },
- {
-  "t": "2026-12-16T17:36:29+00:00",
-  "symbol": "IPO",
-  "headline": "IP Group Provides Update on Anti-Obesity Drug Royalty Portfolio",
-  "url": "https://www.voxmarkets.com/articles/equity-development-ip-group-a-deep-dive-into-obesity-drug-royalties-from-pfizer",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "This is a vague update on a royalty portfolio with no specific new deal or payment. The ticker likely refers to an ETF rather than IP Group.",
-  "why": "AI: This is a vague update on a royalty portfolio with no specific new deal or payment. The ticker likely refers to an ETF rather than IP Group."
- },
- {
-  "t": "2026-12-16T17:36:29+00:00",
-  "symbol": "CSHR",
-  "headline": "CoinShares Insider Executes Stock Sale",
-  "url": "https://www.marketscreener.com/news/coinshares-insider-sold-shares-worth-545-657-according-to-a-recent-sec-filing-ce7850dfde8ef125",
-  "source": "fiscal.ai",
-  "confidence": 25,
-  "ai_view": "An insider sold about $546K of stock. That is mildly negative, not a catalyst.",
-  "why": "AI: An insider sold about $546K of stock. That is mildly negative, not a catalyst."
- },
- {
-  "t": "2026-12-16T17:36:29+00:00",
-  "symbol": "TEL",
-  "headline": "Barclays Downgrades TE Connectivity to Equalweight",
-  "url": "https://www.marketscreener.com/news/barclays-downgrades-te-connectivity-to-equalweight-price-target-is-242-ce7850dcda8bfe22",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal.",
-  "why": "AI: Barclays downgraded TE Connectivity to Equalweight, which is negative news and not a buy signal."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "RNR",
-  "headline": "BofA Securities Adjusts RenaissanceRe Price Target to $466",
-  "url": "https://www.marketscreener.com/news/renaissancere-seen-stepping-up-buybacks-as-property-catastrophe-renewals-ease-bofa-says-ce7850dcda8ff123",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "BofA made a small target raise ($455 to $466) on an existing Buy rating. It is too minor to move the stock.",
-  "why": "AI: BofA made a small target raise ($455 to $466) on an existing Buy rating. It is too minor to move the stock."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "GLNG",
-  "headline": "Golar LNG Closes $960 Million Refinancing for FLNG Hilli",
-  "url": "https://www.globenewswire.com/news-release/2026/12/16/3422578/0/en/golar-lng-closes-960-million-flng-hilli-refinancing.html",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "The $960M sale-leaseback refinancing of FLNG Hilli is a financing event, not a clear earnings catalyst.",
-  "why": "AI: The $960M sale-leaseback refinancing of FLNG Hilli is a financing event, not a clear earnings catalyst."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "IAG",
-  "headline": "UK Aviation Regulator Proposes Heathrow Fee Cap Below Airport's Demands",
-  "url": "https://de.marketscreener.com/boerse-nachrichten/nachrichten/UBERBLICK-am-Morgen-Konjunktur-Zentralbanken-Politik-54957203/?utm_medium=RSS&utm_source=googlenews&utm_content=20261216",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "This is a regulatory story about Heathrow fees with only an indirect effect on IAG. The stock is down 2.3% today.",
-  "why": "AI: This is a regulatory story about Heathrow fees with only an indirect effect on IAG. The stock is down 2.3% today."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "PSO",
-  "headline": "Pearson Hosts Roundtable on AI in Education",
-  "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "A roundtable discussion on AI in education is not a material event.",
-  "why": "AI: A roundtable discussion on AI in education is not a material event."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "OR",
-  "headline": "L'Or\u00e9al to Acquire 10% Stake in Giorgio Armani",
-  "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "L'Or\u00e9al is the buyer of a 10% Armani stake. A minority stake purchase is not a clear positive for the acquirer, and the stock is down 2.5%.",
-  "why": "AI: L'Or\u00e9al is the buyer of a 10% Armani stake. A minority stake purchase is not a clear positive for the acquirer, and the stock is down 2.5%."
- },
- {
-  "t": "2026-12-16T18:04:08+00:00",
-  "symbol": "EZJ",
-  "headline": "Apollo's Bid for easyJet Expected to Receive EU Competition Approval",
-  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Ftesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16",
-  "source": "fiscal.ai",
-  "confidence": 25,
-  "ai_view": "EU approval of Apollo's bid is reportedly near, but the stock is down 21.6% today, suggesting other bad news. The approval was also expected.",
-  "why": "AI: EU approval of Apollo's bid is reportedly near, but the stock is down 21.6% today, suggesting other bad news. The approval was also expected."
- },
- {
   "t": "2026-12-16T18:04:08+00:00",
   "symbol": "DPC",
   "headline": "Morgan Stanley Adjusts Price Target on DPC Holdings PLC",
@@ -3998,5 +3898,105 @@
   "confidence": 30,
   "ai_view": "Price target was lowered.",
   "why": "AI: Price target was lowered."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "ADSE",
+  "headline": "ADS-TEC Energy Reports Over 300% Growth in Battery Storage Order Intake",
+  "url": "https://www.businesswire.com/newsroom/industry/technology/batteries",
+  "source": "fiscal.ai",
+  "confidence": 57,
+  "ai_view": "ADS-TEC says 2026 battery storage order intake exceeded EUR 40M, up more than 300% from 2025. This is new company-specific growth news, and the stock is flat so far today.",
+  "why": "Limit: confidence 57 below 62 needed for this source"
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "ADSE",
+  "headline": "ADS-TEC Energy Secures Building Permit for Large-Scale Battery Storage Project",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ads-tec-energy-secures-building-permit-for-one-of-europes-largest-battery-storage-projects-1036847332",
+  "source": "fiscal.ai",
+  "confidence": 50,
+  "ai_view": "Positive permit for a 1 GW battery project, but we are already buying ADSE on the order-intake story, so this would duplicate the position.",
+  "why": "AI: Positive permit for a 1 GW battery project, but we are already buying ADSE on the order-intake story, so this would duplicate the position."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "AIR",
+  "headline": "VietJet Resumes Aircraft Deliveries from Airbus and Boeing Following Settlement",
+  "url": "https://www.moomoo.com/hans/news/post/1008029344/market-chatter-boeing-airbus-aircraft-deliveries-to-vietjet-set-to",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The ticker AIR is AAR Corp, not Airbus, and the story is about VietJet resuming deliveries, which is not material for this stock.",
+  "why": "AI: The ticker AIR is AAR Corp, not Airbus, and the story is about VietJet resuming deliveries, which is not material for this stock."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "AIR",
+  "headline": "Airbus Delivers First of Two A350-900 Aircraft to Aircalin",
+  "url": "https://www.marketscreener.com/news/airbus-delivers-first-of-two-a350-900-aircraft-to-new-caledonia-s-aircalin-ce7850d2db8ef32d",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "A routine Airbus delivery, and AIR is AAR Corp, not Airbus, so the ticker does not match the company.",
+  "why": "AI: A routine Airbus delivery, and AIR is AAR Corp, not Airbus, so the ticker does not match the company."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "ATO",
+  "headline": "Atos Group Appoints Mahesh Chandra as Head of North America",
+  "url": "https://www.globenewswire.com/news-release/2026/12/18/3424437/0/fr/atos-group-nomme-mahesh-chandra-directeur-am%C3%A9rique-du-nord.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "ATO is Atmos Energy, not Atos Group, and a regional executive appointment is not a price catalyst.",
+  "why": "AI: ATO is Atmos Energy, not Atos Group, and a regional executive appointment is not a price catalyst."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "DEO",
+  "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
+  "url": "https://www.prnewswire.com/news-releases/show-up-not-show-off-what-holiday-guests-really-want-according-to-new-research-302971805.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "A marketing survey for a product line is not material news.",
+  "why": "AI: A marketing survey for a product line is not material news."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "BCS",
+  "headline": "Barclays Adjusts Moncler Price Target",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "This is Barclays' price target on Moncler, which says nothing about Barclays' own business.",
+  "why": "AI: This is Barclays' price target on Moncler, which says nothing about Barclays' own business."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "BCS",
+  "headline": "Barclays Private Bank Releases 2027 Bond Market Outlook",
+  "url": "https://www.finanzen.ch/nachrichten/obligationen/barclays-analyse-die-top-chancen-und-die-groessten-risiken-fuer-anleihen-in-2027-1036845029",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "A bond market outlook is macro commentary, not a company event.",
+  "why": "AI: A bond market outlook is macro commentary, not a company event."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "HACK",
+  "headline": "Notice of Extra General Meeting for Hacksaw AB",
+  "url": "https://www.morningstar.com/news/accesswire/1555550msn/notice-of-extra-general-meeting-in-hacksaw-ab",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "HACK is a cybersecurity ETF, not Hacksaw AB, and a meeting notice is not a catalyst.",
+  "why": "AI: HACK is a cybersecurity ETF, not Hacksaw AB, and a meeting notice is not a catalyst."
+ },
+ {
+  "t": "2026-12-18T16:33:29+00:00",
+  "symbol": "CRTO",
+  "headline": "Wedbush Downgrades Criteo S.A. to Neutral",
+  "url": "https://www.marketscreener.com/news/wedbush-downgrades-criteo-sa-to-neutral-from-outperform-adjusts-price-target-to-27-50-from-21-ce7850d2d98cf523",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Wedbush downgraded Criteo to Neutral; a downgrade is negative news.",
+  "why": "AI: Wedbush downgraded Criteo to Neutral; a downgrade is negative news."
  }
 ]
