@@ -31,6 +31,9 @@ MODEL = "claude-opus-5-5"
 USD_IN, USD_OUT = 4 / 1e6, 20 / 1e6  # Claude Opus 5.5 price per token
 DOMAIN = "pg27.mesaschool.co"
 DASHBOARD = os.environ.get("DASHBOARD_URL", "")
+DECLINE = ("Hi,\n\nThanks for your interest in Anchorline Capital. This mailbox belongs to our automated practice-trading "
+           "system. It does not share holdings, client details or any family's share of the portfolio, and it takes "
+           "instructions only from Karthik, our investment head. Please contact him directly.\n\nAnchorline (practice money)")
 SYMBOL = re.compile(r"^[A-Z]{1,5}$")
 
 
@@ -250,6 +253,11 @@ def handle_mail(st, m, ids, from_spam):
         if not rules.auth_ok(h.get("From", ""), h.get_all("Authentication-Results") or [], KARTHIK, DOMAIN):
             if sender in [k.lower() for k in KARTHIK]:
                 event(st, "email", "An email claiming to be from Karthik failed the sender check and was ignored.")
+            elif rules.auth_ok(h.get("From", ""), h.get_all("Authentication-Results") or [], [sender], DOMAIN) and not h.get("Auto-Submitted"):
+                # a verified school sender who isn't Karthik: fixed polite reply, no AI, nothing about holdings or families
+                send_mail(sender, "Re: " + (h.get("Subject") or "your email"), DECLINE, mid)
+                event(st, "email", f"Email from another {DOMAIN} address answered with the standard reply: "
+                                   "no holdings or client details shared, and it cannot change rules.")
             else:
                 event(st, "email", f"Email from {sender.split('@')[-1] or 'unknown'} ignored: only Karthik's verified address can change rules.")
             st["seen_mail"].append(mid)
