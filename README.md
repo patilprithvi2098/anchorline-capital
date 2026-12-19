@@ -5,6 +5,14 @@ An autonomous system that trades US stocks on news in a **$100,000 Alpaca paper 
 - **Live dashboard:** https://anchorline-capital-patilprithvi2098-2548s-projects.vercel.app/ (views: `?v=karthik`, `?v=family`, `?v=anand`)
 - **System email:** anchorline.pilot1998@gmail.com
 
+## Results so far (16–18 Dec 2026)
+
+- **1 completed trade.** Cintas (CTAS) on 17 Dec: Q2 revenue of $3.07B beat estimates and the company raised its outlook (confidence 62). Bought at $221.72, sold at the planned 3:15 pm exit at $224.08: **+$51.82 (+1.06%)**. SPY rose 1.65% over the same hours, so the trade made money but did not beat the market, and the source's trust fell from 50 to 45.
+- **516 stories skipped, each with a logged reason.** Of the 80 most recent, only 3 scored 50 or more. Most were price-target tweaks, conference notices, fund distributions and insider sales. The closest misses were 58 and 57, below the 60 bar.
+- **Portfolio +0.05% against SPY +5.5%.** SPY went from $688.52 (15 Dec close) to $727.31 (18 Dec close), checked against Alpaca's daily bars. The account was in cash almost the whole time, so it missed that rise.
+- **Why so few trades.** The brief asks for 20 trades but also says "a trade without a good reason is worse than no trade". We kept the second rule: buy only on a specific, new, company-level event. Lowering the bar from 60 to 55 would have added about one trade in two days, so the gap comes from the news flow, not from one setting.
+- **Running record:** 93 of the last 100 runs succeeded, 5 were normal handoffs, and 1 failed because GitHub's runner briefly couldn't reach github.com. The next run recovered. AI cost stayed under $0.52 a day against a $3 cap.
+
 ## What happens every run
 
 GitHub Actions starts `run.py` every 10 minutes. While the market is open, it runs a pass about every 5 minutes.
