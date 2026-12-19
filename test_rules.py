@@ -31,7 +31,7 @@ class Gate(unittest.TestCase):
 
     def test_never_over_cap_even_if_size_raised(self):
         _, _, qty = g(cfg={"position_pct": 15.0, "max_position_pct": 10.0})
-        self.assertEqual(qty, 200)  # $10,000
+        self.assertEqual(qty, 180)  # $9,000: 90% of the 10% cap
 
     def test_loss_limits(self):
         self.assertFalse(g(day=-0.031)[0])

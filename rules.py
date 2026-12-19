@@ -85,7 +85,7 @@ def gate(c, cfg, acct, held, bought_today, buys_today, trust, day_chg, total_chg
         return False, f"confidence {c['confidence']} below {need} needed for this source", 0
     equity, cash = acct["equity"], acct["cash"]
     pct = cfg["position_pct"] / (2 if total_chg <= -0.05 else 1)
-    dollars = min(equity * pct / 100, equity * cfg["max_position_pct"] / 100)
+    dollars = min(equity * pct / 100, equity * cfg["max_position_pct"] * 0.9 / 100)  # headroom so normal moves don't force trims
     dollars = min(dollars, cash - equity * cfg["min_cash_pct"] / 100)
     qty = math.floor(dollars / c["price"])
     if qty < 1:

@@ -11,6 +11,7 @@ An autonomous system that trades US stocks on news in a **$100,000 Alpaca paper 
 - **516 stories skipped, each with a logged reason.** Of the 80 most recent, only 3 scored 50 or more. Most were price-target tweaks, conference notices, fund distributions and insider sales. The closest misses were 58 and 57, below the 60 bar.
 - **Portfolio +0.05% against SPY +5.5%.** SPY went from $688.52 (15 Dec close) to $727.31 (18 Dec close), checked against Alpaca's daily bars. The account was in cash almost the whole time, so it missed that rise.
 - **Why so few trades.** The brief asks for 20 trades but also says "a trade without a good reason is worse than no trade". We kept the second rule: buy only on a specific, new, company-level event. Lowering the bar from 60 to 55 would have added about one trade in two days, so the gap comes from the news flow, not from one setting.
+- **Karthik's rule change (18 Dec):** his email cutting the per-stock cap from 10% to 5% from Monday 21 Dec passed Gmail's sender checks but was filed in Spam, and the system only read the inbox. Found on 19 Dec. The system now also reads school mail in Spam on every run, with the same sender check. It applied the 5% cap, which tightens the rules, before Monday's session, and replied to Karthik saying the reply was late and why. A test built from this exact email checks that it is applied once and that a spoofed copy is ignored.
 - **Running record:** 93 of the last 100 runs succeeded, 5 were normal handoffs, and 1 failed because GitHub's runner briefly couldn't reach github.com. The next run recovered. AI cost stayed under $0.52 a day against a $3 cap.
 
 ## What happens every run
@@ -32,7 +33,7 @@ GitHub Actions starts `run.py` every 10 minutes. While the market is open, it ru
 | Rule | Default |
 |---|---|
 | New buy size | 5% of the portfolio |
-| Any one stock | at most 10% |
+| Any one stock | at most 5% (was 10%; Karthik's email of 18 Dec). New buys are sized at no more than 90% of this cap, so normal price moves don't force trims |
 | Cash kept | at least 25% |
 | Open stocks | at most 12 |
 | New buys per day | at most 7 |
