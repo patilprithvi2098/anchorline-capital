@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T17:29:06+00:00",
+ "generated": "2026-12-21T17:33:57+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-21T17:29:06+00:00",
-  "last_run": "2026-12-21T17:29:05+00:00",
+  "last_success": "2026-12-21T17:33:57+00:00",
+  "last_run": "2026-12-21T17:33:39+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.769,
+  "spy_pct": 5.805,
   "day_pct": 0.0,
-  "spy_now": 729.35,
+  "spy_now": 729.44,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 682,
+ "skipped_total": 694,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -409,6 +409,10 @@
   },
   {
    "t": "2026-12-21T17:15:00+00:00",
+   "pct": 100.052
+  },
+  {
+   "t": "2026-12-21T17:30:00+00:00",
    "pct": 100.052
   }
  ],
@@ -783,7 +787,11 @@
   },
   {
    "t": "2026-12-21T17:15:00Z",
-   "pct": 5.769
+   "pct": 5.793
+  },
+  {
+   "t": "2026-12-21T17:30:00Z",
+   "pct": 5.806
   }
  ],
  "positions": [],
@@ -817,126 +825,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "HPQ",
-   "headline": "HP Inc. Joins Shared AI License (SAIL) Foundation",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Joining a licensing foundation is immaterial.",
-   "why": "AI: Joining a licensing foundation is immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "HPQ",
-   "headline": "Novatech Named HP Commercial Channel Partner of the Year 2026",
-   "url": "https://www.prnewswire.com/news-releases/novatech-named-hp-commercial-channel-partner-of-the-year-2026-302971839.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A partner-of-the-year award is immaterial.",
-   "why": "AI: A partner-of-the-year award is immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "DDOG",
-   "headline": "Oliver AI Reports Performance Benchmark Results Against Datadog",
-   "url": "https://www.prnewswire.com/news-releases/oliverdb-beats-datadog-on-its-own-benchmark-delivering-twice-the-speed-at-38-lower-costs-302972018.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A competitor's benchmark claim is not positive news for Datadog.",
-   "why": "AI: A competitor's benchmark claim is not positive news for Datadog."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "GS",
-   "headline": "Goldman Sachs Trading Desk Predicts Potential Year-End Market Rally",
-   "url": "https://www.moomoo.com/hans/news/post/1008175560/is-santa-real-goldman-sachs-says-market-forces-could-drive",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Market commentary is not company news for Goldman Sachs.",
-   "why": "AI: Market commentary is not company news for Goldman Sachs."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "YUM",
-   "headline": "Taco Bell Refreshes Luxe Value Menu with New Items and Concert Experiences",
-   "url": "https://www.prnewswire.com/news-releases/taco-bell-takes-3-luxe-value-to-a-new-level-with-new-menu-items-concert-experiences-and-more-302972280.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A routine menu refresh is immaterial.",
-   "why": "AI: A routine menu refresh is immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "AMZN",
-   "headline": "Instinct Partners with Amazon for AI Product Recommendations",
-   "url": "https://www.techflowpost.com/en-US/newsletter/150714/instinct-partners-with-amazon-to-include-products-in-ai-recommendations",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A small AI agent's integration is immaterial to Amazon.",
-   "why": "AI: A small AI agent's integration is immaterial to Amazon."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "META",
-   "headline": "Meta Joins SAIL Collaborative AI Licensing Framework",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Joining a licensing framework is immaterial.",
-   "why": "AI: Joining a licensing framework is immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "TLRY",
-   "headline": "Tilray Brands' 10 Barrel Brewing Announces Marketing Collaboration with DECKED",
-   "url": "https://stockhouse.com/news/newswire/2026/12/21/tilray-s-10-barrel-brewing-and-decked-team-up-on-double-ipa-promotion",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A marketing collaboration is immaterial.",
-   "why": "AI: A marketing collaboration is immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "FFAI",
-   "headline": "Faraday Future Founder Jia Yueting Announces Robotics Strategy and Personal Stock Purchase",
-   "url": "https://www.moomoo.com/hans/news/post/1008147469",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A vague robotics plan in an $0.08 stock is too speculative.",
-   "why": "AI: A vague robotics plan in an $0.08 stock is too speculative."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "CVR",
-   "headline": "Chicago Rivet & Machine Co. Reports Second Quarter Financial Results and Leadership Update",
-   "url": "https://www.quantisnow.com/insight/c-o-r-r-e-c-t-i-o-n-6409480",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Second-quarter results are stale, and the stock is already up 8.9%.",
-   "why": "AI: Second-quarter results are stale, and the stock is already up 8.9%."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "CSAI",
-   "headline": "Law Firms Investigate Cloudastructure, Inc. Regarding Merger with Paramount Helium, LLC",
-   "url": "https://www.globenewswire.com/news-release/2026/12/20/3424798/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-cloudastructure-inc-nasdaq-csai.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Law firm investigations are routine noise, and the stock is already up 18% today.",
-   "why": "AI: Law firm investigations are routine noise, and the stock is already up 18% today."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "MBIO",
-   "headline": "Mustang Bio Announces Closing of $8 Million Public Offering",
-   "url": "https://investbamboo.com/stocks/nasdaq/mbio",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A dilutive equity offering is negative news.",
-   "why": "AI: A dilutive equity offering is negative news."
-  },
   {
    "t": "2026-12-21T14:39:26+00:00",
    "symbol": "PATH",
@@ -1616,6 +1504,126 @@
    "confidence": 5,
    "ai_view": "This is bad news about BAWAG, and the BG ticker (Bunge) does not match the company.",
    "why": "AI: This is bad news about BAWAG, and the BG ticker (Bunge) does not match the company."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "AUTL",
+   "headline": "Autolus Therapeutics Announces Anticipated Full-Year 2026 Net Product Revenue for AUCATZYL",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425156/0/en/autolus-therapeutics-reports-anticipated-full-year-2026-aucatzyl-revenue.html",
+   "source": "fiscal.ai",
+   "confidence": 50,
+   "ai_view": "About $160M in 2026 AUCATZYL revenue beats raised guidance, but the stock is already up 9.2% today, so it is likely priced in.",
+   "why": "AI: About $160M in 2026 AUCATZYL revenue beats raised guidance, but the stock is already up 9.2% today, so it is likely priced in."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "YOU",
+   "headline": "YouGov Announces Strategic Partnership with Vurvey Labs for Enterprise AI",
+   "url": "https://www.einpresswire.com/article/963987597/vurvey-labs-enriches-its-people-models-partners-with-yougov-s-global-consumer-intelligence",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Data partnership with a small AI firm has no stated financial terms and is unlikely to be material.",
+   "why": "AI: Data partnership with a small AI firm has no stated financial terms and is unlikely to be material."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "ESNT",
+   "headline": "Essentra plc Announces Share Buyback Transaction",
+   "url": "https://www.investegate.co.uk/announcement/rns/essentra--esnt/transaction-in-own-shares/9936801",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "A small routine purchase under an existing buyback programme is not new information.",
+   "why": "AI: A small routine purchase under an existing buyback programme is not new information."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "ALVO",
+   "headline": "Alvotech Announces Financial Calendar for 2027",
+   "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/alvotechs-financial-calendar-for-2027/2495653",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Release of reporting dates is administrative, not a price catalyst.",
+   "why": "AI: Release of reporting dates is administrative, not a price catalyst."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "TEL",
+   "headline": "TE Connectivity Launches VersAnte IoT Puck Antennas",
+   "url": "https://www.fidelity.com/news/article/technology/202612211012BIZWIRE_USPR_____20261221_BW648592",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "A minor antenna product launch is immaterial for a large company.",
+   "why": "AI: A minor antenna product launch is immaterial for a large company."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "BCS",
+   "headline": "Barclays Acts as Financial Adviser to Imperial Brands Regarding Takeover Proposal",
+   "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer-/9936275",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Barclays acting as adviser on Imperial Brands' takeover approach is immaterial to Barclays' own share price.",
+   "why": "AI: Barclays acting as adviser on Imperial Brands' takeover approach is immaterial to Barclays' own share price."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "EEE",
+   "headline": "Empire Metals Limited Announces Pilot-Scale Flotation Testwork Underway",
+   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-pilot-scale-flotation-testwork-underway-1561018",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Start of pilot-scale testwork is a routine operational step, and the stock is already up 7.8% today.",
+   "why": "AI: Start of pilot-scale testwork is a routine operational step, and the stock is already up 7.8% today."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "KNOP",
+   "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Non-binding $12.50 buyout proposal from sponsor, but the stock is already up 18.5% today, so the move is largely priced in.",
+   "why": "AI: Non-binding $12.50 buyout proposal from sponsor, but the stock is already up 18.5% today, so the move is largely priced in."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "NWCL",
+   "headline": "newcleo and Exodys Energy Announce Partnership for Nuclear Fuel Recycling",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425068/0/en/newcleo-and-exodys-partner-on-recycled-nuclear-materials-for-mox-fuel-fabrication.html",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Collaboration agreement has no financial terms, and the stock is down 10% today.",
+   "why": "AI: Collaboration agreement has no financial terms, and the stock is down 10% today."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "GRI",
+   "headline": "Grainger plc: PDMR Dealing Notification",
+   "url": "https://www.investegate.co.uk/announcement/rns/grainger--gri/director-pdmr-shareholding/9937149",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Routine option exercise and sale of shares to cover tax; not a positive catalyst.",
+   "why": "AI: Routine option exercise and sale of shares to cover tax; not a positive catalyst."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "SER",
+   "headline": "Major Shareholder Voting Interest Disclosure",
+   "url": "https://www.investegate.co.uk/announcement/rns/serica-energy--ser/holding-s-in-company/9937263",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A shareholder's stake was diluted after a placing; this is a routine filing and not positive.",
+   "why": "AI: A shareholder's stake was diluted after a placing; this is a routine filing and not positive."
+  },
+  {
+   "t": "2026-12-21T17:33:47+00:00",
+   "symbol": "KNOP",
+   "headline": "B. Riley Downgrades KNOT Offshore Partners to Neutral",
+   "url": "https://www.marketscreener.com/news/b-riley-downgrades-knot-offshore-partners-to-neutral-from-buy-price-target-is-12-50-ce7850d3db8cff25",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "B. Riley downgrade to Neutral is negative news, and the stock is already up 18.5% today.",
+   "why": "AI: B. Riley downgrade to Neutral is negative news, and the stock is already up 18.5% today."
   }
  ],
  "trust": {
@@ -1626,7 +1634,7 @@
   "2026-12-17": 0.4892,
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
-  "2026-12-21": 0.391
+  "2026-12-21": 0.4234
  },
  "events": [
   {
