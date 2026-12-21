@@ -1,235 +1,5 @@
 [
  {
-  "t": "2026-12-17T15:32:43+00:00",
-  "symbol": "ING",
-  "headline": "ING Bank \u015al\u0105ski S.A. Announces Early Repayment of Senior Non-Preferred Loan to ING Bank N.V.",
-  "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-282026-decyzja-zarzadu-banku-w-sprawie-splaty",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "A subsidiary is repaying its parent early, which is an internal funding matter. There is no impact on ING's earnings.",
-  "why": "AI: A subsidiary is repaying its parent early, which is an internal funding matter. There is no impact on ING's earnings."
- },
- {
-  "t": "2026-12-17T15:32:43+00:00",
-  "symbol": "AIR",
-  "headline": "Airbus Wins German Armed Forces Contract for Missile Detection Satellites",
-  "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "The ticker AIR is AAR Corp, not Airbus, so the story does not concern this stock. The contract is also small relative to Airbus's size.",
-  "why": "AI: The ticker AIR is AAR Corp, not Airbus, so the story does not concern this stock. The contract is also small relative to Airbus's size."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "SNPS",
-  "headline": "Synopsys Authorizes New $2.5 Billion Share Repurchase Program",
-  "url": "https://www.marketscreener.com/news/synopsys-tops-up-share-buyback-capacity-to-up-to-2-50-billion-ce7850dddb8bf42d",
-  "source": "fiscal.ai",
-  "confidence": 58,
-  "ai_view": "Synopsys authorized a new $2.5 billion buyback, roughly 3% of market cap, signaling confidence and adding demand for shares. Stock is up 4.7%, below the 8% cutoff.",
-  "why": "Limit: confidence 58 below 60 needed for this source"
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "BA",
-  "headline": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
-  "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html",
-  "source": "fiscal.ai",
-  "confidence": 48,
-  "ai_view": "20 freighters is a modest order relative to Boeing's large backlog, so it is unlikely to move the stock much.",
-  "why": "AI: 20 freighters is a modest order relative to Boeing's large backlog, so it is unlikely to move the stock much."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "RTX",
-  "headline": "RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany",
-  "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
-  "source": "fiscal.ai",
-  "confidence": 48,
-  "ai_view": "A $1.9 billion contract is small relative to RTX's large backlog.",
-  "why": "AI: A $1.9 billion contract is small relative to RTX's large backlog."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "IBKR",
-  "headline": "Interactive Brokers Launches Weekend Trading for US Stocks and ETFs",
-  "url": "https://www.businesswire.com/newsroom",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "Weekend trading is incremental, and the stock is already up 4.5% on the day.",
-  "why": "AI: Weekend trading is incremental, and the stock is already up 4.5% on the day."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "SHOP",
-  "headline": "Piper Sandler Raises Shopify Price Target",
-  "url": "https://www.moomoo.com/hans/news/flash/1007884949/shopify-inc-piper-sandler-raises-target-price-to-190-from",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "This is a price target raise without an upgrade, so it is a minor catalyst.",
-  "why": "AI: This is a price target raise without an upgrade, so it is a minor catalyst."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "MU",
-  "headline": "Micron Announces $25 Billion Investment in New York Advanced Packaging Facility",
-  "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "A large capital spending plan is not a near-term earnings catalyst.",
-  "why": "AI: A large capital spending plan is not a near-term earnings catalyst."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "META",
-  "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
-  "url": "https://www.moomoo.com/news/post/1007891099/market-chatter-meta-platforms-launches-ai-limits-for-employees-to",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "An internal cost policy on employee AI token budgets is not a material catalyst.",
-  "why": "AI: An internal cost policy on employee AI token budgets is not a material catalyst."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "NOW",
-  "headline": "EY Expands Use of ServiceNow AI Platform with EmployeeWorks",
-  "url": "https://investingnews.com/ey-transforms-its-it-and-hr-experience-with-servicenow-employeeworks/",
-  "source": "fiscal.ai",
-  "confidence": 42,
-  "ai_view": "A single customer deployment by EY is immaterial to ServiceNow.",
-  "why": "AI: A single customer deployment by EY is immaterial to ServiceNow."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "SYK",
-  "headline": "Baird Adjusts Price Target on Stryker to $341 From $334",
-  "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-stryker-to-341-from-334-ce7850ddd881f023",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "This is a modest price target bump with no rating change, so it is a minor event.",
-  "why": "AI: This is a modest price target bump with no rating change, so it is a minor event."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "CNR",
-  "headline": "RBC Projects 2027 Volume Growth for Canadian National Railway Driven by Energy Sector",
-  "url": "https://www.marketscreener.com/news/canadian-national-railway-s-2027-volumes-to-be-driven-by-energy-sector-momentum-rbc-says-ce7850ddda8bf420",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "This is a vague analyst projection about 2027 volumes, not a company event.",
-  "why": "AI: This is a vague analyst projection about 2027 volumes, not a company event."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "CVS",
-  "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
-  "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A collectibles retail partnership is immaterial for CVS.",
-  "why": "AI: A collectibles retail partnership is immaterial for CVS."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "UPS",
-  "headline": "UPS Orders 20 Boeing 777 Cargo Aircraft to Expand Global Fleet",
-  "url": "https://www.marketscreener.com/news/united-parcel-service-orders-20-boeing-777-freighters-to-expand-global-cargo-fleet-ce7850ddda89f125",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "An aircraft order is spending for UPS, not a revenue catalyst.",
-  "why": "AI: An aircraft order is spending for UPS, not a revenue catalyst."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "TGT",
-  "headline": "MONCLOS Personal Care Brand Reports Strong Sales Debut at Target",
-  "url": "https://www.prnewswire.com/news-releases/monclos-makes-strong-us-debut-at-target-generating-210-000-in-sales-within-two-weeks-and-ranking-no-2-among-personal-care-bestsellers-302970573.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "$210,000 in sales by a third-party brand is immaterial to Target.",
-  "why": "AI: $210,000 in sales by a third-party brand is immaterial to Target."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "CLBT",
-  "headline": "Cellebrite Launches Genesis On-Prem for Controlled Digital Investigations",
-  "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/cellebrite-amplia-o-alcance-de-sua-plataforma-de-ia-agentiva-com-o-genesis-em-versao-local-on-premises-302970772.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "This is only a limited product availability announcement.",
-  "why": "AI: This is only a limited product availability announcement."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "CL",
-  "headline": "hello\u00ae Launches New Hydroxyapatite & Whitening Fluoride-Free Toothpaste",
-  "url": "https://www.prnewswire.com/news-releases/hello-expands-portfolio-with-new-hydroxyapatite--whitening-fluoride-free-toothpaste-302970116.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A minor product launch is immaterial for Colgate-Palmolive.",
-  "why": "AI: A minor product launch is immaterial for Colgate-Palmolive."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "ADBE",
-  "headline": "Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers",
-  "url": "https://www.prnewswire.com/news-releases/best-ai-image-editor-for-marketing-and-social-content-2027-adobe-photoshop-recognised-for-ai-powered-editing-and-professional-creative-workflows-by-expert-consumers-302970339.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A consumer award for Photoshop is immaterial.",
-  "why": "AI: A consumer award for Photoshop is immaterial."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "AXP",
-  "headline": "Mercantile Partners with American Express to Launch Business Credit Card for Michigan Legal Professionals",
-  "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-state-bar-of-michigan-launch-a-small-business-card-for-legal-professionals-302968966.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A niche card launch for Michigan legal professionals is immaterial for American Express.",
-  "why": "AI: A niche card launch for Michigan legal professionals is immaterial for American Express."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "GFI",
-  "headline": "Benz Mining Corp. Acquires Balter Gold Project from Gold Fields Subsidiary",
-  "url": "https://www.newsfilecorp.com/release/329139/Benz-Announces-Balter-Gold-Project-Acquisition",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "The sale of a small gold project is immaterial for Gold Fields.",
-  "why": "AI: The sale of a small gold project is immaterial for Gold Fields."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "JPM",
-  "headline": "JPMorgan Chase Increases Stake in Vistry Group",
-  "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A stake disclosure in Vistry Group is immaterial to JPMorgan.",
-  "why": "AI: A stake disclosure in Vistry Group is immaterial to JPMorgan."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "PSA",
-  "headline": "Public Storage Announces Multi-Year Partnership with Fluent, Inc.",
-  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423560/0/en/fluent-partners-with-public-storage-to-turn-digital-customer-engagement-into-a-new-revenue-engine.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A minor marketing partnership with Fluent is immaterial for Public Storage.",
-  "why": "AI: A minor marketing partnership with Fluent is immaterial for Public Storage."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "AME",
-  "headline": "BNP Paribas Adjusts AMETEK Price Target to $280 From $290",
-  "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-ametek-price-target-to-280-from-290-ce7850ddd88df723",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "BNP Paribas lowered its price target, which is negative.",
-  "why": "AI: BNP Paribas lowered its price target, which is negative."
- },
- {
   "t": "2026-12-17T16:05:08+00:00",
   "symbol": "LRCX",
   "headline": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
@@ -3998,5 +3768,235 @@
   "confidence": 15,
   "ai_view": "Hacker extortion claim is bad news.",
   "why": "AI: Hacker extortion claim is bad news."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "TSLA",
+  "headline": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Swiss approval of assisted driving is a small market; unlikely to move the stock materially.",
+  "why": "AI: Swiss approval of assisted driving is a small market; unlikely to move the stock materially."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "BX",
+  "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
+  "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Completion of an already announced deal by an externally managed vehicle; not new or material to BX.",
+  "why": "AI: Completion of an already announced deal by an externally managed vehicle; not new or material to BX."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "SHOP",
+  "headline": "Shopify Participates in OpenAI's New 'Voyager' AI Testing Program",
+  "url": "https://www.moomoo.com/hans/news/post/1008195958",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Participation in a testing program alongside many firms; no financial impact.",
+  "why": "AI: Participation in a testing program alongside many firms; no financial impact."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "SNOW",
+  "headline": "Stifel Maintains Buy Rating and $425 Price Target for Snowflake",
+  "url": "https://www.moomoo.com/ja/news/post/1008182508/stifel-maintains-snowflake-snowus-with-buy-rating-maintains-target-price",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "A reiterated rating is not new information.",
+  "why": "AI: A reiterated rating is not new information."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "KLAC",
+  "headline": "JPMorgan Analysts Name KLA Corporation a Top Pick for 2027",
+  "url": "https://www.baystreet.ca/stockstowatch/24645/Stocks-to-Watch-Today",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "The stock is down 4.8% today despite the top-pick note; it is a sector outlook item, not a company event.",
+  "why": "AI: The stock is down 4.8% today despite the top-pick note; it is a sector outlook item, not a company event."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "DDOG",
+  "headline": "Datadog Joins OpenAI's Voyager Program for Early Access to GPT-Ada Model",
+  "url": "https://www.moomoo.com/hans/news/post/1008195958",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "One of many participants in an early-access program; immaterial.",
+  "why": "AI: One of many participants in an early-access program; immaterial."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "V",
+  "headline": "Visa and PriceSmart Renew Strategic Alliance in Latin America and the Caribbean",
+  "url": "https://www.prnewswire.com/news-releases/pricesmart-and-visa-renew-their-strategic-alliance-in-latin-america-and-the-caribbean-302972392.html",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "The renewal of an existing card deal is small for Visa and not new revenue.",
+  "why": "AI: The renewal of an existing card deal is small for Visa and not new revenue."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "META",
+  "headline": "Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India",
+  "url": "https://www.pymnts.com/big-tech/2026/google-meta-and-apple-compete-to-shape-what-consumers-buy/",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Incremental India commerce expansion; not material for Meta's size.",
+  "why": "AI: Incremental India commerce expansion; not material for Meta's size."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "SBSW",
+  "headline": "Sibanye-Stillwater to Sell South African Gold Surface Assets to DRDGOLD",
+  "url": "https://irw-press.com/en/voluntary-announcement-sibanye-stillwater-disposes-of-certain-south-african-gold-surface-assets-to-drdgold-limited/",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Small asset sale for shares; unclear price impact.",
+  "why": "AI: Small asset sale for shares; unclear price impact."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "HLT",
+  "headline": "Hilton Plans New Hotel Properties in Xinjiang, China",
+  "url": "https://www.morningstar.com/news/pr-newswire/20261221cn24754/xinjiang-today-luxury-hotels-bet-big",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Minor hotel development plans; not material.",
+  "why": "AI: Minor hotel development plans; not material."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "BX",
+  "headline": "Blackstone Portfolio Company Safe Harbor Marinas Acquires Bayview Harbor Marina",
+  "url": "https://www.prnewswire.com/news-releases/blackstone-backed-safe-harbor-expands-jersey-shore-presence-in-midcap-advised-deal-302972779.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Small marina acquisition by a portfolio company; immaterial.",
+  "why": "AI: Small marina acquisition by a portfolio company; immaterial."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "NVMI",
+  "headline": "Nova Announces Board Leadership Transition",
+  "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/semiconductors-list/",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "A board transition is not a positive catalyst.",
+  "why": "AI: A board transition is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "BAC",
+  "headline": "Bank of America Institute Releases 2026 Year in Review",
+  "url": "https://tickernews.co/mid-sized-businesses-see-biggest-lift-as-profits-grow-in-november/",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "A research publication, not a company event.",
+  "why": "AI: A research publication, not a company event."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "T",
+  "headline": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as Strategic Satellite Partner",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to AT&T.",
+  "why": "AI: The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to AT&T."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "SPCX",
+  "headline": "SpaceX Added to BITA AI Leaders Select Index",
+  "url": "https://stockhouse.com/news/newswire/2026/12/21/rex-says-spacex-added-to-bita-ai-leaders-select-index",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Inclusion in a minor index is unlikely to drive significant flows.",
+  "why": "AI: Inclusion in a minor index is unlikely to drive significant flows."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "TMUS",
+  "headline": "T-Mobile, AT&T, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Satellite Partner",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to T-Mobile.",
+  "why": "AI: The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to T-Mobile."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "WMT",
+  "headline": "GROWNSY Expands Baby-Care Lineup to Walmart Stores",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425182/0/en/grownsy-debuts-three-walmart-exclusive-feeding-products-to-walmart-with-bottle-washer-in-813-stores.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "A small vendor launching products at Walmart is immaterial.",
+  "why": "AI: A small vendor launching products at Walmart is immaterial."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "WMT",
+  "headline": "FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace",
+  "url": "https://www.prnewswire.com/news-releases/fcl-x-fire--safety-now-selling-its-proprietary-lithium-ion-battery-fire-extinguisher-line-on-walmart-marketplace-302972750.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "A small marketplace seller listing products is immaterial.",
+  "why": "AI: A small marketplace seller listing products is immaterial."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "VZ",
+  "headline": "Verizon, AT&T, and T-Mobile Joint Venture Selects AST SpaceMobile as Satellite Partner",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to Verizon.",
+  "why": "AI: The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to Verizon."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "TD",
+  "headline": "TD Bank Serves as Joint Lead Arranger for SOLV Energy Credit Facility Expansion",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425053/0/en/solv-energy-upsizes-revolving-credit-facility-to-350-million.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "A role in a $150M credit facility is routine and immaterial.",
+  "why": "AI: A role in a $150M credit facility is routine and immaterial."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "MRNA",
+  "headline": "Evercore ISI Adjusts Moderna Price Target",
+  "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-moderna-price-target-to-100-from-80-ce7850d3db8df622",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Target raised to $100, far below the $242 price, so it is not a bullish signal.",
+  "why": "AI: Target raised to $100, far below the $242 price, so it is not a bullish signal."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "APO",
+  "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "A law firm investigation is negative news.",
+  "why": "AI: A law firm investigation is negative news."
+ },
+ {
+  "t": "2026-12-21T16:05:12+00:00",
+  "symbol": "ANT",
+  "headline": "Anthropic and OpenAI Offer Access to Unreleased Frontier AI Models",
+  "url": "https://www.techflowpost.com/en-US/newsletter/150713/openai-anthropic-unreleased-frontier-models-access",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Vague industry report naming two companies; the stock is down 8.8% today.",
+  "why": "AI: Vague industry report naming two companies; the stock is down 8.8% today."
  }
 ]

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T16:00:36+00:00",
+ "generated": "2026-12-21T16:05:28+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-21T16:00:35+00:00",
-  "last_run": "2026-12-21T16:00:32+00:00",
+  "last_success": "2026-12-21T16:05:28+00:00",
+  "last_run": "2026-12-21T16:05:09+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.208,
+  "spy_pct": 6.282,
   "day_pct": 0.0,
-  "spy_now": 732.25,
+  "spy_now": 732.48,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 644,
+ "skipped_total": 667,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -740,6 +740,10 @@
   {
    "t": "2026-12-21T15:45:00Z",
    "pct": 6.205
+  },
+  {
+   "t": "2026-12-21T16:00:00Z",
+   "pct": 6.282
   }
  ],
  "positions": [],
@@ -773,236 +777,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "CTSH",
-   "headline": "Cognizant Launches Agentic Finance Transformation for Oracle",
-   "url": "https://www.prnewswire.com/news-releases/cognizant-brings-openai-to-enterprise-finance-teams-with-the-launch-of-agentic-finance-transformation-for-oracle-302972114.html",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Minor service offering launch.",
-   "why": "AI: Minor service offering launch."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "TFC",
-   "headline": "Truist Announces Fourth Quarter 2026 Earnings Call Details",
-   "url": "https://www.prnewswire.com/news-releases/multimedia/multimedia-list/?page=2&pagesize=25",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Earnings call scheduling only.",
-   "why": "AI: Earnings call scheduling only."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "ADP",
-   "headline": "ADP Announces Date for Second Quarter Fiscal 2027 Financial Results",
-   "url": "https://mediacenter.adp.com/2026-12-21-ADP-to-Announce-Second-Quarter-Fiscal-2027-Financial-Results-on-January-27,-2027",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Earnings date announcement only.",
-   "why": "AI: Earnings date announcement only."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "WPM",
-   "headline": "BofA Securities Maintains Buy Rating and Raises Price Target for Wheaton Precious Metals",
-   "url": "https://www.moomoo.com/news/post/1008182429/bofa-securities-maintains-wheaton-precious-metals-wpmus-with-buy-rating",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "This is a price target bump on an existing Buy rating, not an upgrade; modest impact.",
-   "why": "AI: This is a price target bump on an existing Buy rating, not an upgrade; modest impact."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "PETS",
-   "headline": "SilverCape Investments Proposes $1.50 Per Share Buyout of PetMed Express",
-   "url": "https://www.moomoo.com/hans/news/post/1008187223",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "The stock is already up 17.6%, so the offer is largely priced in.",
-   "why": "AI: The stock is already up 17.6%, so the offer is largely priced in."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "OTF",
-   "headline": "BofA Securities Issues Neutral Rating on Blue Owl Technology Finance",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/blue-owl-technology-finance-corp-bofa-securities-gibt-eine-neutrale-bewertung-ab-ce7850d3d880ff25",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Neutral rating, no catalyst.",
-   "why": "AI: Neutral rating, no catalyst."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "QBTS",
-   "headline": "D-Wave Quantum Announces Participation in Upcoming Investor and User Conferences",
-   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Conference participation is not a material event.",
-   "why": "AI: Conference participation is not a material event."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "SLG",
-   "headline": "SL Green Realty Corp. Announces Fourth Quarter 2026 Earnings Release Date",
-   "url": "https://www.morningstar.com/news/globe-newswire/9899516/sl-green-realty-corp-to-release-fourth-quarter-2026-financial-results-after-market-close-on-january-27-2027",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Earnings date announcement only.",
-   "why": "AI: Earnings date announcement only."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "PNFP",
-   "headline": "Pinnacle Financial Partners Announces Date for Fourth Quarter 2026 Earnings Release",
-   "url": "https://www.businesswire.com/newsroom?industry=1000074",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Earnings date announcement only.",
-   "why": "AI: Earnings date announcement only."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "STGW",
-   "headline": "Stagwell Media Names Michael Pecci EVP, Client Experience",
-   "url": "https://www.morningstar.com/news/accesswire/1555958msn/stagwell-media-names-michael-pecci-evp-client-experience",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Minor executive appointment.",
-   "why": "AI: Minor executive appointment."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "APLE",
-   "headline": "Apple Hospitality REIT Announces Monthly Distribution",
-   "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Routine monthly distribution.",
-   "why": "AI: Routine monthly distribution."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "BLKB",
-   "headline": "Blackbaud Announces 2026 Corporate Social Responsibility Highlights",
-   "url": "https://www.prnewswire.com/news-releases/blackbaud-celebrates-global-giving-volunteerism-and-community-impact-in-2026-302972342.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "CSR report, no financial impact.",
-   "why": "AI: CSR report, no financial impact."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "CBU",
-   "headline": "Community Bank, N.A. Partners with Taktile to Integrate AI into Business Lending",
-   "url": "https://insurancenewsnet.com/oarticle/taktile-enhances-business-lending-experience-through-partnership-with-community-bank-n-a-a-top-us-bank",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Operational vendor partnership, immaterial.",
-   "why": "AI: Operational vendor partnership, immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "PLNT",
-   "headline": "Planet Fitness Announces Limited-Time Membership Promotion for New Year",
-   "url": "https://www.prnewswire.com/news-releases/join-planet-fitness-for-1-down-15-a-month-through-dec-31-and-bring-a-guest-for-free-through-jan-3-302972383.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Routine annual promotion.",
-   "why": "AI: Routine annual promotion."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "MU",
-   "headline": "Argus Research Adjusts Micron Technology Price Target to $1,200",
-   "url": "https://www.marketscreener.com/news/argus-research-adjusts-micron-technology-price-target-to-1-200-from-1-500-ce7850d3d88df322",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Price target lowered, negative.",
-   "why": "AI: Price target lowered, negative."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "RVMD",
-   "headline": "Revolution Medicines Insiders Sell Shares",
-   "url": "https://www.moomoo.com/ja/news/post/1008172197/revolution-medicines-insider-sold-shares-worth-1089524-according-to-a",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Insider sales are not positive.",
-   "why": "AI: Insider sales are not positive."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "ASTS",
-   "headline": "AST SpaceMobile Explores Direct-to-Laptop Satellite Connectivity",
-   "url": "https://www.finanznachrichten.de/nachrichten-branche/telekom.htm",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Already up 22.5% today; speculative report.",
-   "why": "AI: Already up 22.5% today; speculative report."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "AMGN",
-   "headline": "Amgen and Souffl\u00e9 Therapeutics Announce Strategic Collaboration for siRNA Medicines",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "An early-stage research deal with no disclosed size is small for Amgen.",
-   "why": "AI: An early-stage research deal with no disclosed size is small for Amgen."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "SSRM",
-   "headline": "BofA Securities Adjusts Price Target on SSR Mining to $25 From $28",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-ssr-mining-to-25-from-28-maintains-buy-rating-ce7850d3d88ef322",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target lowered, negative.",
-   "why": "AI: Price target lowered, negative."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "ICE",
-   "headline": "ICE Brent Options Post Highest Annual Volume on Record Through 2026",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Record Brent options volume is incremental and largely known; unlikely to move the stock.",
-   "why": "AI: Record Brent options volume is incremental and largely known; unlikely to move the stock."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "IPDN",
-   "headline": "PDN Intelligence Announces January 2027 Launch for Commercial GPU Computing Services",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425048/25762/en/pdn-intelligence-targets-first-ai-computing-revenue-in-january-2027-as-it-prepares-to-launch-gpu-services.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "This is a vague future launch announcement from a microcap.",
-   "why": "AI: This is a vague future launch announcement from a microcap."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "CDIO",
-   "headline": "Cardio Diagnostics Enters Africa Through Agreement with Path24 Laboratories",
-   "url": "https://www.streetinsider.com/Press+Releases?before_id=27476162",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "A small distribution partnership with no disclosed financials.",
-   "why": "AI: A small distribution partnership with no disclosed financials."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "JAGX",
-   "headline": "Jaguar Health Announces Closing of Private Placement",
-   "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "The financing is dilutive and the stock is falling, despite the premium pricing.",
-   "why": "AI: The financing is dilutive and the stock is falling, despite the premium pricing."
-  },
   {
    "t": "2026-12-21T14:39:26+00:00",
    "symbol": "ADBE",
@@ -1572,6 +1346,236 @@
    "confidence": 15,
    "ai_view": "Hacker extortion claim is bad news.",
    "why": "AI: Hacker extortion claim is bad news."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "TSLA",
+   "headline": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Swiss approval of assisted driving is a small market; unlikely to move the stock materially.",
+   "why": "AI: Swiss approval of assisted driving is a small market; unlikely to move the stock materially."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "BX",
+   "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
+   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Completion of an already announced deal by an externally managed vehicle; not new or material to BX.",
+   "why": "AI: Completion of an already announced deal by an externally managed vehicle; not new or material to BX."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "SHOP",
+   "headline": "Shopify Participates in OpenAI's New 'Voyager' AI Testing Program",
+   "url": "https://www.moomoo.com/hans/news/post/1008195958",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Participation in a testing program alongside many firms; no financial impact.",
+   "why": "AI: Participation in a testing program alongside many firms; no financial impact."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "SNOW",
+   "headline": "Stifel Maintains Buy Rating and $425 Price Target for Snowflake",
+   "url": "https://www.moomoo.com/ja/news/post/1008182508/stifel-maintains-snowflake-snowus-with-buy-rating-maintains-target-price",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "A reiterated rating is not new information.",
+   "why": "AI: A reiterated rating is not new information."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "KLAC",
+   "headline": "JPMorgan Analysts Name KLA Corporation a Top Pick for 2027",
+   "url": "https://www.baystreet.ca/stockstowatch/24645/Stocks-to-Watch-Today",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "The stock is down 4.8% today despite the top-pick note; it is a sector outlook item, not a company event.",
+   "why": "AI: The stock is down 4.8% today despite the top-pick note; it is a sector outlook item, not a company event."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "DDOG",
+   "headline": "Datadog Joins OpenAI's Voyager Program for Early Access to GPT-Ada Model",
+   "url": "https://www.moomoo.com/hans/news/post/1008195958",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "One of many participants in an early-access program; immaterial.",
+   "why": "AI: One of many participants in an early-access program; immaterial."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "V",
+   "headline": "Visa and PriceSmart Renew Strategic Alliance in Latin America and the Caribbean",
+   "url": "https://www.prnewswire.com/news-releases/pricesmart-and-visa-renew-their-strategic-alliance-in-latin-america-and-the-caribbean-302972392.html",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "The renewal of an existing card deal is small for Visa and not new revenue.",
+   "why": "AI: The renewal of an existing card deal is small for Visa and not new revenue."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "META",
+   "headline": "Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India",
+   "url": "https://www.pymnts.com/big-tech/2026/google-meta-and-apple-compete-to-shape-what-consumers-buy/",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Incremental India commerce expansion; not material for Meta's size.",
+   "why": "AI: Incremental India commerce expansion; not material for Meta's size."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "SBSW",
+   "headline": "Sibanye-Stillwater to Sell South African Gold Surface Assets to DRDGOLD",
+   "url": "https://irw-press.com/en/voluntary-announcement-sibanye-stillwater-disposes-of-certain-south-african-gold-surface-assets-to-drdgold-limited/",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Small asset sale for shares; unclear price impact.",
+   "why": "AI: Small asset sale for shares; unclear price impact."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "HLT",
+   "headline": "Hilton Plans New Hotel Properties in Xinjiang, China",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261221cn24754/xinjiang-today-luxury-hotels-bet-big",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Minor hotel development plans; not material.",
+   "why": "AI: Minor hotel development plans; not material."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "BX",
+   "headline": "Blackstone Portfolio Company Safe Harbor Marinas Acquires Bayview Harbor Marina",
+   "url": "https://www.prnewswire.com/news-releases/blackstone-backed-safe-harbor-expands-jersey-shore-presence-in-midcap-advised-deal-302972779.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Small marina acquisition by a portfolio company; immaterial.",
+   "why": "AI: Small marina acquisition by a portfolio company; immaterial."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "NVMI",
+   "headline": "Nova Announces Board Leadership Transition",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/semiconductors-list/",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "A board transition is not a positive catalyst.",
+   "why": "AI: A board transition is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "BAC",
+   "headline": "Bank of America Institute Releases 2026 Year in Review",
+   "url": "https://tickernews.co/mid-sized-businesses-see-biggest-lift-as-profits-grow-in-november/",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "A research publication, not a company event.",
+   "why": "AI: A research publication, not a company event."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "T",
+   "headline": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as Strategic Satellite Partner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to AT&T.",
+   "why": "AI: The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to AT&T."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "SPCX",
+   "headline": "SpaceX Added to BITA AI Leaders Select Index",
+   "url": "https://stockhouse.com/news/newswire/2026/12/21/rex-says-spacex-added-to-bita-ai-leaders-select-index",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Inclusion in a minor index is unlikely to drive significant flows.",
+   "why": "AI: Inclusion in a minor index is unlikely to drive significant flows."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "TMUS",
+   "headline": "T-Mobile, AT&T, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Satellite Partner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to T-Mobile.",
+   "why": "AI: The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to T-Mobile."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "WMT",
+   "headline": "GROWNSY Expands Baby-Care Lineup to Walmart Stores",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425182/0/en/grownsy-debuts-three-walmart-exclusive-feeding-products-to-walmart-with-bottle-washer-in-813-stores.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "A small vendor launching products at Walmart is immaterial.",
+   "why": "AI: A small vendor launching products at Walmart is immaterial."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "WMT",
+   "headline": "FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace",
+   "url": "https://www.prnewswire.com/news-releases/fcl-x-fire--safety-now-selling-its-proprietary-lithium-ion-battery-fire-extinguisher-line-on-walmart-marketplace-302972750.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "A small marketplace seller listing products is immaterial.",
+   "why": "AI: A small marketplace seller listing products is immaterial."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "VZ",
+   "headline": "Verizon, AT&T, and T-Mobile Joint Venture Selects AST SpaceMobile as Satellite Partner",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to Verizon.",
+   "why": "AI: The joint venture partnership mainly benefits AST SpaceMobile; it is immaterial to Verizon."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "TD",
+   "headline": "TD Bank Serves as Joint Lead Arranger for SOLV Energy Credit Facility Expansion",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425053/0/en/solv-energy-upsizes-revolving-credit-facility-to-350-million.html",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "A role in a $150M credit facility is routine and immaterial.",
+   "why": "AI: A role in a $150M credit facility is routine and immaterial."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "MRNA",
+   "headline": "Evercore ISI Adjusts Moderna Price Target",
+   "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-moderna-price-target-to-100-from-80-ce7850d3db8df622",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Target raised to $100, far below the $242 price, so it is not a bullish signal.",
+   "why": "AI: Target raised to $100, far below the $242 price, so it is not a bullish signal."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "APO",
+   "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "A law firm investigation is negative news.",
+   "why": "AI: A law firm investigation is negative news."
+  },
+  {
+   "t": "2026-12-21T16:05:12+00:00",
+   "symbol": "ANT",
+   "headline": "Anthropic and OpenAI Offer Access to Unreleased Frontier AI Models",
+   "url": "https://www.techflowpost.com/en-US/newsletter/150713/openai-anthropic-unreleased-frontier-models-access",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Vague industry report naming two companies; the stock is down 8.8% today.",
+   "why": "AI: Vague industry report naming two companies; the stock is down 8.8% today."
   }
  ],
  "trust": {
@@ -1582,7 +1586,7 @@
   "2026-12-17": 0.4892,
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
-  "2026-12-21": 0.2935
+  "2026-12-21": 0.3471
  },
  "events": [
   {
