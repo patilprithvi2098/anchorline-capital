@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T17:01:31+00:00",
+ "generated": "2026-12-21T17:06:14+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-21T17:01:31+00:00",
-  "last_run": "2026-12-21T17:01:29+00:00",
+  "last_success": "2026-12-21T17:06:14+00:00",
+  "last_run": "2026-12-21T17:06:04+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.785,
+  "spy_pct": 5.766,
   "day_pct": 0.0,
-  "spy_now": 729.305,
+  "spy_now": 729.235,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 673,
+ "skipped_total": 682,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -775,7 +775,7 @@
   },
   {
    "t": "2026-12-21T17:00:00Z",
-   "pct": 5.769
+   "pct": 5.777
   }
  ],
  "positions": [],
@@ -809,96 +809,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "ERNA",
-   "headline": "Ernexa Therapeutics Submits IND Application for ERNA-101 Ovarian Cancer Trial",
-   "url": "https://pluang.com/en/news-feed/ernexa-therapeutics-ajukan-ind-erna-101-kanker-ovarium",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "An IND submission is an early-stage, minor event, and the stock is falling.",
-   "why": "AI: An IND submission is an early-stage, minor event, and the stock is falling."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "DFNS",
-   "headline": "T3 Defense Acquires 51% Stake in Industrial Techno-Logic Solutions (ITS)",
-   "url": "https://investbamboo.com/stocks/nasdaq/dfns",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "The company is the acquirer of a small firm, so the price impact is unclear.",
-   "why": "AI: The company is the acquirer of a small firm, so the price impact is unclear."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "FLUX",
-   "headline": "Flux Power Launches High-Frequency Charger to Expand Energy Ecosystem",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425147/24114/en/flux-power-expands-its-energy-ecosystem-with-launch-of-high-frequency-chargers.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A minor product launch.",
-   "why": "AI: A minor product launch."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "CNSP",
-   "headline": "CNS Pharmaceuticals to Acquire FoldLogic Bio Assets and Appoints New CEO",
-   "url": "https://www.morningstar.com/news/accesswire/1560997msn/cns-pharmaceuticals-to-acquire-foldlogics-gene-and-antibody-therapies-for-neurodegenerative-diseases-and-appoints-roger-crystal-md-as-ceo-and-director",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "An early-stage asset purchase is likely dilutive and gives no clear price lift.",
-   "why": "AI: An early-stage asset purchase is likely dilutive and gives no clear price lift."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "SNOW",
-   "headline": "Data Tiles Launches Latttice Data Product Workbench on Snowflake Marketplace",
-   "url": "https://www.prlog.org/13191199-data-tiles-launches-latttice-to-help-businesses-get-more-from-snowflake.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A third-party app on the Snowflake Marketplace is immaterial to Snowflake.",
-   "why": "AI: A third-party app on the Snowflake Marketplace is immaterial to Snowflake."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "DHR",
-   "headline": "Danaher CEO to Present at J.P. Morgan Healthcare Conference",
-   "url": "https://www.prnewswire.com/news-releases/general-business-latest-news/trade-show-news-list/",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A conference presentation notice is not a price catalyst.",
-   "why": "AI: A conference presentation notice is not a price catalyst."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "SSNC",
-   "headline": "SS&C GlobeOp Forward Redemption Indicator for December 2026",
-   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "A routine monthly redemption indicator is not company news that moves the stock.",
-   "why": "AI: A routine monthly redemption indicator is not company news that moves the stock."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "F",
-   "headline": "1776 Off-Road Launches 2027 Ford Vehicle Modification Range",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425185/0/en/1776-off-road-launches-full-2027-ford-truck-suv-lineup.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "An aftermarket modification line from a third party is immaterial to Ford.",
-   "why": "AI: An aftermarket modification line from a third party is immaterial to Ford."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "PAYX",
-   "headline": "Paychex Recognized with Five Industry Awards for AI Innovation",
-   "url": "https://www.morningstar.com/news/globe-newswire/9898899/paychex-recognized-with-five-industry-awards-for-ai-innovation",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Industry awards are not a financial catalyst.",
-   "why": "AI: Industry awards are not a financial catalyst."
-  },
   {
    "t": "2026-12-21T14:39:26+00:00",
    "symbol": "HPQ",
@@ -1608,6 +1518,96 @@
    "confidence": 5,
    "ai_view": "This is a law-firm investigation tied to a trial delay, which is negative news.",
    "why": "AI: This is a law-firm investigation tied to a trial delay, which is negative news."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "ERIC",
+   "headline": "Ericsson Expands Cloud and AI Infrastructure Solutions Business",
+   "url": "https://www.prnewswire.com/news-releases/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows-302972774.html",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The hyperscaler agreements are vague, with no size or financial terms given. The stock is already up 1.5%.",
+   "why": "AI: The hyperscaler agreements are vague, with no size or financial terms given. The stock is already up 1.5%."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "STM",
+   "headline": "STMicroelectronics Develops Gesture Recognition and Control System for Robotics",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425219/28124/en/embodied-ai-and-humanoid-robot-mcu-report-2026-tracks-the-shift-to-dedicated-edge-ai-chips-for-joints-and-dexterous-hands-profiling-nxp-stmicroelectronics-gigadevice-29-other-key-p.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "A minor product announcement that is unlikely to move the stock.",
+   "why": "AI: A minor product announcement that is unlikely to move the stock."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "SHOT",
+   "headline": "BlackRock Financial Management Ceases Public Short Position in Scandic Hotels",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_b1b53295-a141-4d6b-b542-24ebf93c16ce",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Story concerns Scandic Hotels, which likely does not match the SHOT ticker, and a short-position exit is a minor event.",
+   "why": "AI: Story concerns Scandic Hotels, which likely does not match the SHOT ticker, and a short-position exit is a minor event."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "DAN",
+   "headline": "Danieli and Jindal Group Submit Improved Proposal for Acciaierie d'Italia",
+   "url": "https://www.milanofinanza.it/news/ex-ilva-jindal-chiede-un-incontro-ai-commissari-per-taranto-deve-prevalere-l-offerta-migliore-202612211420544578",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The story is about Danieli, not Dana Inc (DAN). The bidder in a large acquisition also usually does not rise.",
+   "why": "AI: The story is about Danieli, not Dana Inc (DAN). The bidder in a large acquisition also usually does not rise."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "SCHO",
+   "headline": "Schouw & Co. Share Buy-Back Programme, Week 51 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425071/0/en/schouw-co-share-buy-back-programme-week-51-2026.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is a routine weekly update on an existing buyback, and the SCHO ticker is likely an ETF, not Schouw.",
+   "why": "AI: This is a routine weekly update on an existing buyback, and the SCHO ticker is likely an ETF, not Schouw."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "DTG",
+   "headline": "Daimler Truck Holding AG Reports Share Buyback Progress",
+   "url": "https://www.investegate.co.uk/announcement/eqs/daimler-truck-holding-ag-e-shs--0ab9/eqs-cms-daimler-truck-holding-ag-release-of-/9936727",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is routine progress reporting on an already-announced buyback, so there is no new information.",
+   "why": "AI: This is routine progress reporting on an already-announced buyback, so there is no new information."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "HBAN",
+   "headline": "Berenberg Research Increases Price Target for Helvetia Baloise Holding AG",
+   "url": "https://www.marketscreener.com/news/berenberg-research-lifts-helvetia-baloise-pt-keeps-at-buy-ce7850d3d88fff26",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Story is about Helvetia Baloise, not Huntington Bancshares (HBAN); the ticker is mismatched.",
+   "why": "AI: Story is about Helvetia Baloise, not Huntington Bancshares (HBAN); the ticker is mismatched."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "AM",
+   "headline": "Chartright Air Group Completes First Female-Led B & C Inspection on Dassault Falcon 2000LXS",
+   "url": "https://www.newswire.ca/news-releases/chartright-air-group-completes-north-america-s-first-female-led-b-amp-c-inspection-on-a-dassault-falcon-2000lxs-delivered-on-schedule-835282755.html",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The story is about Chartright Air, which is unrelated to the AM ticker, and the event is not material.",
+   "why": "AI: The story is about Chartright Air, which is unrelated to the AM ticker, and the event is not material."
+  },
+  {
+   "t": "2026-12-21T17:06:05+00:00",
+   "symbol": "BG",
+   "headline": "BAWAG Group Experiences Technical Outage Affecting Banking Apps",
+   "url": "https://www.finanzen.at/nachrichten/aktien/bawag-banking-apps-nach-ratselhafter-push-nachricht-lahmgelegt-aktie-unbeeindruckt-1036849502",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "This is bad news about BAWAG, and the BG ticker (Bunge) does not match the company.",
+   "why": "AI: This is bad news about BAWAG, and the BG ticker (Bunge) does not match the company."
   }
  ],
  "trust": {
@@ -1618,7 +1618,7 @@
   "2026-12-17": 0.4892,
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
-  "2026-12-21": 0.3656
+  "2026-12-21": 0.391
  },
  "events": [
   {

@@ -1,95 +1,5 @@
 [
  {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "LAES",
-  "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
-  "url": "https://www.morningstar.com/news/globe-newswire/9898084/sealsq-announces-plans-to-redomicile-its-us-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy",
-  "source": "fiscal.ai",
-  "confidence": 25,
-  "ai_view": "Moving the US subsidiary to Dallas is an administrative step with no revenue impact. Not a strong catalyst.",
-  "why": "AI: Moving the US subsidiary to Dallas is an administrative step with no revenue impact. Not a strong catalyst."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "LINK",
-  "headline": "LINK Mobility Appoints New CEO",
-  "url": "https://es.marketscreener.com/noticias/link-mobility-nombra-nuevo-consejero-delegado-ce7850ddd98bf721",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "CEO appointment with no details on who it is or why. Not a clear positive catalyst, and the ticker mapping to LINK Mobility is uncertain.",
-  "why": "AI: CEO appointment with no details on who it is or why. Not a clear positive catalyst, and the ticker mapping to LINK Mobility is uncertain."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "OVS",
-  "headline": "Equita Sim Raises Target Price for OVS",
-  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-ovs-equita-sim-alza-target-price-202612171716013034",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Equita made a tiny target raise (6.1 to 6.2 EUR) and kept its hold rating. The quoted price does not match OVS's euro price, so the ticker mapping is doubtful.",
-  "why": "AI: Equita made a tiny target raise (6.1 to 6.2 EUR) and kept its hold rating. The quoted price does not match OVS's euro price, so the ticker mapping is doubtful."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "BILL",
-  "headline": "Danske Bank Raises Price Target for Billerud",
-  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "The story is about Billerud (Sweden), but BILL is Bill Holdings, so the ticker is mismatched. The target raise is also minor.",
-  "why": "AI: The story is about Billerud (Sweden), but BILL is Bill Holdings, so the ticker is mismatched. The target raise is also minor."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "ATO",
-  "headline": "Atos Named a Leader in ISG Provider Lens Google Cloud Partner Ecosystem Report",
-  "url": "https://www.fidelity.com/news/article/technology/202612170400BIZWIRE_USPR_____20261217_BW033153",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "The story is about Atos, but ATO is Atmos Energy, so the ticker is mismatched. An analyst-report recognition is not a material event anyway.",
-  "why": "AI: The story is about Atos, but ATO is Atmos Energy, so the ticker is mismatched. An analyst-report recognition is not a material event anyway."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "ACAD",
-  "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
-  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "The story is about AcadeMedia, but ACAD is Acadia Pharmaceuticals, so the ticker is mismatched. Buying two preschools is also immaterial.",
-  "why": "AI: The story is about AcadeMedia, but ACAD is Acadia Pharmaceuticals, so the ticker is mismatched. Buying two preschools is also immaterial."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "ABG",
-  "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
-  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock.",
-  "why": "AI: Story is about Himalaya Shipping, not ABG; the US ticker ABG (Asbury Automotive) is mismatched to ABG Sundal Collier. Not a company event for this stock."
- },
- {
-  "t": "2026-12-17T17:06:16+00:00",
-  "symbol": "BMA",
-  "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
-  "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "UBS reaffirmed an existing Buy with a $70 target. That is not new information, so it should not move the stock much.",
-  "why": "AI: UBS reaffirmed an existing Buy with a $70 target. That is not new information, so it should not move the stock much."
- },
- {
-  "t": "2026-12-17T17:06:16+00:00",
-  "symbol": "MTX",
-  "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
-  "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "The upgrade to Add comes from a minor broker. It is unlikely to move the price, and the stock is only up 0.6%.",
-  "why": "AI: The upgrade to Add comes from a minor broker. It is unlikely to move the price, and the stock is only up 0.6%."
- },
- {
   "t": "2026-12-17T17:06:16+00:00",
   "symbol": "STLA",
   "headline": "Stellantis Denies Capital Increase Rumors",
@@ -3998,5 +3908,95 @@
   "confidence": 5,
   "ai_view": "This is a law-firm investigation tied to a trial delay, which is negative news.",
   "why": "AI: This is a law-firm investigation tied to a trial delay, which is negative news."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "ERIC",
+  "headline": "Ericsson Expands Cloud and AI Infrastructure Solutions Business",
+  "url": "https://www.prnewswire.com/news-releases/ericsson-expands-cloud-and-ai-infrastructure-solutions-business-with-new-agreements-as-datacenter-demand-grows-302972774.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "The hyperscaler agreements are vague, with no size or financial terms given. The stock is already up 1.5%.",
+  "why": "AI: The hyperscaler agreements are vague, with no size or financial terms given. The stock is already up 1.5%."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "STM",
+  "headline": "STMicroelectronics Develops Gesture Recognition and Control System for Robotics",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425219/28124/en/embodied-ai-and-humanoid-robot-mcu-report-2026-tracks-the-shift-to-dedicated-edge-ai-chips-for-joints-and-dexterous-hands-profiling-nxp-stmicroelectronics-gigadevice-29-other-key-p.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "A minor product announcement that is unlikely to move the stock.",
+  "why": "AI: A minor product announcement that is unlikely to move the stock."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "SHOT",
+  "headline": "BlackRock Financial Management Ceases Public Short Position in Scandic Hotels",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_b1b53295-a141-4d6b-b542-24ebf93c16ce",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story concerns Scandic Hotels, which likely does not match the SHOT ticker, and a short-position exit is a minor event.",
+  "why": "AI: Story concerns Scandic Hotels, which likely does not match the SHOT ticker, and a short-position exit is a minor event."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "DAN",
+  "headline": "Danieli and Jindal Group Submit Improved Proposal for Acciaierie d'Italia",
+  "url": "https://www.milanofinanza.it/news/ex-ilva-jindal-chiede-un-incontro-ai-commissari-per-taranto-deve-prevalere-l-offerta-migliore-202612211420544578",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The story is about Danieli, not Dana Inc (DAN). The bidder in a large acquisition also usually does not rise.",
+  "why": "AI: The story is about Danieli, not Dana Inc (DAN). The bidder in a large acquisition also usually does not rise."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "SCHO",
+  "headline": "Schouw & Co. Share Buy-Back Programme, Week 51 2026",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425071/0/en/schouw-co-share-buy-back-programme-week-51-2026.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "This is a routine weekly update on an existing buyback, and the SCHO ticker is likely an ETF, not Schouw.",
+  "why": "AI: This is a routine weekly update on an existing buyback, and the SCHO ticker is likely an ETF, not Schouw."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "DTG",
+  "headline": "Daimler Truck Holding AG Reports Share Buyback Progress",
+  "url": "https://www.investegate.co.uk/announcement/eqs/daimler-truck-holding-ag-e-shs--0ab9/eqs-cms-daimler-truck-holding-ag-release-of-/9936727",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "This is routine progress reporting on an already-announced buyback, so there is no new information.",
+  "why": "AI: This is routine progress reporting on an already-announced buyback, so there is no new information."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "HBAN",
+  "headline": "Berenberg Research Increases Price Target for Helvetia Baloise Holding AG",
+  "url": "https://www.marketscreener.com/news/berenberg-research-lifts-helvetia-baloise-pt-keeps-at-buy-ce7850d3d88fff26",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Story is about Helvetia Baloise, not Huntington Bancshares (HBAN); the ticker is mismatched.",
+  "why": "AI: Story is about Helvetia Baloise, not Huntington Bancshares (HBAN); the ticker is mismatched."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "AM",
+  "headline": "Chartright Air Group Completes First Female-Led B & C Inspection on Dassault Falcon 2000LXS",
+  "url": "https://www.newswire.ca/news-releases/chartright-air-group-completes-north-america-s-first-female-led-b-amp-c-inspection-on-a-dassault-falcon-2000lxs-delivered-on-schedule-835282755.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about Chartright Air, which is unrelated to the AM ticker, and the event is not material.",
+  "why": "AI: The story is about Chartright Air, which is unrelated to the AM ticker, and the event is not material."
+ },
+ {
+  "t": "2026-12-21T17:06:05+00:00",
+  "symbol": "BG",
+  "headline": "BAWAG Group Experiences Technical Outage Affecting Banking Apps",
+  "url": "https://www.finanzen.at/nachrichten/aktien/bawag-banking-apps-nach-ratselhafter-push-nachricht-lahmgelegt-aktie-unbeeindruckt-1036849502",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "This is bad news about BAWAG, and the BG ticker (Bunge) does not match the company.",
+  "why": "AI: This is bad news about BAWAG, and the BG ticker (Bunge) does not match the company."
  }
 ]
