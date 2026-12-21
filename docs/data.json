@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T16:28:55+00:00",
+ "generated": "2026-12-21T16:33:37+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-21T16:28:54+00:00",
-  "last_run": "2026-12-21T16:28:52+00:00",
+  "last_success": "2026-12-21T16:33:37+00:00",
+  "last_run": "2026-12-21T16:33:27+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.008,
+  "spy_pct": 5.933,
   "day_pct": 0.0,
-  "spy_now": 730.84,
+  "spy_now": 730.18,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 667,
+ "skipped_total": 673,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -393,6 +393,10 @@
   },
   {
    "t": "2026-12-21T16:15:00+00:00",
+   "pct": 100.052
+  },
+  {
+   "t": "2026-12-21T16:30:00+00:00",
    "pct": 100.052
   }
  ],
@@ -751,7 +755,11 @@
   },
   {
    "t": "2026-12-21T16:15:00Z",
-   "pct": 5.982
+   "pct": 5.979
+  },
+  {
+   "t": "2026-12-21T16:30:00Z",
+   "pct": 5.975
   }
  ],
  "positions": [],
@@ -785,66 +793,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "ADBE",
-   "headline": "Adobe Launches New Tools for Retailers to Manage AI Shopping Agents",
-   "url": "https://www.varindia.com/news/adobe-launches-new-tools-to-help-retailers-manage-ai-shopping-agents",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A minor feature launch is unlikely to move the stock.",
-   "why": "AI: A minor feature launch is unlikely to move the stock."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "V",
-   "headline": "MoonPay Launches Stablecoin-Powered Card Program Using Visa Network",
-   "url": "https://www.prnewswire.com/news-releases/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack-302972253.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A single partner card program is minor for Visa.",
-   "why": "AI: A single partner card program is minor for Visa."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "NXL",
-   "headline": "Nexalin Technology Announces Study Results on Deep Intracranial Frequency Stimulation for Alzheimer's Disease",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425124/0/en/nexalin-announces-fifth-peer-reviewed-publication-in-alzheimer-s-disease-brain-stimulation-study-shows-15-ma-difs-reaches-the-brain-s-memory-center-with-stronger-stimulation-linked.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "These are academic study results for a penny stock that is falling sharply; not a reliable catalyst.",
-   "why": "AI: These are academic study results for a penny stock that is falling sharply; not a reliable catalyst."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "GNSS",
-   "headline": "Ascendiant Capital Maintains Buy Rating on Genasys",
-   "url": "https://www.moomoo.com/hant/news/post/1008159489",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A maintained rating is not new, and the stock is already up 13.5%.",
-   "why": "AI: A maintained rating is not new, and the stock is already up 13.5%."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "EVER",
-   "headline": "Evergold Corp. Reports Final 2026 Drill Results from Golden Lion Project",
-   "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/evergold-intersects-multiple-mineralized-zones-in-final-2026-drill-holes-at-golde-1559974",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Routine drill results, and the ticker appears mismatched.",
-   "why": "AI: Routine drill results, and the ticker appears mismatched."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "ICU",
-   "headline": "SeaStar Medical Achieves 80% Enrollment in NEUTRALIZE-AKI Pivotal Trial",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "An enrollment milestone is incremental, not a catalyst.",
-   "why": "AI: An enrollment milestone is incremental, not a catalyst."
-  },
   {
    "t": "2026-12-21T14:39:26+00:00",
    "symbol": "ERNA",
@@ -1584,6 +1532,66 @@
    "confidence": 35,
    "ai_view": "Vague industry report naming two companies; the stock is down 8.8% today.",
    "why": "AI: Vague industry report naming two companies; the stock is down 8.8% today."
+  },
+  {
+   "t": "2026-12-21T16:33:30+00:00",
+   "symbol": "RIO",
+   "headline": "Rio Tinto Increases Stake in McEwen Copper",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "A $228M stake purchase is small relative to Rio Tinto's size and is not a catalyst for the price.",
+   "why": "AI: A $228M stake purchase is small relative to Rio Tinto's size and is not a catalyst for the price."
+  },
+  {
+   "t": "2026-12-21T16:33:30+00:00",
+   "symbol": "PSQL",
+   "headline": "Pasqal and FPT Corporation Announce Seven-Year Strategic Quantum Computing Partnership",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425033/0/en/pasqal-and-fpt-to-deploy-vietnam-s-first-100-qubit-quantum-computer-and-advance-the-quantum-computing-ecosystem-across-asia.html",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The stock is down 15.7% today, and the partnership has no disclosed financial value. That makes this a weak, uncertain catalyst.",
+   "why": "AI: The stock is down 15.7% today, and the partnership has no disclosed financial value. That makes this a weak, uncertain catalyst."
+  },
+  {
+   "t": "2026-12-21T16:33:30+00:00",
+   "symbol": "LUXE",
+   "headline": "Mytheresa Opens Luxury Vintage Train-Themed Pop-Up Store in Courchevel",
+   "url": "https://www.milanofinanza.it/fashion/mytheresa-apre-un-pop-up-store-a-courchevel-per-le-vacanze-invernali-202612211524442401",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A seasonal pop-up store is immaterial to the company's results.",
+   "why": "AI: A seasonal pop-up store is immaterial to the company's results."
+  },
+  {
+   "t": "2026-12-21T16:33:30+00:00",
+   "symbol": "PEP",
+   "headline": "Polenergia Subsidiary Signs Long-Term Corporate Power Purchase Agreements with Kronospan",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-412026-zawarcie-umow-typu-corporate-power-purchase-agreement-przez",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The story is about Polenergia, not PepsiCo, so the ticker is a mismatch.",
+   "why": "AI: The story is about Polenergia, not PepsiCo, so the ticker is a mismatch."
+  },
+  {
+   "t": "2026-12-21T16:33:30+00:00",
+   "symbol": "ATO",
+   "headline": "Atos Extends Innovation Partnership with CONMEBOL Through 2030",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425163/0/en/atos-and-conmebol-extend-innovation-partnership-through-2030-to-scale-south-american-football-s-digital-ecosystem.html",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The story is about Atos, not Atmos Energy (ATO). The partnership extension is also minor.",
+   "why": "AI: The story is about Atos, not Atmos Energy (ATO). The partnership extension is also minor."
+  },
+  {
+   "t": "2026-12-21T16:33:30+00:00",
+   "symbol": "NBTX",
+   "headline": "Shareholder Rights Investigation Announced Regarding Nanobiotix S.A.",
+   "url": "https://www.barchart.com/press-releases/9372496/nbtx-investors-have-opportunity-to-join-nanobiotix-s-a-fraud-investigation-with-sbs-law",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "This is a law-firm investigation tied to a trial delay, which is negative news.",
+   "why": "AI: This is a law-firm investigation tied to a trial delay, which is negative news."
   }
  ],
  "trust": {
@@ -1594,7 +1602,7 @@
   "2026-12-17": 0.4892,
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
-  "2026-12-21": 0.3471
+  "2026-12-21": 0.3656
  },
  "events": [
   {

@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "LRCX",
-  "headline": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
-  "url": "https://de.marketscreener.com/boerse-nachrichten/lam-research-corporation-susquehanna-gibt-eine-kauf-bewertung-ab-ce7850ddd88bf126",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Susquehanna cut its price target, which is negative.",
-  "why": "AI: Susquehanna cut its price target, which is negative."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "SPG",
-  "headline": "Mizuho Securities Adjusts Price Target on Simon Property Group",
-  "url": "https://de.marketscreener.com/boerse-nachrichten/simon-property-group-inc-mizuho-securities-bleibt-neutral-ce7850ddd88bff26",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Mizuho lowered its target and kept a neutral rating.",
-  "why": "AI: Mizuho lowered its target and kept a neutral rating."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "SCHW",
-  "headline": "Charles Schwab Reports Outage on Thinkorswim Desktop Platform",
-  "url": "https://www.baystreet.ca/stockstowatch/24630/US-Brokerage-Charles-Schwab-Hit-By-Outage",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "A Thinkorswim platform outage is bad news.",
-  "why": "AI: A Thinkorswim platform outage is bad news."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "DAC",
-  "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares",
-  "url": "https://www.moomoo.com/news/post/1007888287/danaos-insider-sold-shares-worth-2336080-according-to-a-recent",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "An insider sale by the CFO is not a positive catalyst.",
-  "why": "AI: An insider sale by the CFO is not a positive catalyst."
- },
- {
-  "t": "2026-12-17T16:05:08+00:00",
-  "symbol": "CRM",
-  "headline": "Morgan Stanley Adjusts Salesforce Price Target",
-  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-salesforce-to-185-from-235-ce7850ddd88eff20",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Morgan Stanley lowered its target sharply, which is negative news.",
-  "why": "AI: Morgan Stanley lowered its target sharply, which is negative news."
- },
- {
-  "t": "2026-12-17T16:33:37+00:00",
-  "symbol": "AEBI",
-  "headline": "Aebi Schmidt Secures Third High-Performance Snow Blower Order from Bane NOR",
-  "url": "https://www.globenewswire.com/news-release/2026/12/17/3423433/0/en/aebi-schmidt-group-to-supply-third-high-performance-snow-blower-for-norway-s-rail-network-worth-more-than-usd-10-million.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "The Bane NOR order is just over $10M, which is small relative to company revenue. It is also a repeat order, so it is unlikely to move the stock further after today's 3.3% gain.",
-  "why": "AI: The Bane NOR order is just over $10M, which is small relative to company revenue. It is also a repeat order, so it is unlikely to move the stock further after today's 3.3% gain."
- },
- {
   "t": "2026-12-17T16:33:37+00:00",
   "symbol": "LAES",
   "headline": "SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas",
@@ -3998,5 +3938,65 @@
   "confidence": 35,
   "ai_view": "Vague industry report naming two companies; the stock is down 8.8% today.",
   "why": "AI: Vague industry report naming two companies; the stock is down 8.8% today."
+ },
+ {
+  "t": "2026-12-21T16:33:30+00:00",
+  "symbol": "RIO",
+  "headline": "Rio Tinto Increases Stake in McEwen Copper",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "A $228M stake purchase is small relative to Rio Tinto's size and is not a catalyst for the price.",
+  "why": "AI: A $228M stake purchase is small relative to Rio Tinto's size and is not a catalyst for the price."
+ },
+ {
+  "t": "2026-12-21T16:33:30+00:00",
+  "symbol": "PSQL",
+  "headline": "Pasqal and FPT Corporation Announce Seven-Year Strategic Quantum Computing Partnership",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425033/0/en/pasqal-and-fpt-to-deploy-vietnam-s-first-100-qubit-quantum-computer-and-advance-the-quantum-computing-ecosystem-across-asia.html",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The stock is down 15.7% today, and the partnership has no disclosed financial value. That makes this a weak, uncertain catalyst.",
+  "why": "AI: The stock is down 15.7% today, and the partnership has no disclosed financial value. That makes this a weak, uncertain catalyst."
+ },
+ {
+  "t": "2026-12-21T16:33:30+00:00",
+  "symbol": "LUXE",
+  "headline": "Mytheresa Opens Luxury Vintage Train-Themed Pop-Up Store in Courchevel",
+  "url": "https://www.milanofinanza.it/fashion/mytheresa-apre-un-pop-up-store-a-courchevel-per-le-vacanze-invernali-202612211524442401",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A seasonal pop-up store is immaterial to the company's results.",
+  "why": "AI: A seasonal pop-up store is immaterial to the company's results."
+ },
+ {
+  "t": "2026-12-21T16:33:30+00:00",
+  "symbol": "PEP",
+  "headline": "Polenergia Subsidiary Signs Long-Term Corporate Power Purchase Agreements with Kronospan",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-412026-zawarcie-umow-typu-corporate-power-purchase-agreement-przez",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about Polenergia, not PepsiCo, so the ticker is a mismatch.",
+  "why": "AI: The story is about Polenergia, not PepsiCo, so the ticker is a mismatch."
+ },
+ {
+  "t": "2026-12-21T16:33:30+00:00",
+  "symbol": "ATO",
+  "headline": "Atos Extends Innovation Partnership with CONMEBOL Through 2030",
+  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425163/0/en/atos-and-conmebol-extend-innovation-partnership-through-2030-to-scale-south-american-football-s-digital-ecosystem.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about Atos, not Atmos Energy (ATO). The partnership extension is also minor.",
+  "why": "AI: The story is about Atos, not Atmos Energy (ATO). The partnership extension is also minor."
+ },
+ {
+  "t": "2026-12-21T16:33:30+00:00",
+  "symbol": "NBTX",
+  "headline": "Shareholder Rights Investigation Announced Regarding Nanobiotix S.A.",
+  "url": "https://www.barchart.com/press-releases/9372496/nbtx-investors-have-opportunity-to-join-nanobiotix-s-a-fraud-investigation-with-sbs-law",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "This is a law-firm investigation tied to a trial delay, which is negative news.",
+  "why": "AI: This is a law-firm investigation tied to a trial delay, which is negative news."
  }
 ]
