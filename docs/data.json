@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T15:28:15+00:00",
+ "generated": "2026-12-21T15:32:56+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-21T15:28:14+00:00",
-  "last_run": "2026-12-21T15:28:12+00:00",
+  "last_success": "2026-12-21T15:32:56+00:00",
+  "last_run": "2026-12-21T15:32:48+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.985,
+  "spy_pct": 6.016,
   "day_pct": 0.0,
-  "spy_now": 730.72,
+  "spy_now": 730.865,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 637,
+ "skipped_total": 644,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -377,6 +377,10 @@
   },
   {
    "t": "2026-12-21T15:15:00+00:00",
+   "pct": 100.052
+  },
+  {
+   "t": "2026-12-21T15:30:00+00:00",
    "pct": 100.052
   }
  ],
@@ -719,7 +723,11 @@
   },
   {
    "t": "2026-12-21T15:15:00Z",
-   "pct": 5.995
+   "pct": 5.98
+  },
+  {
+   "t": "2026-12-21T15:30:00Z",
+   "pct": 5.948
   }
  ],
  "positions": [],
@@ -753,76 +761,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "AAL",
-   "headline": "American Airlines Plans New Entry-Level Loyalty Tier",
-   "url": "https://www.marketscreener.com/news/bookmarked-news-stories-on-our-reading-list-ce7850d3d98dfe20",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Loyalty tier change is minor.",
-   "why": "AI: Loyalty tier change is minor."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "COF",
-   "headline": "Capital One to Acquire Cars.com",
-   "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "COF is the acquirer; acquirers rarely rise on deals.",
-   "why": "AI: COF is the acquirer; acquirers rarely rise on deals."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "EVR",
-   "headline": "Evercore Serves as Financial Advisor to Definitive Healthcare in Acquisition by Advent",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425002/0/en/definitive-healthcare-agrees-to-be-acquired-by-advent.html",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Advisor fee on one deal is immaterial.",
-   "why": "AI: Advisor fee on one deal is immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "LNG",
-   "headline": "Cheniere Energy to Ring the Opening Bell at the New York Stock Exchange",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Opening bell ringing is not a catalyst.",
-   "why": "AI: Opening bell ringing is not a catalyst."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "SEIC",
-   "headline": "SEI Names Zach Womack Head of Private Banking, North America",
-   "url": "https://www.prnewswire.com/news-releases/sei-names-zach-womack-head-of-private-banking-north-america-302971964.html",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Divisional hire, immaterial.",
-   "why": "AI: Divisional hire, immaterial."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "FIS",
-   "headline": "Fidelity National Information Services Appoints Peter Walker as CFO",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/fis-appoints-peter-walker-as-chief-financial-officer-1036849091",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "CFO appointment, no clear price impact.",
-   "why": "AI: CFO appointment, no clear price impact."
-  },
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "MTB",
-   "headline": "M&T Bank Corporation Announces Fourth Quarter 2026 Earnings Release and Conference Call",
-   "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/conference-call-announcements-list/",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Earnings date announcement only.",
-   "why": "AI: Earnings date announcement only."
-  },
   {
    "t": "2026-12-21T14:39:26+00:00",
    "symbol": "CTSH",
@@ -1552,6 +1490,76 @@
    "confidence": 20,
    "ai_view": "Deutsche Bank trimmed its Accenture price target from $209 to $207. That is a small cut to a target below the current $224.54 price, so it gives no reason for the stock to rise.",
    "why": "AI: Deutsche Bank trimmed its Accenture price target from $209 to $207. That is a small cut to a target below the current $224.54 price, so it gives no reason for the stock to rise."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "DRD",
+   "headline": "Sibanye-Stillwater to Sell South African Gold Surface Assets to DRDGOLD",
+   "url": "https://irw-press.com/en/voluntary-announcement-sibanye-stillwater-disposes-of-certain-south-african-gold-surface-assets-to-drdgold-limited/",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "DRDGOLD is the acquirer paying with newly issued shares, which means dilution; not a clear upward catalyst.",
+   "why": "AI: DRDGOLD is the acquirer paying with newly issued shares, which means dilution; not a clear upward catalyst."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "CB",
+   "headline": "Piper Sandler Adjusts Price Target on Chubb to $380 From $367",
+   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-chubb-to-380-from-367-ce7850d3db8df623",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Modest price target raise without rating change; minor catalyst.",
+   "why": "AI: Modest price target raise without rating change; minor catalyst."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "OR",
+   "headline": "L'Or\u00e9al Expands into Cosmetic Injectables",
+   "url": "https://www.marketscreener.com/news/bookmarked-news-stories-on-our-reading-list-ce7850d3d98dfe20",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Vague strategic expansion with no financial details. The ticker may also not correspond to L'Or\u00e9al.",
+   "why": "AI: Vague strategic expansion with no financial details. The ticker may also not correspond to L'Or\u00e9al."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "DSX",
+   "headline": "Diana Shipping Inc. Releases 2025 Environmental, Social and Governance Report",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425154/10065/en/diana-shipping-inc-announces-release-of-its-2025-environmental-social-and-governance-report.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Routine ESG report with no financial impact.",
+   "why": "AI: Routine ESG report with no financial impact."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "GLE",
+   "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale discloses position in DCC Energy",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-8-3-dcc-energy-plc-/9936861",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Routine Rule 8.3 holding disclosure, not a company event for SocGen. The ticker also appears mismatched.",
+   "why": "AI: Routine Rule 8.3 holding disclosure, not a company event for SocGen. The ticker also appears mismatched."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "UBS",
+   "headline": "UBS Maintains 'Buy' Rating on Zalando",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/buy-analyse-ubs-ag-bewertet-zalando-aktie-1036849088",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The story is about UBS's rating on Zalando, not news about UBS itself.",
+   "why": "AI: The story is about UBS's rating on Zalando, not news about UBS itself."
+  },
+  {
+   "t": "2026-12-21T15:32:50+00:00",
+   "symbol": "ETOR",
+   "headline": "eToro Investigating Extortion Claim by Hacker Group",
+   "url": "https://www.odaily.news/zh-CN/newsflash/549352",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Hacker extortion claim is bad news.",
+   "why": "AI: Hacker extortion claim is bad news."
   }
  ],
  "trust": {
@@ -1562,7 +1570,7 @@
   "2026-12-17": 0.4892,
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
-  "2026-12-21": 0.2738
+  "2026-12-21": 0.2935
  },
  "events": [
   {
