@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-17T14:35:08+00:00",
-  "symbol": "BCE",
-  "headline": "BCE Inc. Reports Results of Series AK and AL Preferred Share Conversions",
-  "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/dividends-list/",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Routine preferred share administrative item.",
-  "why": "AI: Routine preferred share administrative item."
- },
- {
-  "t": "2026-12-17T14:35:08+00:00",
   "symbol": "LVS",
   "headline": "Barclays Adjusts Las Vegas Sands Price Target to $45 From $50",
   "url": "https://www.moomoo.com/news/post/1007913266/barclays-adjusts-las-vegas-sands-price-target-to-45-from",
@@ -3998,5 +3988,15 @@
   "confidence": 5,
   "ai_view": "The ticker is mismatched: CNO is CNO Financial, not California Nanotechnologies.",
   "why": "AI: The ticker is mismatched: CNO is CNO Financial, not California Nanotechnologies."
+ },
+ {
+  "t": "2026-12-21T15:04:17+00:00",
+  "symbol": "ACN",
+  "headline": "Deutsche Bank Adjusts Price Target on Accenture to $207 From $209",
+  "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-accenture-to-207-from-209-ce7850d3d98ef425",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Deutsche Bank trimmed its Accenture price target from $209 to $207. That is a small cut to a target below the current $224.54 price, so it gives no reason for the stock to rise.",
+  "why": "AI: Deutsche Bank trimmed its Accenture price target from $209 to $207. That is a small cut to a target below the current $224.54 price, so it gives no reason for the stock to rise."
  }
 ]

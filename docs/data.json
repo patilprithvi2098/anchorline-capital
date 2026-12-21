@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T14:59:40+00:00",
+ "generated": "2026-12-21T15:04:19+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-21T14:59:40+00:00",
-  "last_run": "2026-12-21T14:59:37+00:00",
+  "last_success": "2026-12-21T15:04:19+00:00",
+  "last_run": "2026-12-21T15:04:13+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.831,
+  "spy_pct": 5.757,
   "day_pct": 0.0,
-  "spy_now": 729.64,
+  "spy_now": 729.11,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 636,
+ "skipped_total": 637,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -369,6 +369,10 @@
   },
   {
    "t": "2026-12-21T14:45:00+00:00",
+   "pct": 100.052
+  },
+  {
+   "t": "2026-12-21T15:00:00+00:00",
    "pct": 100.052
   }
  ],
@@ -703,7 +707,11 @@
   },
   {
    "t": "2026-12-21T14:45:00Z",
-   "pct": 5.821
+   "pct": 5.839
+  },
+  {
+   "t": "2026-12-21T15:00:00Z",
+   "pct": 5.748
   }
  ],
  "positions": [],
@@ -737,16 +745,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-21T14:39:26+00:00",
-   "symbol": "BMNR",
-   "headline": "Bitmine Immersion Technologies Reports Digital Asset and Securities Holdings",
-   "url": "https://www.kucoin.com/news/flash/bitmine-eth-holdings-reach-6-116m-total-crypto-and-securities-holdings-hit-9-8b",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Routine holdings disclosure tied to crypto prices.",
-   "why": "AI: Routine holdings disclosure tied to crypto prices."
-  },
   {
    "t": "2026-12-21T14:39:26+00:00",
    "symbol": "AAL",
@@ -1536,6 +1534,16 @@
    "confidence": 5,
    "ai_view": "The ticker is mismatched: CNO is CNO Financial, not California Nanotechnologies.",
    "why": "AI: The ticker is mismatched: CNO is CNO Financial, not California Nanotechnologies."
+  },
+  {
+   "t": "2026-12-21T15:04:17+00:00",
+   "symbol": "ACN",
+   "headline": "Deutsche Bank Adjusts Price Target on Accenture to $207 From $209",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-accenture-to-207-from-209-ce7850d3d98ef425",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Deutsche Bank trimmed its Accenture price target from $209 to $207. That is a small cut to a target below the current $224.54 price, so it gives no reason for the stock to rise.",
+   "why": "AI: Deutsche Bank trimmed its Accenture price target from $209 to $207. That is a small cut to a target below the current $224.54 price, so it gives no reason for the stock to rise."
   }
  ],
  "trust": {
@@ -1546,7 +1554,7 @@
   "2026-12-17": 0.4892,
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
-  "2026-12-21": 0.2668
+  "2026-12-21": 0.2738
  },
  "events": [
   {
