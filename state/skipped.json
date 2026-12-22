@@ -1,86 +1,6 @@
 [
  {
   "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "GTLB",
-  "headline": "GitLab Insider Sells $5.5 Million in Shares",
-  "url": "https://www.moomoo.com/ja/news/post/1008020646/gitlab-insider-sold-shares-worth-5512588-according-to-a-recent",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Insider selling is a negative signal.",
-  "why": "AI: Insider selling is a negative signal."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "SPGI",
-  "headline": "S&P Global Ratings Forecasts Hong Kong Economic Growth to Moderate in 2027",
-  "url": "https://www.chinadailyasia.com/article/644488",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Macro forecast, not company news.",
-  "why": "AI: Macro forecast, not company news."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "BRKR",
-  "headline": "Bruker Corporation Announces Ex-Dividend Date",
-  "url": "https://www.moomoo.com/hans/news/post/1007968385/bruker-corp-to-go-ex-dividend-on-december-21st-2026",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Routine dividend notice.",
-  "why": "AI: Routine dividend notice."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "RF",
-  "headline": "Regions Financial Corp. to Announce Fourth Quarter and Full-Year 2026 Financial Results on Jan. 22, 2027",
-  "url": "https://www.businesswire.com/newsroom",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Earnings date announcement only.",
-  "why": "AI: Earnings date announcement only."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "HPQ",
-  "headline": "Vantage Foundation Supports Engineering Education Through Scuderia Ferrari HP Partnership",
-  "url": "https://www.prnewswire.com/news-releases/building-race-cars-exploring-careers-vantage-foundation-takes-students-to-ferrari-302971619.html",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Immaterial sponsorship PR.",
-  "why": "AI: Immaterial sponsorship PR."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "IBKR",
-  "headline": "BMO Capital Adjusts Price Target on Interactive Brokers",
-  "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-interactive-brokers-to-95-from-105-ce7850d2d88af020",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Price target cut is bad news.",
-  "why": "AI: Price target cut is bad news."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "ABNB",
-  "headline": "Wells Fargo Adjusts Airbnb Price Target to $210 From $215",
-  "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-airbnb-price-target-to-210-from-215-ce7850d2d888f027",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Price target cut is bad news.",
-  "why": "AI: Price target cut is bad news."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "APO",
-  "headline": "Apollo Global Management Chief Economist Reports on Software Sector Debt Risks",
-  "url": "https://www.moomoo.com/news/post/1008041604/the-software-doomsday-storm-triggered-by-claude-is-far-from",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Economist commentary, not company news.",
-  "why": "AI: Economist commentary, not company news."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
   "symbol": "XEL",
   "headline": "Javier Fernandez Named President of Xcel Energy\u2013Texas and New Mexico",
   "url": "https://www.businesswire.com/newsroom/industry/energy",
@@ -3998,5 +3918,85 @@
   "confidence": 40,
   "ai_view": "The story only says Volaris received a resolution from the Mexican antitrust commission and gives no detail on the outcome. An antitrust ruling could be a fine or a restriction, so there is no clear positive catalyst.",
   "why": "AI: The story only says Volaris received a resolution from the Mexican antitrust commission and gives no detail on the outcome. An antitrust ruling could be a fine or a restriction, so there is no clear positive catalyst."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "NVS",
+  "headline": "AlphaValue/Baader Europe Upgrades Novartis to Add",
+  "url": "https://de.marketscreener.com/kurs/aktie/NOVARTIS-AG-9364983/news/Novartis-AG-Ist-fur-AlphaValue-Baader-Europe-nicht-mehr-eine-Verkaufs-sondern-eine-Kaufgelegenh-54999549/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "A smaller European broker upgraded Novartis to Add. The stock is already up 2% and this is not a major upgrade for a megacap.",
+  "why": "AI: A smaller European broker upgraded Novartis to Add. The stock is already up 2% and this is not a major upgrade for a megacap."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "CB",
+  "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
+  "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Chubb is the acquirer in a $1.2B deal for ASSA Seguros. That is small relative to its size, and acquirers usually do not rally on news like this.",
+  "why": "AI: Chubb is the acquirer in a $1.2B deal for ASSA Seguros. That is small relative to its size, and acquirers usually do not rally on news like this."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "AIR",
+  "headline": "Quantum Systems Expands Funding Round with Participation from Airbus SE",
+  "url": "https://www.euro2day.gr/news/world/article/2386015/h-quantum-systems-anevazei-thn-apotimhsh-ths-sta-1.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Airbus joined a drone startup's funding round; this is immaterial to Airbus.",
+  "why": "AI: Airbus joined a drone startup's funding round; this is immaterial to Airbus."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "SLGL",
+  "headline": "Sol-Gel Technologies Insider Sold Shares Worth $465,746",
+  "url": "https://www.marketscreener.com/news/sol-gel-technologies-insider-sold-shares-worth-465-746-according-to-a-recent-sec-filing-ce7850d3dd89f722",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Insider sold about $466K of shares; a negative or neutral signal, not a catalyst.",
+  "why": "AI: Insider sold about $466K of shares; a negative or neutral signal, not a catalyst."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "SAN",
+  "headline": "Banco Santander Ordered to Pay EUR 41 Million in Andrea Orcel Contract Case",
+  "url": "https://www.marketscreener.com/news/banco-santander-ordered-to-pay-andrea-orcel-eur41-million-for-withdrawing-ceo-job-offer-ce7850d3d081f225",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Santander was ordered to pay EUR 41M in the Orcel case; this is bad news, though small for the bank.",
+  "why": "AI: Santander was ordered to pay EUR 41M in the Orcel case; this is bad news, though small for the bank."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "ALLT",
+  "headline": "Allot Ltd. Announces Participation in 29th Annual Needham Growth Conference",
+  "url": "https://quantisnow.com/insight/allot-to-present-at-the-29th-annual-needham-growth-conference-6838361",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine notice of conference attendance with no material news.",
+  "why": "AI: Routine notice of conference attendance with no material news."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "GSL",
+  "headline": "Global Ship Lease Announces Retirement of Director Ian Webber and Appointment of Anastasios Pantelias to the Board",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3425944/0/en/global-ship-lease-announces-retirement-of-director-ian-webber-and-appointment-of-anastasios-pantelias-to-the-board.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Routine director retirement and appointment; not material.",
+  "why": "AI: Routine director retirement and appointment; not material."
+ },
+ {
+  "t": "2026-12-22T15:35:01+00:00",
+  "symbol": "PERI",
+  "headline": "Lake Street Analyst Downgrades Perion Network to Hold",
+  "url": "https://www.moomoo.com/stock/PERI-US?chain_id=Name1K9-3FXPhg.1likbg0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FATHM-US%22%7D",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Lake Street downgraded Perion to Hold; bad news, not a buy catalyst.",
+  "why": "AI: Lake Street downgraded Perion to Hold; bad news, not a buy catalyst."
  }
 ]
