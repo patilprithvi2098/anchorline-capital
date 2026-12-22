@@ -1,116 +1,6 @@
 [
  {
   "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "MRK",
-  "headline": "Keytruda Combination Approved in Japan for Muscle-Invasive Bladder Cancer",
-  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70425856-astellas-pharma-inc-padcev-enfortumab-vedotin-in-combination-with-merck-s-keytruda-pembrolizumab-approved-in-japan-as-the-first-and-only-periope-008.htm",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "Japan label expansion for an existing drug combination is incremental and too small for Merck's size.",
-  "why": "AI: Japan label expansion for an existing drug combination is incremental and too small for Merck's size."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "PG",
-  "headline": "BofA Securities Raises Procter & Gamble Price Target to $205",
-  "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-procter-gamble-price-target-to-205-from-190-maintains-buy-rating-ce7850d2d880ff25",
-  "source": "fiscal.ai",
-  "confidence": 42,
-  "ai_view": "Price target raise on an existing Buy rating; not a strong catalyst.",
-  "why": "AI: Price target raise on an existing Buy rating; not a strong catalyst."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "COP",
-  "headline": "Mizuho Adjusts Price Target on ConocoPhillips to $166",
-  "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-conocophillips-to-166-from-149-ce7850d2db8df524",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Routine price target raise with no rating change; weak catalyst.",
-  "why": "AI: Routine price target raise with no rating change; weak catalyst."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "MO",
-  "headline": "BofA Securities Adjusts Price Target on Altria to $88 From $85",
-  "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-altria-to-88-from-85-maintains-buy-rating-ce7850d2db89f327",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Small price target raise on an existing Buy rating; not a meaningful catalyst.",
-  "why": "AI: Small price target raise on an existing Buy rating; not a meaningful catalyst."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "PEP",
-  "headline": "BofA Securities Adjusts PepsiCo Price Target to $153",
-  "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-pepsico-price-target-to-153-from-145-maintains-neutral-rating-ce7850d2d880f22c",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Price target raise with a Neutral rating maintained; weak catalyst.",
-  "why": "AI: Price target raise with a Neutral rating maintained; weak catalyst."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "MDLZ",
-  "headline": "BofA Securities Adjusts Price Target on Mondelez International to $75 From $73",
-  "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-mondelez-international-to-75-from-73-maintains-buy-rating-ce7850d2d880f221",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Minor price target raise on an existing rating.",
-  "why": "AI: Minor price target raise on an existing rating."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "PM",
-  "headline": "BofA Securities Adjusts Price Target on Philip Morris International to $218",
-  "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-philip-morris-international-to-218-from-211-maintains-buy-ce7850d2db89f123",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Routine price target raise on an existing Buy rating.",
-  "why": "AI: Routine price target raise on an existing Buy rating."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "HOOD",
-  "headline": "Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok",
-  "url": "https://www.techub.news/flash/ce0f6b12-f88a-44f2-9b5c-70ea5121a97f",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Minor AI feature launch, unlikely to move the stock.",
-  "why": "AI: Minor AI feature launch, unlikely to move the stock."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "AMGN",
-  "headline": "UBS Adjusts Amgen Price Target to $550 From $530, Maintains Buy Rating",
-  "url": "https://www.marketscreener.com/news/ubs-adjusts-amgen-price-target-to-550-from-530-maintains-buy-rating-ce7850d2db8bf122",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Routine price target raise with the Buy rating maintained.",
-  "why": "AI: Routine price target raise with the Buy rating maintained."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "EOG",
-  "headline": "Mizuho Adjusts Price Target on EOG Resources to $173 From $165",
-  "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-eog-resources-to-173-from-165-ce7850d2db8df722",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Routine price target raise with no rating change.",
-  "why": "AI: Routine price target raise with no rating change."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "MRSH",
-  "headline": "Citigroup Adjusts Price Target on Marsh & McLennan to $215 From $203",
-  "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-marsh-mclennan-to-215-from-203-ce7850d2db8df325",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Modest price target raise; weak catalyst.",
-  "why": "AI: Modest price target raise; weak catalyst."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
   "symbol": "T",
   "headline": "Goldman Sachs Adjusts Price Target on AT&T to $30",
   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-at-t-to-30-from-27-ce7850d2d889f425",
@@ -3998,5 +3888,115 @@
   "confidence": 5,
   "ai_view": "This is a routine voting-rights threshold notice and carries no fundamental news.",
   "why": "AI: This is a routine voting-rights threshold notice and carries no fundamental news."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "RIG",
+  "headline": "Citigroup Maintains Neutral Rating and Raises Price Target for Transocean Ltd.",
+  "url": "https://www.moomoo.com/ja/news/post/1008296043/citi-maintains-transocean-rigus-with-hold-rating-raises-target-price",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Citigroup raised the target to $5.75 but kept a neutral rating; this is a minor, non-upgrade action.",
+  "why": "AI: Citigroup raised the target to $5.75 but kept a neutral rating; this is a minor, non-upgrade action."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "APTV",
+  "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Commercial Linux Support",
+  "url": "https://www.businesswire.com/newsroom/industry/automotive",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Incremental expansion of an existing NVIDIA software collaboration; not material enough to move the stock.",
+  "why": "AI: Incremental expansion of an existing NVIDIA software collaboration; not material enough to move the stock."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "APTV",
+  "headline": "Indie Semiconductor to Showcase Aptiv's Gen 8 Radar Family at CES 2027",
+  "url": "https://www.marketscreener.com/news/indie-semiconductor-to-showcase-aptiv-s-gen-8-radar-family-at-ces-2027-ce7850d3d080f72d",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "A CES demo by a supplier is minor, non-financial news.",
+  "why": "AI: A CES demo by a supplier is minor, non-financial news."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "BSAC",
+  "headline": "Banco Santander-Chile Proposes Reduced Layoffs and Increased Severance Pay",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_438e5449-d22f-4d0b-a84a-0e8a2a82352c",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Layoff/severance proposal is not a material price catalyst.",
+  "why": "AI: Layoff/severance proposal is not a material price catalyst."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "CE",
+  "headline": "Credito Emiliano S.p.A. Agrees to Acquire 97% Stake in BdM Banca",
+  "url": "https://de.marketscreener.com/boerse-nachrichten/credito-emiliano-kauft-97-beteiligung-an-bdm-banca-ce7959dad988f326",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story is about Credito Emiliano, but the CE ticker shown appears mismatched (likely Celanese); the acquirer also rarely gains.",
+  "why": "AI: Story is about Credito Emiliano, but the CE ticker shown appears mismatched (likely Celanese); the acquirer also rarely gains."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "ALV",
+  "headline": "Autoliv Price Target Reduced by Analyst",
+  "url": "https://www.moomoo.com/hant/news/post/1008314471",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The analyst cut the price target from $135 to $130, which is negative.",
+  "why": "AI: The analyst cut the price target from $135 to $130, which is negative."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "ING",
+  "headline": "ING Bank \u015al\u0105ski S.A. Completes 8th Tranche of Share Buy-Back Program",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-292026-informacje-dotyczace-odkupu-viii-transzy-akcji-wlasnych",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine buyback tranche at ING's Polish unit, only 13,600 shares; immaterial to ING.",
+  "why": "AI: Routine buyback tranche at ING's Polish unit, only 13,600 shares; immaterial to ING."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "ENO",
+  "headline": "AlphaValue/Baader Europe Reiterates Sell Rating on Elecnor, S.A.",
+  "url": "https://de.marketscreener.com/kurs/aktie/ELECNOR-S-A-4011267/news/Elecnor-S-A-AlphaValue-Baader-Europe-bekraftigt-seine-Verkaufsbewertung-54999536/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Reiterated sell rating is negative and old news, and the ticker may be mismatched.",
+  "why": "AI: Reiterated sell rating is negative and old news, and the ticker may be mismatched."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "CAST",
+  "headline": "Capricorn Discloses New Short Position in Castellum AB",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_cf6dba38-6a22-48c1-8c99-701545cbbed2",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "A new short position is bearish, and the ticker may be mismatched.",
+  "why": "AI: A new short position is bearish, and the ticker may be mismatched."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "VCRE",
+  "headline": "Voleon Capital Discloses New Short Position in Vicore Pharma",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_438e5449-d22f-4d0b-a84a-0e8a2a82352c",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "A new short position is bearish news.",
+  "why": "AI: A new short position is bearish news."
+ },
+ {
+  "t": "2026-12-22T17:04:02+00:00",
+  "symbol": "BSP",
+  "headline": "Bending Spoons S.p.A. General Counsel Sells Shares",
+  "url": "https://news.futunn.com/hk/post/1008035270/bending-spoons-sp-a-insider-sold-shares-worth-913676-according",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The General Counsel sold about $914K of shares, which is not a positive catalyst.",
+  "why": "AI: The General Counsel sold about $914K of shares, which is not a positive catalyst."
  }
 ]

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T16:59:27+00:00",
+ "generated": "2026-12-22T17:04:13+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-22T16:59:27+00:00",
-  "last_run": "2026-12-22T16:59:25+00:00",
+  "last_success": "2026-12-22T17:04:12+00:00",
+  "last_run": "2026-12-22T17:04:00+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.395,
+  "spy_pct": 5.212,
   "day_pct": 0.0,
-  "spy_now": 726.615,
+  "spy_now": 725.32,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 852,
+ "skipped_total": 863,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -509,6 +509,10 @@
   },
   {
    "t": "2026-12-22T16:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-22T17:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -983,7 +987,11 @@
   },
   {
    "t": "2026-12-22T16:45:00Z",
-   "pct": 5.408
+   "pct": 5.397
+  },
+  {
+   "t": "2026-12-22T17:00:00Z",
+   "pct": 5.238
   }
  ],
  "positions": [],
@@ -1017,116 +1025,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "ASO",
-   "headline": "Academy Sports + Outdoors Hosts Holiday Giving Events for Local Communities",
-   "url": "https://www.prnewswire.com/news-releases/academy-sports--outdoors-brings-holiday-cheer-to-more-than-500-local-children-and-families-gifting-more-than-130-000--302973232.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Charity events are not a price catalyst.",
-   "why": "AI: Charity events are not a price catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "FCFS",
-   "headline": "UK Regulator Says FirstCash-Ramsdens Merger May Lessen Competition",
-   "url": "https://www.marketscreener.com/news/uk-regulator-says-firstcash-ramsdens-merger-may-lessen-competition-ce7850d3de8df221",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "The UK regulator's competition concern is negative for the merger.",
-   "why": "AI: The UK regulator's competition concern is negative for the merger."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "MS",
-   "headline": "Morgan Stanley Adjusts Price Target on Marriott Vacations Worldwide",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marriott-vacations-worldwide-to-86-from-65-maintains-under-ce7850d3d08df425",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Morgan Stanley is only the broker here; the story is not about MS itself.",
-   "why": "AI: Morgan Stanley is only the broker here; the story is not about MS itself."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "ALB",
-   "headline": "JPMorgan Adjusts Albemarle Price Target to $83 From $140",
-   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-albemarle-price-target-to-83-from-140-ce7850d3d18ef425",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "JPMorgan made a large target cut, which is negative.",
-   "why": "AI: JPMorgan made a large target cut, which is negative."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "MS",
-   "headline": "Morgan Stanley Adjusts Price Target on Lennar",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lennar-to-45-from-58-ce7850d3d181f12c",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Morgan Stanley is only the broker here; the story is not about MS itself.",
-   "why": "AI: Morgan Stanley is only the broker here; the story is not about MS itself."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "APLD",
-   "headline": "Applied Digital Corporation Schedules Fiscal Second Quarter 2027 Earnings Conference Call",
-   "url": "https://www.morningstar.com/news/globe-newswire/9900345/applied-digital-sets-fiscal-second-quarter-2027-conference-call-for-thursday-january-7-2027-at-500-pm-eastern-time",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "This only schedules the earnings call.",
-   "why": "AI: This only schedules the earnings call."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "TENB",
-   "headline": "Tenable Holdings, Inc. Announces Findings from Evaluation of Anthropic's Claude Opus 5.6",
-   "url": "https://ittech-pulse.com/news/tenable-demonstrates-the-power-of-anthropics-claude-opus-5-6-to-prioritize-critical-cyber-attack-paths/",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Research findings on an AI model are not a financial event.",
-   "why": "AI: Research findings on an AI model are not a financial event."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "COIN",
-   "headline": "Coinbase Joins Post-Quantum Institutional Alliance",
-   "url": "https://coinlaw.io/bitmine-post-quantum-ethereum-alliance/",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Joining an industry alliance is immaterial.",
-   "why": "AI: Joining an industry alliance is immaterial."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "GDDY",
-   "headline": "GoDaddy Named Co-Winner for Best Reimagined Onboarding Experience",
-   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/computer-software-list/",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Minor industry award; not price-moving.",
-   "why": "AI: Minor industry award; not price-moving."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "OLLI",
-   "headline": "Ollie's Bargain Outlet Raises Over $1.3 Million for Marine Toys for Tots",
-   "url": "https://www.prnewswire.com/news-releases/ollies-raises-over-1-3-million-for-marine-toys-for-tots-302973060.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Charity campaign, no financial impact.",
-   "why": "AI: Charity campaign, no financial impact."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "INCY",
-   "headline": "Incyte to Present at Upcoming Investor Conference",
-   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Routine conference attendance.",
-   "why": "AI: Routine conference attendance."
-  },
   {
    "t": "2026-12-22T14:38:06+00:00",
    "symbol": "TFII",
@@ -1816,6 +1714,116 @@
    "confidence": 5,
    "ai_view": "This is a routine voting-rights threshold notice and carries no fundamental news.",
    "why": "AI: This is a routine voting-rights threshold notice and carries no fundamental news."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "RIG",
+   "headline": "Citigroup Maintains Neutral Rating and Raises Price Target for Transocean Ltd.",
+   "url": "https://www.moomoo.com/ja/news/post/1008296043/citi-maintains-transocean-rigus-with-hold-rating-raises-target-price",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Citigroup raised the target to $5.75 but kept a neutral rating; this is a minor, non-upgrade action.",
+   "why": "AI: Citigroup raised the target to $5.75 but kept a neutral rating; this is a minor, non-upgrade action."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "APTV",
+   "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Commercial Linux Support",
+   "url": "https://www.businesswire.com/newsroom/industry/automotive",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Incremental expansion of an existing NVIDIA software collaboration; not material enough to move the stock.",
+   "why": "AI: Incremental expansion of an existing NVIDIA software collaboration; not material enough to move the stock."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "APTV",
+   "headline": "Indie Semiconductor to Showcase Aptiv's Gen 8 Radar Family at CES 2027",
+   "url": "https://www.marketscreener.com/news/indie-semiconductor-to-showcase-aptiv-s-gen-8-radar-family-at-ces-2027-ce7850d3d080f72d",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "A CES demo by a supplier is minor, non-financial news.",
+   "why": "AI: A CES demo by a supplier is minor, non-financial news."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "BSAC",
+   "headline": "Banco Santander-Chile Proposes Reduced Layoffs and Increased Severance Pay",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_438e5449-d22f-4d0b-a84a-0e8a2a82352c",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Layoff/severance proposal is not a material price catalyst.",
+   "why": "AI: Layoff/severance proposal is not a material price catalyst."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "CE",
+   "headline": "Credito Emiliano S.p.A. Agrees to Acquire 97% Stake in BdM Banca",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/credito-emiliano-kauft-97-beteiligung-an-bdm-banca-ce7959dad988f326",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Story is about Credito Emiliano, but the CE ticker shown appears mismatched (likely Celanese); the acquirer also rarely gains.",
+   "why": "AI: Story is about Credito Emiliano, but the CE ticker shown appears mismatched (likely Celanese); the acquirer also rarely gains."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "ALV",
+   "headline": "Autoliv Price Target Reduced by Analyst",
+   "url": "https://www.moomoo.com/hant/news/post/1008314471",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The analyst cut the price target from $135 to $130, which is negative.",
+   "why": "AI: The analyst cut the price target from $135 to $130, which is negative."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "ING",
+   "headline": "ING Bank \u015al\u0105ski S.A. Completes 8th Tranche of Share Buy-Back Program",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-292026-informacje-dotyczace-odkupu-viii-transzy-akcji-wlasnych",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine buyback tranche at ING's Polish unit, only 13,600 shares; immaterial to ING.",
+   "why": "AI: Routine buyback tranche at ING's Polish unit, only 13,600 shares; immaterial to ING."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "ENO",
+   "headline": "AlphaValue/Baader Europe Reiterates Sell Rating on Elecnor, S.A.",
+   "url": "https://de.marketscreener.com/kurs/aktie/ELECNOR-S-A-4011267/news/Elecnor-S-A-AlphaValue-Baader-Europe-bekraftigt-seine-Verkaufsbewertung-54999536/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Reiterated sell rating is negative and old news, and the ticker may be mismatched.",
+   "why": "AI: Reiterated sell rating is negative and old news, and the ticker may be mismatched."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "CAST",
+   "headline": "Capricorn Discloses New Short Position in Castellum AB",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_cf6dba38-6a22-48c1-8c99-701545cbbed2",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "A new short position is bearish, and the ticker may be mismatched.",
+   "why": "AI: A new short position is bearish, and the ticker may be mismatched."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "VCRE",
+   "headline": "Voleon Capital Discloses New Short Position in Vicore Pharma",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_438e5449-d22f-4d0b-a84a-0e8a2a82352c",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "A new short position is bearish news.",
+   "why": "AI: A new short position is bearish news."
+  },
+  {
+   "t": "2026-12-22T17:04:02+00:00",
+   "symbol": "BSP",
+   "headline": "Bending Spoons S.p.A. General Counsel Sells Shares",
+   "url": "https://news.futunn.com/hk/post/1008035270/bending-spoons-sp-a-insider-sold-shares-worth-913676-according",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The General Counsel sold about $914K of shares, which is not a positive catalyst.",
+   "why": "AI: The General Counsel sold about $914K of shares, which is not a positive catalyst."
   }
  ],
  "trust": {
@@ -1827,7 +1835,7 @@
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
-  "2026-12-22": 0.3796
+  "2026-12-22": 0.4086
  },
  "events": [
   {
