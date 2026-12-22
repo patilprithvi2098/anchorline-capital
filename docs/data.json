@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T17:31:56+00:00",
+ "generated": "2026-12-22T17:36:33+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-22T17:31:55+00:00",
-  "last_run": "2026-12-22T17:31:54+00:00",
+  "last_success": "2026-12-22T17:36:33+00:00",
+  "last_run": "2026-12-22T17:36:29+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.145,
+  "spy_pct": 5.15,
   "day_pct": 0.0,
-  "spy_now": 724.88,
+  "spy_now": 724.96,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 863,
+ "skipped_total": 865,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -1007,7 +1007,7 @@
   },
   {
    "t": "2026-12-22T17:30:00Z",
-   "pct": 5.1
+   "pct": 5.144
   }
  ],
  "positions": [],
@@ -1041,26 +1041,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "TFII",
-   "headline": "TFI International Recognized in 2026 Decisiv Service Excellence Awards",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425967/0/en/decisiv-recognizes-dealers-and-fleets-for-2026-service-excellence.html",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Minor service award.",
-   "why": "AI: Minor service award."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "DAL",
-   "headline": "Delta Air Lines Announces Webcast of December Quarter and Full Year 2026 Financial Results",
-   "url": "https://finviz.com/news/435919/delta-air-lines-announces-webcast-of-december-quarter-and-full-year-2026-financial-results",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Webcast scheduling only.",
-   "why": "AI: Webcast scheduling only."
-  },
   {
    "t": "2026-12-22T14:38:06+00:00",
    "symbol": "VIRT",
@@ -1840,6 +1820,26 @@
    "confidence": 5,
    "ai_view": "The General Counsel sold about $914K of shares, which is not a positive catalyst.",
    "why": "AI: The General Counsel sold about $914K of shares, which is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-22T17:36:30+00:00",
+   "symbol": "BORR",
+   "headline": "Morgan Stanley Adjusts Investment Rating for Borr Drilling",
+   "url": "https://www.moomoo.com/ja/news/post/1008200259",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "The story says Morgan Stanley adjusted its rating but gives no direction or target. It could be a downgrade, and the stock is slightly down today, so there is no clear upside catalyst.",
+   "why": "AI: The story says Morgan Stanley adjusted its rating but gives no direction or target. It could be a downgrade, and the stock is slightly down today, so there is no clear upside catalyst."
+  },
+  {
+   "t": "2026-12-22T17:36:30+00:00",
+   "symbol": "DOLE",
+   "headline": "Dole plc to Participate in the Stephens Annual Investment Conference",
+   "url": "https://ceo.ca/newsroom?id=6a6ab64232d7",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price.",
+   "why": "AI: Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price."
   }
  ],
  "trust": {
@@ -1851,7 +1851,7 @@
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
-  "2026-12-22": 0.4086
+  "2026-12-22": 0.4181
  },
  "events": [
   {

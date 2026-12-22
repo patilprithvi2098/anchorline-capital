@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "T",
-  "headline": "Goldman Sachs Adjusts Price Target on AT&T to $30",
-  "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-at-t-to-30-from-27-ce7850d2d889f425",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Price target raise with no rating change.",
-  "why": "AI: Price target raise with no rating change."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "ENB",
-  "headline": "Enbridge and Other Pipeline Operators Petition FERC for Long-Term Contracting Rule Changes",
-  "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Industry-wide petition to FERC with no decision yet.",
-  "why": "AI: Industry-wide petition to FERC with no decision yet."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
   "symbol": "ICE",
   "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
   "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/intercontinental-exchange-completes-acquisition-of-marketaxess-creating-a-premier-fixed-income-marketplace-20261217751978r1",
@@ -3998,5 +3978,25 @@
   "confidence": 5,
   "ai_view": "The General Counsel sold about $914K of shares, which is not a positive catalyst.",
   "why": "AI: The General Counsel sold about $914K of shares, which is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-22T17:36:30+00:00",
+  "symbol": "BORR",
+  "headline": "Morgan Stanley Adjusts Investment Rating for Borr Drilling",
+  "url": "https://www.moomoo.com/ja/news/post/1008200259",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "The story says Morgan Stanley adjusted its rating but gives no direction or target. It could be a downgrade, and the stock is slightly down today, so there is no clear upside catalyst.",
+  "why": "AI: The story says Morgan Stanley adjusted its rating but gives no direction or target. It could be a downgrade, and the stock is slightly down today, so there is no clear upside catalyst."
+ },
+ {
+  "t": "2026-12-22T17:36:30+00:00",
+  "symbol": "DOLE",
+  "headline": "Dole plc to Participate in the Stephens Annual Investment Conference",
+  "url": "https://ceo.ca/newsroom?id=6a6ab64232d7",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price.",
+  "why": "AI: Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price."
  }
 ]
