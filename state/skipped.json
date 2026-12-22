@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "MBGL",
-  "headline": "Mobility Global Releases 2027 Automotive Outlook Report",
-  "url": "https://www.prnewswire.com/news-releases/mobility-global-2027-automotive-outlook-ten-trends-reshaping-the-industry-302971785.html",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "An outlook report is not a company-level catalyst.",
-  "why": "AI: An outlook report is not a company-level catalyst."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "ADBE",
-  "headline": "Wells Fargo Adjusts Adobe Price Target",
-  "url": "https://www.moomoo.com/hans/news/flash/1008037335/adobe-inc-wells-fargo-cuts-target-price-to-180-from",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Target of $180 is below the $201.81 price; bearish.",
-  "why": "AI: Target of $180 is below the $201.81 price; bearish."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
   "symbol": "COF",
   "headline": "BMO Capital Adjusts Price Target on Capital One Financial to $196 From $225",
   "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-capital-one-financial-to-196-from-225-ce7850d2d888f722",
@@ -3998,5 +3978,25 @@
   "confidence": 5,
   "ai_view": "Downgrade is bad news.",
   "why": "AI: Downgrade is bad news."
+ },
+ {
+  "t": "2026-12-22T15:02:16+00:00",
+  "symbol": "ACN",
+  "headline": "DA Davidson Adjusts Accenture Price Target",
+  "url": "https://www.marketscreener.com/news/da-davidson-adjusts-accenture-price-target-to-265-from-252-maintains-buy-rating-ce7850d3d081f222",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "DA Davidson raised its Accenture target from $252 to $265 but kept the existing Buy rating. A modest target bump with no rating change is a minor catalyst, and the stock is already up 0.9%.",
+  "why": "AI: DA Davidson raised its Accenture target from $252 to $265 but kept the existing Buy rating. A modest target bump with no rating change is a minor catalyst, and the stock is already up 0.9%."
+ },
+ {
+  "t": "2026-12-22T15:02:16+00:00",
+  "symbol": "SHEL",
+  "headline": "Shell Reports Daily Share Repurchases",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3425809/0/en/transaction-in-own-shares.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "This is a routine daily disclosure under Shell's existing, already-known buyback program, not a new or enlarged buyback. There is no new catalyst to lift the price.",
+  "why": "AI: This is a routine daily disclosure under Shell's existing, already-known buyback program, not a new or enlarged buyback. There is no new catalyst to lift the price."
  }
 ]

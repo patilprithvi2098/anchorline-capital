@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T14:57:41+00:00",
+ "generated": "2026-12-22T15:02:20+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-22T14:57:41+00:00",
-  "last_run": "2026-12-22T14:57:39+00:00",
+  "last_success": "2026-12-22T15:02:19+00:00",
+  "last_run": "2026-12-22T15:02:14+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.491,
+  "spy_pct": 5.397,
   "day_pct": 0.0,
-  "spy_now": 727.38,
+  "spy_now": 726.66,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 812,
+ "skipped_total": 814,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -477,6 +477,10 @@
   },
   {
    "t": "2026-12-22T14:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-22T15:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -919,7 +923,11 @@
   },
   {
    "t": "2026-12-22T14:45:00Z",
-   "pct": 5.502
+   "pct": 5.476
+  },
+  {
+   "t": "2026-12-22T15:00:00Z",
+   "pct": 5.386
   }
  ],
  "positions": [],
@@ -953,26 +961,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "MATR",
-   "headline": "RBC Names Mattr Corp. as a Top 2027 Investment Idea",
-   "url": "https://news.futunn.com/hk/post/1007954947/global-equities-roundup-market-talk",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Top-idea list mention is soft opinion, not a company event.",
-   "why": "AI: Top-idea list mention is soft opinion, not a company event."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "SRFM",
-   "headline": "Surf Air Mobility Announces SurfOS Enterprise Agreement with Flexjet",
-   "url": "https://www.fidelity.com/news/article/default/202612220615BIZWIRE_USPR_____20261222_BW049810",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Contract up to $51M is meaningful but stock already up 25% today, likely priced in.",
-   "why": "AI: Contract up to $51M is meaningful but stock already up 25% today, likely priced in."
-  },
   {
    "t": "2026-12-22T14:38:06+00:00",
    "symbol": "SER",
@@ -1752,6 +1740,26 @@
    "confidence": 5,
    "ai_view": "Downgrade is bad news.",
    "why": "AI: Downgrade is bad news."
+  },
+  {
+   "t": "2026-12-22T15:02:16+00:00",
+   "symbol": "ACN",
+   "headline": "DA Davidson Adjusts Accenture Price Target",
+   "url": "https://www.marketscreener.com/news/da-davidson-adjusts-accenture-price-target-to-265-from-252-maintains-buy-rating-ce7850d3d081f222",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "DA Davidson raised its Accenture target from $252 to $265 but kept the existing Buy rating. A modest target bump with no rating change is a minor catalyst, and the stock is already up 0.9%.",
+   "why": "AI: DA Davidson raised its Accenture target from $252 to $265 but kept the existing Buy rating. A modest target bump with no rating change is a minor catalyst, and the stock is already up 0.9%."
+  },
+  {
+   "t": "2026-12-22T15:02:16+00:00",
+   "symbol": "SHEL",
+   "headline": "Shell Reports Daily Share Repurchases",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425809/0/en/transaction-in-own-shares.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "This is a routine daily disclosure under Shell's existing, already-known buyback program, not a new or enlarged buyback. There is no new catalyst to lift the price.",
+   "why": "AI: This is a routine daily disclosure under Shell's existing, already-known buyback program, not a new or enlarged buyback. There is no new catalyst to lift the price."
   }
  ],
  "trust": {
@@ -1763,7 +1771,7 @@
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
-  "2026-12-22": 0.2575
+  "2026-12-22": 0.2673
  },
  "events": [
   {
