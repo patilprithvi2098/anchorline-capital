@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T16:31:20+00:00",
+ "generated": "2026-12-22T16:36:07+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-22T16:31:20+00:00",
-  "last_run": "2026-12-22T16:31:00+00:00",
+  "last_success": "2026-12-22T16:36:07+00:00",
+  "last_run": "2026-12-22T16:35:53+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.334,
+  "spy_pct": 5.36,
   "day_pct": 0.0,
-  "spy_now": 726.155,
+  "spy_now": 726.38,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 843,
+ "skipped_total": 852,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -975,7 +975,7 @@
   },
   {
    "t": "2026-12-22T16:30:00Z",
-   "pct": 5.334
+   "pct": 5.36
   }
  ],
  "positions": [],
@@ -1009,96 +1009,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "THOR",
-   "headline": "Tungsten Eagle Development Corp. Completes Phase 1 Diamond Drilling Program at Liberty Ridge",
-   "url": "https://www.thenewswire.com/press-releases/1k6WF56WM-tungsten-eagle-completes-phase-1-drill-program-at-its-liberty-ridge-tungsten-project-nevada.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Drilling completion without assay results is not a catalyst.",
-   "why": "AI: Drilling completion without assay results is not a catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "NTWO",
-   "headline": "Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "SPAC S-4 effectiveness is procedural; SPAC trades near trust value.",
-   "why": "AI: SPAC S-4 effectiveness is procedural; SPAC trades near trust value."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "FLOW",
-   "headline": "Flow Capital Announces Its First SR&ED Lending Facility with JUDI.AI",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425861/0/en/flow-capital-announces-its-first-sr-ed-lending-facility-with-judi-ai.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Small first facility, likely immaterial; ticker mapping doubtful.",
-   "why": "AI: Small first facility, likely immaterial; ticker mapping doubtful."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "KEYS",
-   "headline": "Keysight Technologies Insider Sold Shares Worth $333,000",
-   "url": "https://www.marketscreener.com/news/keysight-technologies-insider-sold-shares-worth-333-000-according-to-a-recent-sec-filing-ce7850d3d189f525",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Small insider sale, not a positive catalyst.",
-   "why": "AI: Small insider sale, not a positive catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "NTCT",
-   "headline": "NetScout Highlights Role of Network Intelligence in Post-Quantum Cryptography Transition",
-   "url": "https://www.barchart.com/press-releases/9393881/netscout-brings-network-intelligence-to-the-post-quantum-cryptography-transition",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "This is promotional product commentary, not a company event.",
-   "why": "AI: This is promotional product commentary, not a company event."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "A",
-   "headline": "Agilent Technologies Insider Sold Shares Worth $483,812",
-   "url": "https://www.marketscreener.com/news/agilent-technologies-insider-sold-shares-worth-483-812-according-to-a-recent-sec-filing-ce7850d3d08cf624",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Insider sale is not a positive catalyst.",
-   "why": "AI: Insider sale is not a positive catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "LUNR",
-   "headline": "BofA Securities Adjusts Intuitive Machines Price Target to $11 from $13",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-intuitive-machines-pt-to-11-from-13-maintains-underperform-rating-ce7850d3d08df621",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "BofA cut its target and kept an Underperform rating, which is negative.",
-   "why": "AI: BofA cut its target and kept an Underperform rating, which is negative."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "LEN",
-   "headline": "Morgan Stanley Adjusts Price Target on Lennar Corporation",
-   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lennar-to-45-from-58-maintains-underweight-rating-ce7850d3d08af526",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "Morgan Stanley cut its target to $45 with an Underweight rating, which is negative.",
-   "why": "AI: Morgan Stanley cut its target to $45 with an Underweight rating, which is negative."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "PIPR",
-   "headline": "Piper Sandler Adjusts Price Target on Tesla",
-   "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-tesla-to-490-from-475-ce7850d3d18afe2d",
-   "source": "fiscal.ai",
-   "confidence": 10,
-   "ai_view": "The story is about Tesla, not Piper Sandler.",
-   "why": "AI: The story is about Tesla, not Piper Sandler."
-  },
   {
    "t": "2026-12-22T14:38:06+00:00",
    "symbol": "ASO",
@@ -1808,6 +1718,96 @@
    "confidence": 10,
    "ai_view": "A routine advisory role is not material to the bank. The ticker also looks mismatched.",
    "why": "AI: A routine advisory role is not material to the bank. The ticker also looks mismatched."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "PDX",
+   "headline": "B\u00f6rjesson comments on million-share purchase in Paradox Interactive",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fnvidias-vd-i-julbrevet-ska-jobba-hart-for-att-atervinna-fortroendet-2026-12-22",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The story is about Paradox Interactive, which is Swedish-listed, so the US ticker PDX is likely a mismatch. It is also only a comment on a past share purchase.",
+   "why": "AI: The story is about Paradox Interactive, which is Swedish-listed, so the US ticker PDX is likely a mismatch. It is also only a comment on a past share purchase."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "OTLY",
+   "headline": "Verlinvest Extends Tender Offer for Oatly Group AB",
+   "url": "https://www.prnewswire.com/news-releases/verlinvest-extends-expiration-of-technical-tender-offer-to-obtain-remaining-regulatory-approvals-302973620.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Only the deadline of an already-known tender offer was extended, so there is no new upside.",
+   "why": "AI: Only the deadline of an already-known tender offer was extended, so there is no new upside."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "OTLY",
+   "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The stock is pinned to the pending tender offer price, and the China unit sale is a minor item with no stated terms.",
+   "why": "AI: The stock is pinned to the pending tender offer price, and the China unit sale is a minor item with no stated terms."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "CMP",
+   "headline": "Comp S.A. Increases 2027 EBITDA Target Following Major Subsidiary Contract Wins",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-422026-skorzystanie-przez-zamawiajacego-z-prawa-opcji-w-dwoch-umowach",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The guidance raise belongs to Warsaw-listed Comp S.A. The US ticker CMP is likely Compass Minerals, so this is a ticker mismatch.",
+   "why": "AI: The guidance raise belongs to Warsaw-listed Comp S.A. The US ticker CMP is likely Compass Minerals, so this is a ticker mismatch."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "SCHP",
+   "headline": "S\u00e9ch\u00e9 Environnement Abandons Acquisition of Groupe Flamme",
+   "url": "https://www.marketscreener.com/news/seche-environnement-abandons-deal-for-a-r-f-flamme-environnement-flamme-assainissement-ce7850d3dc8ef02c",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "SCHP is a Treasury inflation ETF and has nothing to do with S\u00e9ch\u00e9 Environnement's abandoned deal.",
+   "why": "AI: SCHP is a Treasury inflation ETF and has nothing to do with S\u00e9ch\u00e9 Environnement's abandoned deal."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "ABG",
+   "headline": "ABG Sundal Collier Acts as Advisor for SinterCast Acquisition of AMV Soluciones",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Faq-groups-finanschef-saljer-aktier-2026-12-22",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The ABG shown is likely Asbury Automotive, not ABG Sundal Collier. A small advisory mandate would not move the price anyway.",
+   "why": "AI: The ABG shown is likely Asbury Automotive, not ABG Sundal Collier. A small advisory mandate would not move the price anyway."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "MUX",
+   "headline": "Mutares SE & Co. KGaA Confirms Exercise of Call Option on Senior Secured Bonds",
+   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "MUX is likely McEwen Mining, not Mutares, so the ticker is a mismatch. A bond call is also not a price catalyst.",
+   "why": "AI: MUX is likely McEwen Mining, not Mutares, so the ticker is a mismatch. A bond call is also not a price catalyst."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "CMP",
+   "headline": "Comp S.A. Discloses Insider Share Transactions",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-452026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-pelniaca-obowiazki",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "CMP at $20 is likely Compass Minerals, not Polish Comp S.A., and this is only a routine buyback disclosure.",
+   "why": "AI: CMP at $20 is likely Compass Minerals, not Polish Comp S.A., and this is only a routine buyback disclosure."
+  },
+  {
+   "t": "2026-12-22T16:35:56+00:00",
+   "symbol": "EVO",
+   "headline": "Evotec SE Receives Notification of Major Holdings from The Goldman Sachs Group, Inc.",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036849142",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "This is a routine voting-rights threshold notice and carries no fundamental news.",
+   "why": "AI: This is a routine voting-rights threshold notice and carries no fundamental news."
   }
  ],
  "trust": {
@@ -1819,7 +1819,7 @@
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
-  "2026-12-22": 0.3496
+  "2026-12-22": 0.3796
  },
  "events": [
   {

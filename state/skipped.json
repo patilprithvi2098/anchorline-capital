@@ -1,95 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "BAC",
-  "headline": "US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats",
-  "url": "https://www.moomoo.com/news/post/1008030842/market-chatter-us-banks-suspect-china-other-state-actors-behind",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Industry-wide cyber concern, negative/vague.",
-  "why": "AI: Industry-wide cyber concern, negative/vague."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "UNH",
-  "headline": "Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson",
-  "url": "https://wjno.iheart.com/content/2026-12-18-mangione-faces-sentencing-for-ceos-death/",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Criminal sentencing, no business impact.",
-  "why": "AI: Criminal sentencing, no business impact."
- },
- {
-  "t": "2026-12-18T14:35:02+00:00",
-  "symbol": "TMO",
-  "headline": "GENinCode Submits FDA De Novo Application for CARDIO inCode-Score with Thermo Fisher Collaboration",
-  "url": "https://www.investegate.co.uk/announcement/rns/genincode--geni/fda-de-novo-submission/9933541",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Small partner's FDA filing; immaterial to Thermo Fisher.",
-  "why": "AI: Small partner's FDA filing; immaterial to Thermo Fisher."
- },
- {
-  "t": "2026-12-18T15:04:33+00:00",
-  "symbol": "ACN",
-  "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
-  "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock.",
-  "why": "AI: Morgan Stanley trimmed its Accenture price target to $233 from $236 and kept an Equalweight rating. That is a minor negative adjustment, not a catalyst that should lift the stock."
- },
- {
-  "t": "2026-12-18T15:32:58+00:00",
-  "symbol": "DRTS",
-  "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
-  "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
-  "source": "fiscal.ai",
-  "confidence": 58,
-  "ai_view": "Alpha Tau treated the first patients in its U.S. ReFOCUS prostate study, which triggered a $20M milestone payment from Tolmar. That is material non-dilutive cash for a small-cap, and the stock is up only 0.6% so far.",
-  "why": "Limit: confidence 58 below 62 needed for this source"
- },
- {
-  "t": "2026-12-18T15:32:58+00:00",
-  "symbol": "E",
-  "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
-  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "A target price raise by Mediobanca with no specifics is a minor event for a large-cap oil major. It is unlikely to drive outperformance over a few hours.",
-  "why": "AI: A target price raise by Mediobanca with no specifics is a minor event for a large-cap oil major. It is unlikely to drive outperformance over a few hours."
- },
- {
-  "t": "2026-12-18T15:32:58+00:00",
-  "symbol": "EQNR",
-  "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
-  "url": "https://www.moomoo.com/ja/news/post/1008014112",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "An LNG supply of about 300k tonnes a year is small relative to Equinor's size. The stock is already up 2.4% today, likely on the energy sector.",
-  "why": "AI: An LNG supply of about 300k tonnes a year is small relative to Equinor's size. The stock is already up 2.4% today, likely on the energy sector."
- },
- {
-  "t": "2026-12-18T15:32:58+00:00",
-  "symbol": "GLE",
-  "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Increases Stake in Rotork P.L.C.",
-  "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price.",
-  "why": "AI: This is a routine voting-rights disclosure about a holding in Rotork. It is immaterial to SocGen's price."
- },
- {
-  "t": "2026-12-18T15:37:38+00:00",
-  "symbol": "RACE",
-  "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
-  "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "The story is HSBC analyst commentary that the F80 ramp-up will drive Ferrari's FY27 profit. It is not a rating upgrade or a new company event, and the F80 ramp is already known, so it is unlikely to push the stock past the S&P 500 today.",
-  "why": "AI: The story is HSBC analyst commentary that the F80 ramp-up will drive Ferrari's FY27 profit. It is not a rating upgrade or a new company event, and the F80 ramp is already known, so it is unlikely to push the stock past the S&P 500 today."
- },
- {
   "t": "2026-12-18T16:05:20+00:00",
   "symbol": "MRK",
   "headline": "Keytruda Combination Approved in Japan for Muscle-Invasive Bladder Cancer",
@@ -3998,5 +3908,95 @@
   "confidence": 10,
   "ai_view": "A routine advisory role is not material to the bank. The ticker also looks mismatched.",
   "why": "AI: A routine advisory role is not material to the bank. The ticker also looks mismatched."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "PDX",
+  "headline": "B\u00f6rjesson comments on million-share purchase in Paradox Interactive",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fnvidias-vd-i-julbrevet-ska-jobba-hart-for-att-atervinna-fortroendet-2026-12-22",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The story is about Paradox Interactive, which is Swedish-listed, so the US ticker PDX is likely a mismatch. It is also only a comment on a past share purchase.",
+  "why": "AI: The story is about Paradox Interactive, which is Swedish-listed, so the US ticker PDX is likely a mismatch. It is also only a comment on a past share purchase."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "OTLY",
+  "headline": "Verlinvest Extends Tender Offer for Oatly Group AB",
+  "url": "https://www.prnewswire.com/news-releases/verlinvest-extends-expiration-of-technical-tender-offer-to-obtain-remaining-regulatory-approvals-302973620.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Only the deadline of an already-known tender offer was extended, so there is no new upside.",
+  "why": "AI: Only the deadline of an already-known tender offer was extended, so there is no new upside."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "OTLY",
+  "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The stock is pinned to the pending tender offer price, and the China unit sale is a minor item with no stated terms.",
+  "why": "AI: The stock is pinned to the pending tender offer price, and the China unit sale is a minor item with no stated terms."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "CMP",
+  "headline": "Comp S.A. Increases 2027 EBITDA Target Following Major Subsidiary Contract Wins",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-422026-skorzystanie-przez-zamawiajacego-z-prawa-opcji-w-dwoch-umowach",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The guidance raise belongs to Warsaw-listed Comp S.A. The US ticker CMP is likely Compass Minerals, so this is a ticker mismatch.",
+  "why": "AI: The guidance raise belongs to Warsaw-listed Comp S.A. The US ticker CMP is likely Compass Minerals, so this is a ticker mismatch."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "SCHP",
+  "headline": "S\u00e9ch\u00e9 Environnement Abandons Acquisition of Groupe Flamme",
+  "url": "https://www.marketscreener.com/news/seche-environnement-abandons-deal-for-a-r-f-flamme-environnement-flamme-assainissement-ce7850d3dc8ef02c",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "SCHP is a Treasury inflation ETF and has nothing to do with S\u00e9ch\u00e9 Environnement's abandoned deal.",
+  "why": "AI: SCHP is a Treasury inflation ETF and has nothing to do with S\u00e9ch\u00e9 Environnement's abandoned deal."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "ABG",
+  "headline": "ABG Sundal Collier Acts as Advisor for SinterCast Acquisition of AMV Soluciones",
+  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Faq-groups-finanschef-saljer-aktier-2026-12-22",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The ABG shown is likely Asbury Automotive, not ABG Sundal Collier. A small advisory mandate would not move the price anyway.",
+  "why": "AI: The ABG shown is likely Asbury Automotive, not ABG Sundal Collier. A small advisory mandate would not move the price anyway."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "MUX",
+  "headline": "Mutares SE & Co. KGaA Confirms Exercise of Call Option on Senior Secured Bonds",
+  "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "MUX is likely McEwen Mining, not Mutares, so the ticker is a mismatch. A bond call is also not a price catalyst.",
+  "why": "AI: MUX is likely McEwen Mining, not Mutares, so the ticker is a mismatch. A bond call is also not a price catalyst."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "CMP",
+  "headline": "Comp S.A. Discloses Insider Share Transactions",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-452026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-pelniaca-obowiazki",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "CMP at $20 is likely Compass Minerals, not Polish Comp S.A., and this is only a routine buyback disclosure.",
+  "why": "AI: CMP at $20 is likely Compass Minerals, not Polish Comp S.A., and this is only a routine buyback disclosure."
+ },
+ {
+  "t": "2026-12-22T16:35:56+00:00",
+  "symbol": "EVO",
+  "headline": "Evotec SE Receives Notification of Major Holdings from The Goldman Sachs Group, Inc.",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036849142",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "This is a routine voting-rights threshold notice and carries no fundamental news.",
+  "why": "AI: This is a routine voting-rights threshold notice and carries no fundamental news."
  }
 ]
