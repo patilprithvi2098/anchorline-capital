@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T15:58:12+00:00",
+ "generated": "2026-12-22T16:02:59+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-22T15:58:12+00:00",
-  "last_run": "2026-12-22T15:58:09+00:00",
+  "last_success": "2026-12-22T16:02:58+00:00",
+  "last_run": "2026-12-22T16:02:45+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.525,
+  "spy_pct": 5.499,
   "day_pct": 0.0,
-  "spy_now": 727.51,
+  "spy_now": 727.24,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 823,
+ "skipped_total": 839,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -493,6 +493,10 @@
   },
   {
    "t": "2026-12-22T15:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-22T16:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -951,7 +955,11 @@
   },
   {
    "t": "2026-12-22T15:45:00Z",
-   "pct": 5.525
+   "pct": 5.467
+  },
+  {
+   "t": "2026-12-22T16:00:00Z",
+   "pct": 5.523
   }
  ],
  "positions": [],
@@ -985,166 +993,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "INFQ",
-   "headline": "Infleqtion to Acquire Rydberg Technologies",
-   "url": "https://www.marketscreener.com/news/infleqtion-to-acquire-rydberg-technologies-ce7850d3d08af324",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Buying a small company is not a clear upside driver for the acquirer.",
-   "why": "AI: Buying a small company is not a clear upside driver for the acquirer."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "FUL",
-   "headline": "H.B. Fuller Completes Acquisition of Advanced Medical Solutions",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612220830PRIMZONEFULLFEED9900534",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Closing an already-announced deal is old news.",
-   "why": "AI: Closing an already-announced deal is old news."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "IGM",
-   "headline": "IGM Financial Inc. Receives Regulatory Approval to Renew Normal Course Issuer Bid",
-   "url": "https://www.newswire.ca/news-releases/igm-financial-inc-normal-course-issuer-bid-approved-871562468.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "This is a routine renewal of an existing buyback program.",
-   "why": "AI: This is a routine renewal of an existing buyback program."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "AMD",
-   "headline": "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-advanced-micro-devices-to-620-from-610-ce7850d3d18bf12d",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Small price target bump amid sector selloff; not a catalyst.",
-   "why": "AI: Small price target bump amid sector selloff; not a catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "TSLA",
-   "headline": "Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490",
-   "url": "https://www.moomoo.com/news/post/1008296036/piper-sandler-maintains-tesla-tslaus-with-buy-rating-raises-target",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Maintained rating with modest target raise; not a catalyst.",
-   "why": "AI: Maintained rating with modest target raise; not a catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "NAGE",
-   "headline": "HC Wainwright & Co. Maintains Buy Rating on Niagen Bioscience",
-   "url": "https://www.moomoo.com/hans/news/post/1008172771",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Maintained rating is not new information.",
-   "why": "AI: Maintained rating is not new information."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "RKLB",
-   "headline": "BofA Securities Adjusts Price Target on Rocket Lab to $100 From $110, Maintains Buy Rating",
-   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-rocket-lab-to-100-from-110-maintains-buy-rating-ce7850d3d08df427",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "BofA lowered its price target, which is negative news.",
-   "why": "AI: BofA lowered its price target, which is negative news."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "QBTS",
-   "headline": "D-Wave to Showcase Commercial Quantum Computing in Action at CES 2027",
-   "url": "https://www.businesswire.com/newsroom",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "This is only a trade show appearance with no material event.",
-   "why": "AI: This is only a trade show appearance with no material event."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "LEGN",
-   "headline": "Legend Biotech to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://www.morningstar.com/news/globe-newswire/9900301/legend-biotech-to-present-at-the-45th-annual-jp-morgan-healthcare-conference",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A conference presentation is not a catalyst.",
-   "why": "AI: A conference presentation is not a catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "RMD",
-   "headline": "Mizuho Adjusts Price Target on ResMed to $255 From $270",
-   "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-resmed-to-255-from-270-ce7850d3d181f026",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Mizuho lowered its target, which is negative.",
-   "why": "AI: Mizuho lowered its target, which is negative."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "TRU",
-   "headline": "Starling Announces Strategic Partnership with TransUnion for CTV Advertising",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425974/0/en/ctv-platform-starling-collaborates-with-transunion-to-pair-audience-data-with-what-people-watch.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Small partnership announced by private partner; immaterial.",
-   "why": "AI: Small partnership announced by private partner; immaterial."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "UAVS",
-   "headline": "Chardan Initiates Coverage of AgEagle Aerial Systems with Neutral Rating",
-   "url": "https://www.marketscreener.com/news/chardan-initiates-ageagle-aerial-systems-at-neutral-ce7850d3d988f721",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Neutral initiation is not a positive catalyst.",
-   "why": "AI: Neutral initiation is not a positive catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "AEG",
-   "headline": "Aegis Brands Inc. Commences Legal Action Against Former CEO Steven Pelton",
-   "url": "https://www.newswire.ca/news-releases/aegis-brands-announces-commencement-of-recovery-proceedings-in-connection-with-loan-857890861.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Lawsuit against former CEO over a loan; symbol likely mismatched and not a price driver.",
-   "why": "AI: Lawsuit against former CEO over a loan; symbol likely mismatched and not a price driver."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "ZONE",
-   "headline": "Zone Frontier Inc. Appoints New Members to Board of Directors",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425936/0/en/zone-frontier-strengthens-board-of-directors-as-it-accelerates-ai-data-center-buildout.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Board appointments are not a material catalyst.",
-   "why": "AI: Board appointments are not a material catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "CMTL",
-   "headline": "Comtech Telecommunications Corp. Appoints Richard Nyren as CFO",
-   "url": "https://www.marketscreener.com/news/comtech-telecommunications-names-richard-nyren-as-cfo-succeeding-longtime-finance-chief-bondi-ce7850d3dd8cf420",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "CFO appointment is not a material upside catalyst.",
-   "why": "AI: CFO appointment is not a material upside catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "FFR",
-   "headline": "FF EAI Robotics Ecosystem Inc. Announces Major Product Launches for CES 2027",
-   "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-to-attend-at-ces-2027-with-major-launches-including-education-brain-physical-ai-protoken-shared-cloud-and-robot-world-3-0--302972462.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "CES launch announcement is a vague preview.",
-   "why": "AI: CES launch announcement is a vague preview."
-  },
   {
    "t": "2026-12-22T14:38:06+00:00",
    "symbol": "CNO",
@@ -1784,6 +1632,166 @@
    "confidence": 20,
    "ai_view": "Lake Street downgraded Perion to Hold; bad news, not a buy catalyst.",
    "why": "AI: Lake Street downgraded Perion to Hold; bad news, not a buy catalyst."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "CMCSA",
+   "headline": "Brian L. Roberts to Focus on Comcast and NBCUniversal Following Versant Media Group Stake Sale",
+   "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "CEO personal stake sale and focus on already-known spin-off; no new price catalyst.",
+   "why": "AI: CEO personal stake sale and focus on already-known spin-off; no new price catalyst."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "MCO",
+   "headline": "Moody's Ratings Downgrades Landal to Caa1",
+   "url": "https://ratings.moodys.com/ratings-news",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Routine rating action on another company; no impact on Moody's itself.",
+   "why": "AI: Routine rating action on another company; no impact on Moody's itself."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "SPGI",
+   "headline": "S&P Global Ratings Affirms Northwestern Mutual's 'AA+' Financial Strength Rating",
+   "url": "https://www.prnewswire.com/news-releases/for-36th-consecutive-year-northwestern-mutual-earns-the-highest-available-financial-strength-ratings-from-all-four-major-agencies-302973012.html",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Routine rating affirmation of a third party; not material to S&P Global.",
+   "why": "AI: Routine rating affirmation of a third party; not material to S&P Global."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "WFC",
+   "headline": "Wells Fargo Names AMD and Broadcom as Top Picks for 2027",
+   "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Story is about Wells Fargo's stock picks for other companies, not news about WFC.",
+   "why": "AI: Story is about Wells Fargo's stock picks for other companies, not news about WFC."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "PEP",
+   "headline": "PepsiCo Launches 'Field to Future' Workforce Development Program",
+   "url": "https://www.accessnewswire.com/newsroom/en/food-and-beverage-products/agriculture-doesnt-just-have-an-aging-problem.-it-has-an-access-problem-1563489",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Workforce program is immaterial to earnings.",
+   "why": "AI: Workforce program is immaterial to earnings."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "CVS",
+   "headline": "CVS Pharmacy Opens 24-Hour Store in Beverly Hills",
+   "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-cvs-pharmacy-opens-24-hour-store-in-beverly-hills-golden-triangl-1563530",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "A single store opening is immaterial.",
+   "why": "AI: A single store opening is immaterial."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "LMT",
+   "headline": "Airpower Foundation Named Two-Star Sponsor for Lockheed Martin Armed Forces Bowl",
+   "url": "https://www.einpresswire.com/article/964288289/airpower-foundation-named-a-two-star-sponsor-for-lockheed-martin-armed-forces-bowl-christmas-week",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Bowl game sponsorship news is immaterial.",
+   "why": "AI: Bowl game sponsorship news is immaterial."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "CSX",
+   "headline": "CSX Unveils 200th Anniversary Locomotive",
+   "url": "https://www.trains.com/railroads/",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Commemorative locomotive is a PR item with no financial impact.",
+   "why": "AI: Commemorative locomotive is a PR item with no financial impact."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "DUK",
+   "headline": "Duke Energy and Foundation Provide Over $3.3 Million in South Carolina Philanthropic Support for 2026",
+   "url": "https://www.prnewswire.com/news-releases/duke-energy-gives-more-than-3-3-million-across-south-carolina-in-2026-to-fight-hunger-prepare-for-storms-and-strengthen-communities-302973701.html",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Philanthropic grants are immaterial.",
+   "why": "AI: Philanthropic grants are immaterial."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "TSLA",
+   "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
+   "url": "https://www.newswire.ca/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-806579704.html",
+   "source": "fiscal.ai",
+   "confidence": 45,
+   "ai_view": "Broker extending CFD hours is not Tesla company news.",
+   "why": "AI: Broker extending CFD hours is not Tesla company news."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "MRVL",
+   "headline": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Minor product certification; immaterial relative to the stock's 9% drop today.",
+   "why": "AI: Minor product certification; immaterial relative to the stock's 9% drop today."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "COST",
+   "headline": "Roth Capital Partners Maintains Sell Rating on Costco Wholesale",
+   "url": "https://www.cantechletter.com/2026/12/costco-is-a-bad-investment-right-now-analyst-says/",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Maintained Sell rating is negative, not a bullish catalyst.",
+   "why": "AI: Maintained Sell rating is negative, not a bullish catalyst."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "NVDA",
+   "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
+   "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Succession plan confirmation is not a positive earnings catalyst; stock is falling.",
+   "why": "AI: Succession plan confirmation is not a positive earnings catalyst; stock is falling."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "DAC",
+   "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares Worth Over $1.2 Million",
+   "url": "https://www.moomoo.com/news/post/1008271367/danaos-insider-sold-shares-worth-1275679-according-to-a-recent",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "CFO share sale is mildly negative, not a buy signal.",
+   "why": "AI: CFO share sale is mildly negative, not a buy signal."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "HUM",
+   "headline": "Humana Study Links Mail-Order Pharmacy to Improved Health Outcomes",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Internal study on mail-order pharmacy is not material.",
+   "why": "AI: Internal study on mail-order pharmacy is not material."
+  },
+  {
+   "t": "2026-12-22T16:02:48+00:00",
+   "symbol": "MU",
+   "headline": "Congress Passes Export Controls Modernization Act of 2026",
+   "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Macro/regulatory export controls news, likely negative for chipmakers; not a positive company event.",
+   "why": "AI: Macro/regulatory export controls news, likely negative for chipmakers; not a positive company event."
   }
  ],
  "trust": {
@@ -1795,7 +1803,7 @@
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
-  "2026-12-22": 0.2978
+  "2026-12-22": 0.3359
  },
  "events": [
   {
