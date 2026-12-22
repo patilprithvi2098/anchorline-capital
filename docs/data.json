@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T16:02:59+00:00",
+ "generated": "2026-12-22T16:08:02+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-22T16:02:58+00:00",
-  "last_run": "2026-12-22T16:02:45+00:00",
+  "last_success": "2026-12-22T16:08:02+00:00",
+  "last_run": "2026-12-22T16:07:55+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.499,
+  "spy_pct": 5.448,
   "day_pct": 0.0,
-  "spy_now": 727.24,
+  "spy_now": 727.03,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 839,
+ "skipped_total": 843,
  "history": [
   {
    "t": "2026-12-16T14:30:00+00:00",
@@ -959,7 +959,7 @@
   },
   {
    "t": "2026-12-22T16:00:00Z",
-   "pct": 5.523
+   "pct": 5.448
   }
  ],
  "positions": [],
@@ -993,46 +993,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "CNO",
-   "headline": "California Nanotechnologies Receives Second Large-Scale Order for SMR Components",
-   "url": "https://www.newsfilecorp.com/release/329724/California-Nanotechnologies-Announces-Second-LargeScale-Production-Order-for-Advanced-Small-Modular-Reactor-Components",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Ticker CNO doesn't appear to match California Nanotechnologies; order size undisclosed.",
-   "why": "AI: Ticker CNO doesn't appear to match California Nanotechnologies; order size undisclosed."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "MLCI",
-   "headline": "Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares",
-   "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "MLCI is the buyer in a partial tender for RWAY; no upside catalyst for MLCI.",
-   "why": "AI: MLCI is the buyer in a partial tender for RWAY; no upside catalyst for MLCI."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "EMO",
-   "headline": "Emerita Resources Corp. Announces Board Changes and Settlement Regarding Falcon Claims",
-   "url": "https://www.newsfilecorp.com/release/329713/Emerita-and-Requisitioning-Shareholders-Unite-Behind-Falcon",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Board settlement is governance news, not a price catalyst.",
-   "why": "AI: Board settlement is governance news, not a price catalyst."
-  },
-  {
-   "t": "2026-12-22T14:38:06+00:00",
-   "symbol": "BLNK",
-   "headline": "Blink Energy CEO Shares Reflections on 2026 and Vision for 2027 in Letter to Shareholders",
-   "url": "https://www.morningstar.com/news/globe-newswire/9900498/blink-energy-ceo-shares-reflections-on-2026-and-vision-for-2027-in-letter-to-shareholders",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Shareholder letter is vague and stock already up 14.5%.",
-   "why": "AI: Shareholder letter is vague and stock already up 14.5%."
-  },
   {
    "t": "2026-12-22T14:38:06+00:00",
    "symbol": "THOR",
@@ -1792,6 +1752,46 @@
    "confidence": 30,
    "ai_view": "Macro/regulatory export controls news, likely negative for chipmakers; not a positive company event.",
    "why": "AI: Macro/regulatory export controls news, likely negative for chipmakers; not a positive company event."
+  },
+  {
+   "t": "2026-12-22T16:07:58+00:00",
+   "symbol": "KLAC",
+   "headline": "U.S. Congress Passes Export Controls Modernization Act of 2026",
+   "url": "https://www.newswire.ca/news-releases/chip-export-package-clears-congress-331-0-and-heads-to-the-white-house-886480640.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Congress passed tighter export controls on chip equipment, which is negative for KLA; the stock is already down 6.3%.",
+   "why": "AI: Congress passed tighter export controls on chip equipment, which is negative for KLA; the stock is already down 6.3%."
+  },
+  {
+   "t": "2026-12-22T16:07:58+00:00",
+   "symbol": "NA",
+   "headline": "National Bank of Canada Capital Markets Acts as Underwriter for Aquitaine Metals Corp. IPO",
+   "url": "https://www.newsfilecorp.com/release/329617/Aquitaine-Metals-Closes-C100-Million-IPO-and-C18-Million-Private-Placement-with-Kinross",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A routine underwriting role on a small IPO is not material. The ticker NA at $1.16 also doesn't appear to match National Bank of Canada.",
+   "why": "AI: A routine underwriting role on a small IPO is not material. The ticker NA at $1.16 also doesn't appear to match National Bank of Canada."
+  },
+  {
+   "t": "2026-12-22T16:07:58+00:00",
+   "symbol": "NA",
+   "headline": "National Bank of Canada CEO to Present at RBC Capital Markets Conference",
+   "url": "https://www.newswire.ca/news-releases/laurent-ferreira-to-speak-at-the-rbc-capital-markets-canadian-bank-ceo-conference-863101763.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A scheduled conference presentation is not a price-moving event. The ticker also looks mismatched.",
+   "why": "AI: A scheduled conference presentation is not a price-moving event. The ticker also looks mismatched."
+  },
+  {
+   "t": "2026-12-22T16:07:58+00:00",
+   "symbol": "NA",
+   "headline": "National Bank of Canada Serves as Financial Advisor to Apollo Funds",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425887/0/en/apollo-funds-to-acquire-strategic-minority-interest-in-silicon-ranch-a-leading-us-independent-power-producer.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A routine advisory role is not material to the bank. The ticker also looks mismatched.",
+   "why": "AI: A routine advisory role is not material to the bank. The ticker also looks mismatched."
   }
  ],
  "trust": {
@@ -1803,7 +1803,7 @@
   "2026-12-18": 0.5147,
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
-  "2026-12-22": 0.3359
+  "2026-12-22": 0.3496
  },
  "events": [
   {
