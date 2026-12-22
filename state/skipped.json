@@ -1,36 +1,6 @@
 [
  {
   "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "ICE",
-  "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
-  "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/intercontinental-exchange-completes-acquisition-of-marketaxess-creating-a-premier-fixed-income-marketplace-20261217751978r1",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Completion of a previously announced acquisition is already expected.",
-  "why": "AI: Completion of a previously announced acquisition is already expected."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "MSFT",
-  "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
-  "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Market-share report covering several companies; not new or material.",
-  "why": "AI: Market-share report covering several companies; not new or material."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
-  "symbol": "AMZN",
-  "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
-  "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
-  "source": "fiscal.ai",
-  "confidence": 38,
-  "ai_view": "A video game sequel is immaterial to Amazon.",
-  "why": "AI: A video game sequel is immaterial to Amazon."
- },
- {
-  "t": "2026-12-18T16:05:20+00:00",
   "symbol": "CVS",
   "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-cvs-health-price-target-to-262-from-256-ce7850d2db8ff227",
@@ -3998,5 +3968,35 @@
   "confidence": 30,
   "ai_view": "Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price.",
   "why": "AI: Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price."
+ },
+ {
+  "t": "2026-12-22T18:04:32+00:00",
+  "symbol": "JAZZ",
+  "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_8dc3f858-e903-4993-8444-4fc9294bd2be",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine announcement of a conference appearance. There is no new company-level catalyst.",
+  "why": "AI: Routine announcement of a conference appearance. There is no new company-level catalyst."
+ },
+ {
+  "t": "2026-12-22T18:04:32+00:00",
+  "symbol": "SU",
+  "headline": "Jefferies Maintains 'Buy' Rating on Schneider Electric",
+  "url": "https://www.finanzen.ch/analyse/schneider-electric-buy-1125662",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The story is about Schneider Electric, not Suncor (SU), so the ticker is mismatched. A maintained rating is also not a new catalyst.",
+  "why": "AI: The story is about Schneider Electric, not Suncor (SU), so the ticker is mismatched. A maintained rating is also not a new catalyst."
+ },
+ {
+  "t": "2026-12-22T18:04:32+00:00",
+  "symbol": "AAL",
+  "headline": "Chilean Regulator Takes Legal Action Against Anglo American Over Environmental Concerns",
+  "url": "https://www.marketscreener.com/news/anglo-american-shares-fall-after-chile-files-criminal-complaint-over-mine-spills-ce7959dad98eff2c",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about Anglo American, not American Airlines (AAL), so the ticker is mismatched. The news is also negative.",
+  "why": "AI: The story is about Anglo American, not American Airlines (AAL), so the ticker is mismatched. The news is also negative."
  }
 ]
