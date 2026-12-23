@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "CBU",
-  "headline": "Community Bank, N.A. Partners with Taktile to Integrate AI into Business Lending",
-  "url": "https://insurancenewsnet.com/oarticle/taktile-enhances-business-lending-experience-through-partnership-with-community-bank-n-a-a-top-us-bank",
-  "source": "fiscal.ai",
-  "confidence": 25,
-  "ai_view": "Operational vendor partnership, immaterial.",
-  "why": "AI: Operational vendor partnership, immaterial."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "PLNT",
   "headline": "Planet Fitness Announces Limited-Time Membership Promotion for New Year",
   "url": "https://www.prnewswire.com/news-releases/join-planet-fitness-for-1-down-15-a-month-through-dec-31-and-bring-a-guest-for-free-through-jan-3-302972383.html",
@@ -3998,5 +3988,15 @@
   "confidence": 5,
   "ai_view": "Reverse split for listing compliance is negative.",
   "why": "AI: Reverse split for listing compliance is negative."
+ },
+ {
+  "t": "2026-12-23T15:05:30+00:00",
+  "symbol": "SHEL",
+  "headline": "Shell and YPF Partner in Potential $23.07 Billion Argentine Oil-and-Gas Venture",
+  "url": "https://www.marketscreener.com/news/shell-ypf-partner-in-possible-23-07-billion-argentine-oil-and-gas-venture-ce7959dadd8dfe2d",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Shell and YPF have formed a partnership for a potential $23B Argentine oil-and-gas project. For a company of Shell's size this is a capital commitment, not a near-term earnings catalyst, and it was likely already flagged before. The stock is flat today, so the story is unlikely to drive outperformance over the S&P 500 by the close.",
+  "why": "AI: Shell and YPF have formed a partnership for a potential $23B Argentine oil-and-gas project. For a company of Shell's size this is a capital commitment, not a near-term earnings catalyst, and it was likely already flagged before. The stock is flat today, so the story is unlikely to drive outperformance over the S&P 500 by the close."
  }
 ]

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T15:00:54+00:00",
+ "generated": "2026-12-23T15:05:34+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T15:00:54+00:00",
-  "last_run": "2026-12-23T15:00:52+00:00",
+  "last_success": "2026-12-23T15:05:33+00:00",
+  "last_run": "2026-12-23T15:05:27+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.014,
+  "spy_pct": 5.911,
   "day_pct": 0.0,
-  "spy_now": 730.88,
+  "spy_now": 730.175,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 976,
+ "skipped_total": 977,
  "history": [
   {
    "t": "2026-12-17T14:30:00+00:00",
@@ -1032,6 +1032,10 @@
   {
    "t": "2026-12-23T14:45:00Z",
    "pct": 6.043
+  },
+  {
+   "t": "2026-12-23T15:00:00Z",
+   "pct": 5.985
   }
  ],
  "positions": [],
@@ -1065,16 +1069,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "KBH",
-   "headline": "RBC Cuts Price Target on KB Home to $44",
-   "url": "https://www.marketscreener.com/news/rbc-cuts-price-target-on-kb-home-to-44-from-47-keeps-sector-perform-rating-ce7959dadc8bff25",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "RBC cut its target from $47 to $44, which is negative news.",
-   "why": "AI: RBC cut its target from $47 to $44, which is negative news."
-  },
   {
    "t": "2026-12-23T14:36:47+00:00",
    "symbol": "FICO",
@@ -1864,6 +1858,16 @@
    "confidence": 5,
    "ai_view": "Reverse split for listing compliance is negative.",
    "why": "AI: Reverse split for listing compliance is negative."
+  },
+  {
+   "t": "2026-12-23T15:05:30+00:00",
+   "symbol": "SHEL",
+   "headline": "Shell and YPF Partner in Potential $23.07 Billion Argentine Oil-and-Gas Venture",
+   "url": "https://www.marketscreener.com/news/shell-ypf-partner-in-possible-23-07-billion-argentine-oil-and-gas-venture-ce7959dadd8dfe2d",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Shell and YPF have formed a partnership for a potential $23B Argentine oil-and-gas project. For a company of Shell's size this is a capital commitment, not a near-term earnings catalyst, and it was likely already flagged before. The stock is flat today, so the story is unlikely to drive outperformance over the S&P 500 by the close.",
+   "why": "AI: Shell and YPF have formed a partnership for a potential $23B Argentine oil-and-gas project. For a company of Shell's size this is a capital commitment, not a near-term earnings catalyst, and it was likely already flagged before. The stock is flat today, so the story is unlikely to drive outperformance over the S&P 500 by the close."
   }
  ],
  "trust": {
@@ -1876,7 +1880,7 @@
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
-  "2026-12-23": 0.2451
+  "2026-12-23": 0.2533
  },
  "events": [
   {
