@@ -1,76 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "GS",
-  "headline": "Goldman Sachs Trading Desk Predicts Potential Year-End Market Rally",
-  "url": "https://www.moomoo.com/hans/news/post/1008175560/is-santa-real-goldman-sachs-says-market-forces-could-drive",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Market commentary is not company news for Goldman Sachs.",
-  "why": "AI: Market commentary is not company news for Goldman Sachs."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "YUM",
-  "headline": "Taco Bell Refreshes Luxe Value Menu with New Items and Concert Experiences",
-  "url": "https://www.prnewswire.com/news-releases/taco-bell-takes-3-luxe-value-to-a-new-level-with-new-menu-items-concert-experiences-and-more-302972280.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A routine menu refresh is immaterial.",
-  "why": "AI: A routine menu refresh is immaterial."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "AMZN",
-  "headline": "Instinct Partners with Amazon for AI Product Recommendations",
-  "url": "https://www.techflowpost.com/en-US/newsletter/150714/instinct-partners-with-amazon-to-include-products-in-ai-recommendations",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A small AI agent's integration is immaterial to Amazon.",
-  "why": "AI: A small AI agent's integration is immaterial to Amazon."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "META",
-  "headline": "Meta Joins SAIL Collaborative AI Licensing Framework",
-  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Joining a licensing framework is immaterial.",
-  "why": "AI: Joining a licensing framework is immaterial."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "TLRY",
-  "headline": "Tilray Brands' 10 Barrel Brewing Announces Marketing Collaboration with DECKED",
-  "url": "https://stockhouse.com/news/newswire/2026/12/21/tilray-s-10-barrel-brewing-and-decked-team-up-on-double-ipa-promotion",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A marketing collaboration is immaterial.",
-  "why": "AI: A marketing collaboration is immaterial."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "FFAI",
-  "headline": "Faraday Future Founder Jia Yueting Announces Robotics Strategy and Personal Stock Purchase",
-  "url": "https://www.moomoo.com/hans/news/post/1008147469",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A vague robotics plan in an $0.08 stock is too speculative.",
-  "why": "AI: A vague robotics plan in an $0.08 stock is too speculative."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "CVR",
-  "headline": "Chicago Rivet & Machine Co. Reports Second Quarter Financial Results and Leadership Update",
-  "url": "https://www.quantisnow.com/insight/c-o-r-r-e-c-t-i-o-n-6409480",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Second-quarter results are stale, and the stock is already up 8.9%.",
-  "why": "AI: Second-quarter results are stale, and the stock is already up 8.9%."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "CSAI",
   "headline": "Law Firms Investigate Cloudastructure, Inc. Regarding Merger with Paramount Helium, LLC",
   "url": "https://www.globenewswire.com/news-release/2026/12/20/3424798/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-cloudastructure-inc-nasdaq-csai.html",
@@ -3998,5 +3928,75 @@
   "confidence": 10,
   "ai_view": "AlphaValue/Baader cut Stellantis from Buy to Sell over concerns about its strategic realignment. A downgrade is negative news and we cannot short, so there is no buy case.",
   "why": "AI: AlphaValue/Baader cut Stellantis from Buy to Sell over concerns about its strategic realignment. A downgrade is negative news and we cannot short, so there is no buy case."
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "CMPS",
+  "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+  "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+  "source": "fiscal.ai",
+  "confidence": 60,
+  "ai_view": "FDA accepted the COMP360 NDA for treatment-resistant depression and granted Priority Review, which shortens the path to approval. The stock is down 0.6% today, so the news does not look priced in yet.",
+  "why": "Limit: confidence 60 below 62 needed for this source"
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "KNOP",
+  "headline": "Director Trygve Seglem Reports Significant Open-Market Purchases of KNOT Offshore Partners LP Shares",
+  "url": "https://optimistfi.com/insider-buying",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "The director's roughly $50.5M of purchases were spread across 'recent filings', so the news is likely already known. Insider buying is a weak same-day catalyst.",
+  "why": "AI: The director's roughly $50.5M of purchases were spread across 'recent filings', so the news is likely already known. Insider buying is a weak same-day catalyst."
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "EEE",
+  "headline": "Empire Metals Limited Receives Conditional Approval for ASX Listing",
+  "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-asx-listing-conditional-approval-and-timetable-up-1563922",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "A conditional ASX listing for Empire Metals is minor and the company likely does not match the ticker. The stock is also already up 7.8% today.",
+  "why": "AI: A conditional ASX listing for Empire Metals is minor and the company likely does not match the ticker. The stock is also already up 7.8% today."
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "PAY",
+  "headline": "PayPoint plc Announces Director/PDMR Shareholding Notification",
+  "url": "https://www.globenewswire.com/news-release/2026/12/23/3426592/0/en/paypoint-plc-director-pdmr-shareholding.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine PDMR shareholding notice for PayPoint plc, which does not match the PAY ticker (Paymentus). There is no price catalyst.",
+  "why": "AI: Routine PDMR shareholding notice for PayPoint plc, which does not match the PAY ticker (Paymentus). There is no price catalyst."
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "NET",
+  "headline": "Netcall plc Announces Ex-Dividend Date for December 24, 2026",
+  "url": "https://www.moomoo.com/hans/news/post/1008343320/netcall-plc-to-go-ex-dividend-on-december-24th-2026",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Ex-dividend notice for Netcall plc, which does not match NET (Cloudflare). It is routine and immaterial.",
+  "why": "AI: Ex-dividend notice for Netcall plc, which does not match NET (Cloudflare). It is routine and immaterial."
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "GRI",
+  "headline": "Grainger plc Publishes Notice of 2027 Annual General Meeting",
+  "url": "https://www.investegate.co.uk/announcement/rns/grainger--gri/publication-of-the-notice-of-agm-2027/9941377",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine AGM notice, and the company does not match the GRI ticker.",
+  "why": "AI: Routine AGM notice, and the company does not match the GRI ticker."
+ },
+ {
+  "t": "2026-12-23T17:34:35+00:00",
+  "symbol": "AON",
+  "headline": "Aon Expands U.S. Apprenticeship Program to Six Additional Markets",
+  "url": "https://www.poppress.de/de/aon-plc-aktie-ausbildungsprogramm-waechst-auf-15-us-maerkte-52704/",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Expanding an apprenticeship program is immaterial to Aon's earnings.",
+  "why": "AI: Expanding an apprenticeship program is immaterial to Aon's earnings."
  }
 ]
