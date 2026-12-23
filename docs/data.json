@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T16:01:20+00:00",
+ "generated": "2026-12-23T16:06:30+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T16:01:19+00:00",
-  "last_run": "2026-12-23T16:01:15+00:00",
+  "last_success": "2026-12-23T16:06:30+00:00",
+  "last_run": "2026-12-23T16:06:18+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.716,
+  "spy_pct": 5.786,
   "day_pct": 0.0,
-  "spy_now": 728.83,
+  "spy_now": 729.4,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 978,
+ "skipped_total": 992,
  "history": [
   {
    "t": "2026-12-17T14:30:00+00:00",
@@ -1067,7 +1067,7 @@
   },
   {
    "t": "2026-12-23T16:00:00Z",
-   "pct": 5.729
+   "pct": 5.786
   }
  ],
  "positions": [],
@@ -1101,146 +1101,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "LEGN",
-   "headline": "Legend Biotech Price Target Cut by HC Wainwright & Co.",
-   "url": "https://www.moomoo.com/hans/news/post/1008404423",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "HC Wainwright cut its target from $65 to $50, which is negative.",
-   "why": "AI: HC Wainwright cut its target from $65 to $50, which is negative."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "NTRS",
-   "headline": "Citigroup Adjusts Northern Trust Price Target to $164 From $170",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-northern-trust-price-target-to-164-from-170-ce7959dadc80f527",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Citigroup cut its target from $170 to $164, which is negative.",
-   "why": "AI: Citigroup cut its target from $170 to $164, which is negative."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "BKR",
-   "headline": "Citigroup Adjusts Price Target on Baker Hughes to $67 From $72",
-   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-baker-hughes-to-67-from-72-ce7959dadc81f523",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Citigroup cut its target from $72 to $67, which is negative.",
-   "why": "AI: Citigroup cut its target from $72 to $67, which is negative."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "WTRG",
-   "headline": "Essential Utilities Announces Over $1 Million in Holiday Charitable Donations",
-   "url": "https://www.businesswire.com/newsroom/industry/energy/utilities",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Charitable donations are immaterial.",
-   "why": "AI: Charitable donations are immaterial."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "ICUI",
-   "headline": "ICU Medical, Inc. Announces Participation in Upcoming Healthcare Investor Conferences",
-   "url": "https://www.morningstar.com/news/globe-newswire/9899303/icu-medical-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine notice of conference participation.",
-   "why": "AI: Routine notice of conference participation."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "SYY",
-   "headline": "Sysco Product Recall Notification",
-   "url": "https://www.recall411.com/states/CA.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "A minor product recall, which is negative news.",
-   "why": "AI: A minor product recall, which is negative news."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "MCK",
-   "headline": "McKesson Corporation Announces Third Quarter Fiscal 2027 Earnings Release Date",
-   "url": "https://www.businesswire.com/newsroom/subject/conference-call",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Only announces the date of an upcoming earnings release.",
-   "why": "AI: Only announces the date of an upcoming earnings release."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "NET",
-   "headline": "Cloudflare Publishes Sixth Annual Impact Report",
-   "url": "https://www.businesswire.com/newsroom",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "An annual impact report is immaterial.",
-   "why": "AI: An annual impact report is immaterial."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "CDT",
-   "headline": "CDT Equity Reports Positive Interim Results from Vitiligo Human Skin Study",
-   "url": "https://www.quantisnow.com/insight/cdt-equity-inc-filed-sec-form-8-k-other-events-financial-6838244",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Early skin study data; stock down 20%.",
-   "why": "AI: Early skin study data; stock down 20%."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "TRUG",
-   "headline": "TruGolf Holdings, Inc. CFO Natalie Hirsch Discusses Business Strategy and Polymath Integration",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425894/0/en/ibn-announces-cryptocurrencywire-audio-production-featuring-natalie-hirsch-cfo-of-trugolf-holdings-inc.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "CFO commentary; no new event.",
-   "why": "AI: CFO commentary; no new event."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "KALA",
-   "headline": "KALA BIO, Inc. Publishes Paper on Wearable Health Monitoring",
-   "url": "https://www.thenewswire.com/press-releases/1BKRFDdjy-kala-bio-publishes-the-state-of-wearable-health-monitoring-co-authored-with-the-chief-executive-officer-of-alio.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Opinion paper; no catalyst.",
-   "why": "AI: Opinion paper; no catalyst."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "OLOX",
-   "headline": "Olenox Industries Inc. Unveils 2027 Growth Outlook",
-   "url": "https://stocktwits.com/symbol/OLOX/news",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Vague growth agenda, no figures.",
-   "why": "AI: Vague growth agenda, no figures."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "KAPA",
-   "headline": "Kairos Pharma Publishes Preclinical Data for KROS-101 in Science Advances",
-   "url": "https://www.businesswire.com/newsroom/industry/health/oncology",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Preclinical data publication is early-stage and unlikely to move the price meaningfully.",
-   "why": "AI: Preclinical data publication is early-stage and unlikely to move the price meaningfully."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "ENGY",
-   "headline": "Solidion Technology Completes Acquisition of Expion Energy's Battery Business",
-   "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Asset sale completion was already announced earlier; no new catalyst.",
-   "why": "AI: Asset sale completion was already announced earlier; no new catalyst."
-  },
   {
    "t": "2026-12-23T14:36:47+00:00",
    "symbol": "LFWD",
@@ -1900,6 +1760,146 @@
    "confidence": 20,
    "ai_view": "Citigroup kept a Neutral rating and lowered its price target from $10 to $8. That is a mildly negative analyst action, not a catalyst that should lift the stock.",
    "why": "AI: Citigroup kept a Neutral rating and lowered its price target from $10 to $8. That is a mildly negative analyst action, not a catalyst that should lift the stock."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "CL",
+   "headline": "UBS Highlights Colgate-Palmolive as a Top Pick for 2027",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Inclusion on a year-ahead top-pick list is not a fresh upgrade and is unlikely to move this defensive stock much.",
+   "why": "AI: Inclusion on a year-ahead top-pick list is not a fresh upgrade and is unlikely to move this defensive stock much."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "TSLA",
+   "headline": "Tesla Launches FSD (Supervised) in Germany",
+   "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The FSD rollout in Germany is an incremental launch, and the stock is flat today.",
+   "why": "AI: The FSD rollout in Germany is an incremental launch, and the stock is flat today."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "INTU",
+   "headline": "Citigroup Adjusts Price Target on Intuit to $320 From $343",
+   "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-intuit-to-320-from-343-ce7959dade88f42c",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Citigroup lowered its target to $320 from $343, which is negative news.",
+   "why": "AI: Citigroup lowered its target to $320 from $343, which is negative news."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "NOK",
+   "headline": "Nokia Divests Public API Marketplace Business",
+   "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The sale of the API marketplace is minor, and no price was disclosed.",
+   "why": "AI: The sale of the API marketplace is minor, and no price was disclosed."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "VST",
+   "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The lease was signed by a company in which Vistra holds only a 5% stake, so the effect on VST is indirect.",
+   "why": "AI: The lease was signed by a company in which Vistra holds only a 5% stake, so the effect on VST is indirect."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "NVDA",
+   "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+   "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Stricter supply chain controls are not a revenue catalyst.",
+   "why": "AI: Stricter supply chain controls are not a revenue catalyst."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "CNQ",
+   "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
+   "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "A small option on infrastructure assets is immaterial for CNQ.",
+   "why": "AI: A small option on infrastructure assets is immaterial for CNQ."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "MS",
+   "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Morgan Stanley is only the analyst here; the downgrade is about Reckitt, so there is no event for MS.",
+   "why": "AI: Morgan Stanley is only the analyst here; the downgrade is about Reckitt, so there is no event for MS."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "CP",
+   "headline": "CPKC Announces Results of 2026 Holiday Train Program",
+   "url": "https://www.newswire.ca/news-releases/cpkc-holiday-train-raises-nearly-2-million-to-fight-hunger-across-canada-and-the-u-s--873119897.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The Holiday Train charity results do not affect the company's financials.",
+   "why": "AI: The Holiday Train charity results do not affect the company's financials."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "PGR",
+   "headline": "Progressive Corporation Insider Executes Stock Sale",
+   "url": "https://www.marketscreener.com/news/progressive-corp-insider-sold-shares-worth-277-781-according-to-a-recent-sec-filing-ce7959dade88f127",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A small insider sale of about $278K is not a positive catalyst.",
+   "why": "AI: A small insider sale of about $278K is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "META",
+   "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+   "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A potential Dutch ban on its smart glasses is negative news.",
+   "why": "AI: A potential Dutch ban on its smart glasses is negative news."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "IQMX",
+   "headline": "IQM Quantum Computers Plc: Managers' Transactions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426595/0/en/iqm-quantum-computers-plc-managers-transactions-tremson-capital-management-llc.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is a routine insider filing with no stated direction or catalyst.",
+   "why": "AI: This is a routine insider filing with no stated direction or catalyst."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "GEV",
+   "headline": "GE Vernova Receives Analyst Downgrade",
+   "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "An analyst downgrade is negative news.",
+   "why": "AI: An analyst downgrade is negative news."
+  },
+  {
+   "t": "2026-12-23T16:06:20+00:00",
+   "symbol": "CVS",
+   "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
+   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-covid-19-and-flu-are-spreading.-heres-how-to-protect-yours-1563993",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A general health advisory is not a financial event.",
+   "why": "AI: A general health advisory is not a financial event."
   }
  ],
  "trust": {
@@ -1912,7 +1912,7 @@
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
-  "2026-12-23": 0.2603
+  "2026-12-23": 0.2947
  },
  "events": [
   {
