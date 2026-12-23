@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "PLNT",
-  "headline": "Planet Fitness Announces Limited-Time Membership Promotion for New Year",
-  "url": "https://www.prnewswire.com/news-releases/join-planet-fitness-for-1-down-15-a-month-through-dec-31-and-bring-a-guest-for-free-through-jan-3-302972383.html",
-  "source": "fiscal.ai",
-  "confidence": 25,
-  "ai_view": "Routine annual promotion.",
-  "why": "AI: Routine annual promotion."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "MU",
   "headline": "Argus Research Adjusts Micron Technology Price Target to $1,200",
   "url": "https://www.marketscreener.com/news/argus-research-adjusts-micron-technology-price-target-to-1-200-from-1-500-ce7850d3d88df322",
@@ -3998,5 +3988,15 @@
   "confidence": 40,
   "ai_view": "Shell and YPF have formed a partnership for a potential $23B Argentine oil-and-gas project. For a company of Shell's size this is a capital commitment, not a near-term earnings catalyst, and it was likely already flagged before. The stock is flat today, so the story is unlikely to drive outperformance over the S&P 500 by the close.",
   "why": "AI: Shell and YPF have formed a partnership for a potential $23B Argentine oil-and-gas project. For a company of Shell's size this is a capital commitment, not a near-term earnings catalyst, and it was likely already flagged before. The stock is flat today, so the story is unlikely to drive outperformance over the S&P 500 by the close."
+ },
+ {
+  "t": "2026-12-23T15:33:33+00:00",
+  "symbol": "FVRR",
+  "headline": "Citigroup Adjusts Fiverr International Price Target",
+  "url": "https://www.moomoo.com/ja/news/post/1008407115/citi-maintains-fiverr-international-fvrrus-with-hold-rating-cuts-target",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Citigroup kept a Neutral rating and lowered its price target from $10 to $8. That is a mildly negative analyst action, not a catalyst that should lift the stock.",
+  "why": "AI: Citigroup kept a Neutral rating and lowered its price target from $10 to $8. That is a mildly negative analyst action, not a catalyst that should lift the stock."
  }
 ]
