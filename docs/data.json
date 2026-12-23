@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T16:43:24+00:00",
+ "generated": "2026-12-23T16:47:59+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T16:43:23+00:00",
-  "last_run": "2026-12-23T16:43:22+00:00",
+  "last_success": "2026-12-23T16:47:59+00:00",
+  "last_run": "2026-12-23T16:47:57+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,9 +31,9 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.883,
+  "spy_pct": 5.862,
   "day_pct": 0.0,
-  "spy_now": 729.97,
+  "spy_now": 729.835,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
@@ -505,6 +505,10 @@
   },
   {
    "t": "2026-12-23T16:30:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-23T16:45:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1083,7 +1087,11 @@
   },
   {
    "t": "2026-12-23T16:30:00Z",
-   "pct": 5.877
+   "pct": 5.876
+  },
+  {
+   "t": "2026-12-23T16:45:00Z",
+   "pct": 5.837
   }
  ],
  "positions": [],
