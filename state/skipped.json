@@ -1,106 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "ICU",
-  "headline": "SeaStar Medical Achieves 80% Enrollment in NEUTRALIZE-AKI Pivotal Trial",
-  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425122/0/en/seastar-medical-achieves-80-enrollment-in-neutralize-aki-pivotal-trial-for-acute-kidney-injury-aki.html",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "An enrollment milestone is incremental, not a catalyst.",
-  "why": "AI: An enrollment milestone is incremental, not a catalyst."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "ERNA",
-  "headline": "Ernexa Therapeutics Submits IND Application for ERNA-101 Ovarian Cancer Trial",
-  "url": "https://pluang.com/en/news-feed/ernexa-therapeutics-ajukan-ind-erna-101-kanker-ovarium",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "An IND submission is an early-stage, minor event, and the stock is falling.",
-  "why": "AI: An IND submission is an early-stage, minor event, and the stock is falling."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "DFNS",
-  "headline": "T3 Defense Acquires 51% Stake in Industrial Techno-Logic Solutions (ITS)",
-  "url": "https://investbamboo.com/stocks/nasdaq/dfns",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "The company is the acquirer of a small firm, so the price impact is unclear.",
-  "why": "AI: The company is the acquirer of a small firm, so the price impact is unclear."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "FLUX",
-  "headline": "Flux Power Launches High-Frequency Charger to Expand Energy Ecosystem",
-  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425147/24114/en/flux-power-expands-its-energy-ecosystem-with-launch-of-high-frequency-chargers.html",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "A minor product launch.",
-  "why": "AI: A minor product launch."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "CNSP",
-  "headline": "CNS Pharmaceuticals to Acquire FoldLogic Bio Assets and Appoints New CEO",
-  "url": "https://www.morningstar.com/news/accesswire/1560997msn/cns-pharmaceuticals-to-acquire-foldlogics-gene-and-antibody-therapies-for-neurodegenerative-diseases-and-appoints-roger-crystal-md-as-ceo-and-director",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "An early-stage asset purchase is likely dilutive and gives no clear price lift.",
-  "why": "AI: An early-stage asset purchase is likely dilutive and gives no clear price lift."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "SNOW",
-  "headline": "Data Tiles Launches Latttice Data Product Workbench on Snowflake Marketplace",
-  "url": "https://www.prlog.org/13191199-data-tiles-launches-latttice-to-help-businesses-get-more-from-snowflake.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A third-party app on the Snowflake Marketplace is immaterial to Snowflake.",
-  "why": "AI: A third-party app on the Snowflake Marketplace is immaterial to Snowflake."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "DHR",
-  "headline": "Danaher CEO to Present at J.P. Morgan Healthcare Conference",
-  "url": "https://www.prnewswire.com/news-releases/general-business-latest-news/trade-show-news-list/",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A conference presentation notice is not a price catalyst.",
-  "why": "AI: A conference presentation notice is not a price catalyst."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "SSNC",
-  "headline": "SS&C GlobeOp Forward Redemption Indicator for December 2026",
-  "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A routine monthly redemption indicator is not company news that moves the stock.",
-  "why": "AI: A routine monthly redemption indicator is not company news that moves the stock."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "F",
-  "headline": "1776 Off-Road Launches 2027 Ford Vehicle Modification Range",
-  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425185/0/en/1776-off-road-launches-full-2027-ford-truck-suv-lineup.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "An aftermarket modification line from a third party is immaterial to Ford.",
-  "why": "AI: An aftermarket modification line from a third party is immaterial to Ford."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "PAYX",
-  "headline": "Paychex Recognized with Five Industry Awards for AI Innovation",
-  "url": "https://www.morningstar.com/news/globe-newswire/9898899/paychex-recognized-with-five-industry-awards-for-ai-innovation",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Industry awards are not a financial catalyst.",
-  "why": "AI: Industry awards are not a financial catalyst."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "HPQ",
   "headline": "HP Inc. Joins Shared AI License (SAIL) Foundation",
   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html",
@@ -3998,5 +3898,105 @@
   "confidence": 10,
   "ai_view": "A general health advisory is not a financial event.",
   "why": "AI: A general health advisory is not a financial event."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "MLTX",
+  "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
+  "url": "https://stockanalysis.com/private/komodo-health/",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Data/technology partnership with Komodo Health is minor and not financially material.",
+  "why": "AI: Data/technology partnership with Komodo Health is minor and not financially material."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "SF",
+  "headline": "Stillfront Group CEO Purchases 100,000 Shares",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_a2dd37fb-57ab-4005-91a6-23d9a6c08566",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Story is about Stillfront Group (Swedish), not the US ticker SF (Stifel). Mismatched symbol and tiny purchase.",
+  "why": "AI: Story is about Stillfront Group (Swedish), not the US ticker SF (Stifel). Mismatched symbol and tiny purchase."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "DB",
+  "headline": "Deutsche Bank AG Issues Regulatory Disclosure Under WpHG",
+  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine WpHG voting rights notification, no price-moving content.",
+  "why": "AI: Routine WpHG voting rights notification, no price-moving content."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "NWL",
+  "headline": "NewPrinces Subsidiary GS Admitted to Italian Cooperative Compliance Regime",
+  "url": "https://www.marketscreener.com/news/newprinces-unit-enters-italian-revenue-agency-s-cooperative-compliance-regime-ce7959dadd8afe25",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Story concerns NewPrinces, not Newell Brands; tax compliance regime admission is immaterial.",
+  "why": "AI: Story concerns NewPrinces, not Newell Brands; tax compliance regime admission is immaterial."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "SPG",
+  "headline": "SP Group A/S Continues Share Buy-back Programme",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_2c55ddf6-7e5c-41f3-95a2-0589ac1b3cba",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "SP Group A/S buyback update, not Simon Property Group; routine update of existing program.",
+  "why": "AI: SP Group A/S buyback update, not Simon Property Group; routine update of existing program."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "SATS",
+  "headline": "SATS ASA Provides Status Update on Share Buyback Program",
+  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ab9c6256-8810-48f3-9a83-50e0851e53ed",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "SATS ASA buyback status, not EchoStar; routine update.",
+  "why": "AI: SATS ASA buyback status, not EchoStar; routine update."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "CMP",
+  "headline": "Generali Otwarty Fundusz Emerytalny Reduces Stake in Comp S.A.",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-482026-zawiadomienie-o-zmniejszeniu-udzialu-w-ogolnej-liczbie-glosow-w",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Comp S.A. (Polish) is not Compass Minerals; stake sale is negative anyway.",
+  "why": "AI: Comp S.A. (Polish) is not Compass Minerals; stake sale is negative anyway."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "CMP",
+  "headline": "Wawer-Welk Fundacja Rodzinna Sells Shares in Comp S.A.",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-462026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-blisko-zwiazana-z",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Insider sale at Comp S.A., unrelated to CMP ticker and not positive.",
+  "why": "AI: Insider sale at Comp S.A., unrelated to CMP ticker and not positive."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "SNT",
+  "headline": "Synektik S.A. Board Recommends Dividend and Capital Coverage Plan",
+  "url": "https://pap-mediaroom.pl/biznes-i-finanse/synektik-sa-572026-rekomendacja-zarzadu-spolki-w-sprawie-pokrycia-ujemnego",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Synektik dividend recommendation, ticker mismatch and routine news.",
+  "why": "AI: Synektik dividend recommendation, ticker mismatch and routine news."
+ },
+ {
+  "t": "2026-12-23T16:34:05+00:00",
+  "symbol": "IBN",
+  "headline": "ICICI Life Insurance Recognized as ESG Company of the Year",
+  "url": "https://www.prnewswire.com/in/news-releases/icici-life-insurance-wins-esg-company-of-the-year-award-at-india-esg-summit-2026-302974323.html",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "ESG award for an affiliate is not price-moving.",
+  "why": "AI: ESG award for an affiliate is not price-moving."
  }
 ]

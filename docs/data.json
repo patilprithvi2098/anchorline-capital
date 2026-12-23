@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T16:29:29+00:00",
+ "generated": "2026-12-23T16:34:13+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T16:29:29+00:00",
-  "last_run": "2026-12-23T16:29:27+00:00",
+  "last_success": "2026-12-23T16:34:13+00:00",
+  "last_run": "2026-12-23T16:34:02+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.81,
+  "spy_pct": 5.861,
   "day_pct": 0.0,
-  "spy_now": 729.475,
+  "spy_now": 729.83,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 992,
+ "skipped_total": 1002,
  "history": [
   {
    "t": "2026-12-17T14:30:00+00:00",
@@ -501,6 +501,10 @@
   },
   {
    "t": "2026-12-23T16:15:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-23T16:30:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1075,7 +1079,11 @@
   },
   {
    "t": "2026-12-23T16:15:00Z",
-   "pct": 5.821
+   "pct": 5.832
+  },
+  {
+   "t": "2026-12-23T16:30:00Z",
+   "pct": 5.861
   }
  ],
  "positions": [],
@@ -1109,106 +1117,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "LFWD",
-   "headline": "Lifeward Ltd. Announces Passage of Veterans STAND Act",
-   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425226/32993/en/lifeward-marks-major-federal-milestone-for-rewalk-as-congress-passes-the-take-care-of-america-s-veterans-act-including-landmark-veterans-stand-act-provisions-mandating-nationwide-v.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Legislation is an indirect benefit, and the stock is sharply down today.",
-   "why": "AI: Legislation is an indirect benefit, and the stock is sharply down today."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "CJMB",
-   "headline": "Nasdaq Hearings Panel Grants Callan JMB Inc. Continued Listing",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426739/0/en/nasdaq-grants-callan-jmb-s-appeal-for-continued-listing-on-the-nasdaq-stock-market.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Already up 15.9% today, so the continued-listing news is priced in.",
-   "why": "AI: Already up 15.9% today, so the continued-listing news is priced in."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "ARQ",
-   "headline": "Argo Gold Inc. Reports October 2026 Oil Production",
-   "url": "https://www.newsfilecorp.com/news/energy",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine monthly production figure with no comparison or surprise.",
-   "why": "AI: Routine monthly production figure with no comparison or surprise."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "CLRB",
-   "headline": "Cellectar Biosciences Reports Positive Case Study Results for Iopofosine I 131 in PCNSL Patient",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426714/29076/en/cellectar-biosciences-reports-complete-response-and-durable-survival-in-heavily-pretreated-patient-with-relapsed-primary-central-nervous-system-lymphoma-treated-with-iopofosine-i-1.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "A single-patient case study is weak evidence, and the stock is already up 9.5%.",
-   "why": "AI: A single-patient case study is weak evidence, and the stock is already up 9.5%."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "ALZN",
-   "headline": "Alzamend Neuro Announces Full Data from Phase II \"Lithium in Brain\" Imaging Study",
-   "url": "https://www.prnewswire.com/news-releases/alzamend-neuro-announces-full-data-from-massachusetts-general-hospital-brain-imaging-study-al001-bioequivalent-to-lithium-carbonate-in-the-blood-with-favorable-trends-in-brain-lithium-delivery-302972775.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Bioequivalence data in healthy adults is not a meaningful efficacy catalyst.",
-   "why": "AI: Bioequivalence data in healthy adults is not a meaningful efficacy catalyst."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "BOXL",
-   "headline": "Boxlight Corporation Announces 1-for-12 Reverse Stock Split",
-   "url": "https://www.marketscreener.com/news/boxlight-announces-1-for-12-reverse-stock-split-ce7959dadb8af025",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Reverse split signals distress.",
-   "why": "AI: Reverse split signals distress."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "FRGT",
-   "headline": "Freight Technologies Reports H1 2026 Financial Results",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/freight-tech-h1-loss-widens-revenue-down-23percent-on-reduced-brokerage-business-1036850749",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Net loss and stock already up 319%.",
-   "why": "AI: Net loss and stock already up 319%."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "FRGT",
-   "headline": "Freight Technologies Launches Freight Agentic Factory and Expands to Europe",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425985/0/en/freight-technologies-launches-freight-agentic-factory-and-forms-spanish-subsidiary-ahead-of-planned-expansion-into-europe.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Already up 319%; priced in.",
-   "why": "AI: Already up 319%; priced in."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "FRGT",
-   "headline": "Freight Technologies Launches Fr8Radar 2.0 AI Logistics Control Tower",
-   "url": "https://news.futunn.com/en/post/1007938297/freight-technologies-adds-ai-voice-interface-to-fr8radar-as-its",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Already up 319%.",
-   "why": "AI: Already up 319%."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "FRGT",
-   "headline": "Freight Technologies Implements 4-for-15 Reverse Stock Split",
-   "url": "https://www.moomoo.com/stock/FRGT-US?chain_id=Name1K9-3FXPhg.1lijptg&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fcalmandcool-71637562%22%7D",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Reverse split; already up 319%.",
-   "why": "AI: Reverse split; already up 319%."
-  },
   {
    "t": "2026-12-23T14:36:47+00:00",
    "symbol": "JAGX",
@@ -1908,6 +1816,106 @@
    "confidence": 10,
    "ai_view": "A general health advisory is not a financial event.",
    "why": "AI: A general health advisory is not a financial event."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "MLTX",
+   "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
+   "url": "https://stockanalysis.com/private/komodo-health/",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Data/technology partnership with Komodo Health is minor and not financially material.",
+   "why": "AI: Data/technology partnership with Komodo Health is minor and not financially material."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "SF",
+   "headline": "Stillfront Group CEO Purchases 100,000 Shares",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_a2dd37fb-57ab-4005-91a6-23d9a6c08566",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Story is about Stillfront Group (Swedish), not the US ticker SF (Stifel). Mismatched symbol and tiny purchase.",
+   "why": "AI: Story is about Stillfront Group (Swedish), not the US ticker SF (Stifel). Mismatched symbol and tiny purchase."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "DB",
+   "headline": "Deutsche Bank AG Issues Regulatory Disclosure Under WpHG",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine WpHG voting rights notification, no price-moving content.",
+   "why": "AI: Routine WpHG voting rights notification, no price-moving content."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "NWL",
+   "headline": "NewPrinces Subsidiary GS Admitted to Italian Cooperative Compliance Regime",
+   "url": "https://www.marketscreener.com/news/newprinces-unit-enters-italian-revenue-agency-s-cooperative-compliance-regime-ce7959dadd8afe25",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Story concerns NewPrinces, not Newell Brands; tax compliance regime admission is immaterial.",
+   "why": "AI: Story concerns NewPrinces, not Newell Brands; tax compliance regime admission is immaterial."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "SPG",
+   "headline": "SP Group A/S Continues Share Buy-back Programme",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_2c55ddf6-7e5c-41f3-95a2-0589ac1b3cba",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "SP Group A/S buyback update, not Simon Property Group; routine update of existing program.",
+   "why": "AI: SP Group A/S buyback update, not Simon Property Group; routine update of existing program."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "SATS",
+   "headline": "SATS ASA Provides Status Update on Share Buyback Program",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ab9c6256-8810-48f3-9a83-50e0851e53ed",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "SATS ASA buyback status, not EchoStar; routine update.",
+   "why": "AI: SATS ASA buyback status, not EchoStar; routine update."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "CMP",
+   "headline": "Generali Otwarty Fundusz Emerytalny Reduces Stake in Comp S.A.",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-482026-zawiadomienie-o-zmniejszeniu-udzialu-w-ogolnej-liczbie-glosow-w",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Comp S.A. (Polish) is not Compass Minerals; stake sale is negative anyway.",
+   "why": "AI: Comp S.A. (Polish) is not Compass Minerals; stake sale is negative anyway."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "CMP",
+   "headline": "Wawer-Welk Fundacja Rodzinna Sells Shares in Comp S.A.",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-462026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-blisko-zwiazana-z",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Insider sale at Comp S.A., unrelated to CMP ticker and not positive.",
+   "why": "AI: Insider sale at Comp S.A., unrelated to CMP ticker and not positive."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "SNT",
+   "headline": "Synektik S.A. Board Recommends Dividend and Capital Coverage Plan",
+   "url": "https://pap-mediaroom.pl/biznes-i-finanse/synektik-sa-572026-rekomendacja-zarzadu-spolki-w-sprawie-pokrycia-ujemnego",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Synektik dividend recommendation, ticker mismatch and routine news.",
+   "why": "AI: Synektik dividend recommendation, ticker mismatch and routine news."
+  },
+  {
+   "t": "2026-12-23T16:34:05+00:00",
+   "symbol": "IBN",
+   "headline": "ICICI Life Insurance Recognized as ESG Company of the Year",
+   "url": "https://www.prnewswire.com/in/news-releases/icici-life-insurance-wins-esg-company-of-the-year-award-at-india-esg-summit-2026-302974323.html",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "ESG award for an affiliate is not price-moving.",
+   "why": "AI: ESG award for an affiliate is not price-moving."
   }
  ],
  "trust": {
@@ -1920,7 +1928,7 @@
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
-  "2026-12-23": 0.2947
+  "2026-12-23": 0.3214
  },
  "events": [
   {
