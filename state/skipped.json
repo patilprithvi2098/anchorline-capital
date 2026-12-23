@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "DDOG",
-  "headline": "Oliver AI Reports Performance Benchmark Results Against Datadog",
-  "url": "https://www.prnewswire.com/news-releases/oliverdb-beats-datadog-on-its-own-benchmark-delivering-twice-the-speed-at-38-lower-costs-302972018.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A competitor's benchmark claim is not positive news for Datadog.",
-  "why": "AI: A competitor's benchmark claim is not positive news for Datadog."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "GS",
   "headline": "Goldman Sachs Trading Desk Predicts Potential Year-End Market Rally",
   "url": "https://www.moomoo.com/hans/news/post/1008175560/is-santa-real-goldman-sachs-says-market-forces-could-drive",
@@ -3998,5 +3988,15 @@
   "confidence": 10,
   "ai_view": "The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock.",
   "why": "AI: The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock."
+ },
+ {
+  "t": "2026-12-23T17:06:51+00:00",
+  "symbol": "STLA",
+  "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
+  "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-stellantis-to-sell-amid-strategic-reset-ce7959dade8bf420",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "AlphaValue/Baader cut Stellantis from Buy to Sell over concerns about its strategic realignment. A downgrade is negative news and we cannot short, so there is no buy case.",
+  "why": "AI: AlphaValue/Baader cut Stellantis from Buy to Sell over concerns about its strategic realignment. A downgrade is negative news and we cannot short, so there is no buy case."
  }
 ]

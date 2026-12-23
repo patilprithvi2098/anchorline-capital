@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T17:02:14+00:00",
+ "generated": "2026-12-23T17:06:53+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T17:02:14+00:00",
-  "last_run": "2026-12-23T17:02:08+00:00",
+  "last_success": "2026-12-23T17:06:53+00:00",
+  "last_run": "2026-12-23T17:06:48+00:00",
   "last_error": ""
  },
  "limits": {
@@ -33,11 +33,11 @@
   "total_pct": 0.052,
   "spy_pct": 5.906,
   "day_pct": 0.0,
-  "spy_now": 730.125,
+  "spy_now": 730.14,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1004,
+ "skipped_total": 1005,
  "history": [
   {
    "t": "2026-12-17T14:30:00+00:00",
@@ -1099,7 +1099,7 @@
   },
   {
    "t": "2026-12-23T17:00:00Z",
-   "pct": 5.915
+   "pct": 5.917
   }
  ],
  "positions": [],
@@ -1133,16 +1133,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "XXII",
-   "headline": "22nd Century Group Implements 1-for-10 Reverse Stock Split",
-   "url": "https://www.moomoo.com/stock/XXII-US?chain_id=Name1K9-3FXPhg.1lik7vg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FFRO-US%22%7D",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Reverse split; distressed.",
-   "why": "AI: Reverse split; distressed."
-  },
   {
    "t": "2026-12-23T14:36:47+00:00",
    "symbol": "MDCX",
@@ -1932,6 +1922,16 @@
    "confidence": 10,
    "ai_view": "The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock.",
    "why": "AI: The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock."
+  },
+  {
+   "t": "2026-12-23T17:06:51+00:00",
+   "symbol": "STLA",
+   "headline": "AlphaValue/Baader Europe Downgrades Stellantis to Sell",
+   "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-stellantis-to-sell-amid-strategic-reset-ce7959dade8bf420",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "AlphaValue/Baader cut Stellantis from Buy to Sell over concerns about its strategic realignment. A downgrade is negative news and we cannot short, so there is no buy case.",
+   "why": "AI: AlphaValue/Baader cut Stellantis from Buy to Sell over concerns about its strategic realignment. A downgrade is negative news and we cannot short, so there is no buy case."
   }
  ],
  "trust": {
@@ -1944,7 +1944,7 @@
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
-  "2026-12-23": 0.3311
+  "2026-12-23": 0.3384
  },
  "events": [
   {
