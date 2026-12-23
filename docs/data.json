@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T17:58:30+00:00",
+ "generated": "2026-12-23T18:03:10+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T17:58:30+00:00",
-  "last_run": "2026-12-23T17:58:27+00:00",
+  "last_success": "2026-12-23T18:03:10+00:00",
+  "last_run": "2026-12-23T18:03:03+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.08,
+  "spy_pct": 6.103,
   "day_pct": 0.0,
-  "spy_now": 731.34,
+  "spy_now": 731.495,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1012,
+ "skipped_total": 1017,
  "history": [
   {
    "t": "2026-12-17T14:30:00+00:00",
@@ -525,6 +525,10 @@
   },
   {
    "t": "2026-12-23T17:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-23T18:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1123,7 +1127,11 @@
   },
   {
    "t": "2026-12-23T17:45:00Z",
-   "pct": 6.079
+   "pct": 6.081
+  },
+  {
+   "t": "2026-12-23T18:00:00Z",
+   "pct": 6.103
   }
  ],
  "positions": [],
@@ -1157,56 +1165,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "METL",
-   "headline": "Metalite Resources Receives Drilling and Stripping Authorizations for Launay Gold Property",
-   "url": "https://irw-press.com/en/metalite-announces-quebec-exploration-permits-at-launay-targeting-drill-program-of-up-to-25000-metres/",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Routine drilling authorization for a junior explorer; the ticker may also be mismatched.",
-   "why": "AI: Routine drilling authorization for a junior explorer; the ticker may also be mismatched."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "MTNB",
-   "headline": "Matinas BioPharma Announces $5.5 Million Private Placement, Management Changes, and Strategic Updates",
-   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426720/32419/en/matinas-biopharma-announces-execution-of-securities-purchase-agreement-for-approximately-5-5-million-private-placement-management-and-director-appointments-and-strategic-updates.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Dilutive private placement plus management changes.",
-   "why": "AI: Dilutive private placement plus management changes."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "LFWD",
-   "headline": "H.C. Wainwright Reiterates Buy Rating for Lifeward Ltd.",
-   "url": "https://cbonds.com/news/4242923/",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A reiterated rating is not new information, and the stock is down 22.5%.",
-   "why": "AI: A reiterated rating is not new information, and the stock is down 22.5%."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "CHGA",
-   "headline": "Change Agents Corporation Launches Catch-Up AI Video Studio and Receives AWS Grant",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Small product launch and grant tranche are not material.",
-   "why": "AI: Small product launch and grant tranche are not material."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "CWD",
-   "headline": "Caliber Expands Tokenization Program with New Ethereum Blockchain Contracts",
-   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425871/0/en/caliber-tokenizes-three-more-securities-bringing-its-total-to-seven.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Blockchain token deployment has no clear earnings impact; penny stock falling.",
-   "why": "AI: Blockchain token deployment has no clear earnings impact; penny stock falling."
-  },
   {
    "t": "2026-12-23T14:36:47+00:00",
    "symbol": "QAI",
@@ -1956,6 +1914,56 @@
    "confidence": 10,
    "ai_view": "Expanding an apprenticeship program is immaterial to Aon's earnings.",
    "why": "AI: Expanding an apprenticeship program is immaterial to Aon's earnings."
+  },
+  {
+   "t": "2026-12-23T18:03:05+00:00",
+   "symbol": "ACGL",
+   "headline": "Arch Insurance North America Appoints D. Matthew Olsen as Head of Surety",
+   "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Appointing a division-level surety head is routine and unlikely to move the stock.",
+   "why": "AI: Appointing a division-level surety head is routine and unlikely to move the stock."
+  },
+  {
+   "t": "2026-12-23T18:03:05+00:00",
+   "symbol": "IHG",
+   "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
+   "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is the completion of an already-known buyback, not a new one, so it gives no new upside catalyst.",
+   "why": "AI: This is the completion of an already-known buyback, not a new one, so it gives no new upside catalyst."
+  },
+  {
+   "t": "2026-12-23T18:03:05+00:00",
+   "symbol": "RKT",
+   "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "Downgrade is of Reckitt Benckiser, not Rocket Companies (RKT); mismatched ticker and negative news.",
+   "why": "AI: Downgrade is of Reckitt Benckiser, not Rocket Companies (RKT); mismatched ticker and negative news."
+  },
+  {
+   "t": "2026-12-23T18:03:05+00:00",
+   "symbol": "CB",
+   "headline": "BofA Securities Maintains Sell Rating on Chubb Limited",
+   "url": "https://www.moomoo.com/news/post/1008407209/bofa-securities-maintains-chubb-ltd-cbus-with-sell-rating-cuts",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "BofA kept its sell rating and cut the price target, which is negative news.",
+   "why": "AI: BofA kept its sell rating and cut the price target, which is negative news."
+  },
+  {
+   "t": "2026-12-23T18:03:05+00:00",
+   "symbol": "ASML",
+   "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+   "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "House passage of new China export and servicing restrictions on DUV tools is negative for ASML.",
+   "why": "AI: House passage of new China export and servicing restrictions on DUV tools is negative for ASML."
   }
  ],
  "trust": {
@@ -1968,7 +1976,7 @@
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
-  "2026-12-23": 0.3641
+  "2026-12-23": 0.3798
  },
  "events": [
   {

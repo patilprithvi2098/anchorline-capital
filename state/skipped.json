@@ -1,56 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "CSAI",
-  "headline": "Law Firms Investigate Cloudastructure, Inc. Regarding Merger with Paramount Helium, LLC",
-  "url": "https://www.globenewswire.com/news-release/2026/12/20/3424798/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-cloudastructure-inc-nasdaq-csai.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Law firm investigations are routine noise, and the stock is already up 18% today.",
-  "why": "AI: Law firm investigations are routine noise, and the stock is already up 18% today."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "MBIO",
-  "headline": "Mustang Bio Announces Closing of $8 Million Public Offering",
-  "url": "https://investbamboo.com/stocks/nasdaq/mbio",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A dilutive equity offering is negative news.",
-  "why": "AI: A dilutive equity offering is negative news."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "PATH",
-  "headline": "Newpath Resources Inc. Reports Quarterly Financial Results",
-  "url": "https://www.finanzen.ch/nachrichten/aktien/newpath-resources-legte-quartalsergebnis-vor-1036848371",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "The ticker appears mismatched with Newpath Resources, and the news is just a small reported loss.",
-  "why": "AI: The ticker appears mismatched with Newpath Resources, and the news is just a small reported loss."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "CLDI",
-  "headline": "Calidi Biotherapeutics Announces $20 Million Private Placement and Licensing Agreement for CLD-001",
-  "url": "https://www.morningstar.com/news/globe-newswire/9899752/calidi-biotherapeutics-announces-pricing-of-20-million-private-placement-and-signing-of-a-concurrent-licensing-agreement-for-phase-iii-ready-bgc101-in-chronic-limb-threatening-ischemia-clti",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "The stock is already up 30%, and the private placement is dilutive.",
-  "why": "AI: The stock is already up 30%, and the private placement is dilutive."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "NUR",
-  "headline": "NuRAN Wireless Inc. Announces Warrant Amendment Program",
-  "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/nuran-wireless-launches-warrant-exchange-program-to-cancel-75-of-1558333",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A warrant repricing is not a positive catalyst.",
-  "why": "AI: A warrant repricing is not a positive catalyst."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "SPAI",
   "headline": "Chardan Capital Initiates Coverage of Safe Pro Group with Neutral Rating",
   "url": "https://www.marketscreener.com/news/chardan-initiates-safe-pro-at-neutral-ce7850d3d988f620",
@@ -3998,5 +3948,55 @@
   "confidence": 10,
   "ai_view": "Expanding an apprenticeship program is immaterial to Aon's earnings.",
   "why": "AI: Expanding an apprenticeship program is immaterial to Aon's earnings."
+ },
+ {
+  "t": "2026-12-23T18:03:05+00:00",
+  "symbol": "ACGL",
+  "headline": "Arch Insurance North America Appoints D. Matthew Olsen as Head of Surety",
+  "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Appointing a division-level surety head is routine and unlikely to move the stock.",
+  "why": "AI: Appointing a division-level surety head is routine and unlikely to move the stock."
+ },
+ {
+  "t": "2026-12-23T18:03:05+00:00",
+  "symbol": "IHG",
+  "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
+  "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "This is the completion of an already-known buyback, not a new one, so it gives no new upside catalyst.",
+  "why": "AI: This is the completion of an already-known buyback, not a new one, so it gives no new upside catalyst."
+ },
+ {
+  "t": "2026-12-23T18:03:05+00:00",
+  "symbol": "RKT",
+  "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+  "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "Downgrade is of Reckitt Benckiser, not Rocket Companies (RKT); mismatched ticker and negative news.",
+  "why": "AI: Downgrade is of Reckitt Benckiser, not Rocket Companies (RKT); mismatched ticker and negative news."
+ },
+ {
+  "t": "2026-12-23T18:03:05+00:00",
+  "symbol": "CB",
+  "headline": "BofA Securities Maintains Sell Rating on Chubb Limited",
+  "url": "https://www.moomoo.com/news/post/1008407209/bofa-securities-maintains-chubb-ltd-cbus-with-sell-rating-cuts",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "BofA kept its sell rating and cut the price target, which is negative news.",
+  "why": "AI: BofA kept its sell rating and cut the price target, which is negative news."
+ },
+ {
+  "t": "2026-12-23T18:03:05+00:00",
+  "symbol": "ASML",
+  "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+  "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "House passage of new China export and servicing restrictions on DUV tools is negative for ASML.",
+  "why": "AI: House passage of new China export and servicing restrictions on DUV tools is negative for ASML."
  }
 ]
