@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "HPQ",
-  "headline": "HP Inc. Joins Shared AI License (SAIL) Foundation",
-  "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Joining a licensing foundation is immaterial.",
-  "why": "AI: Joining a licensing foundation is immaterial."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
-  "symbol": "HPQ",
-  "headline": "Novatech Named HP Commercial Channel Partner of the Year 2026",
-  "url": "https://www.prnewswire.com/news-releases/novatech-named-hp-commercial-channel-partner-of-the-year-2026-302971839.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A partner-of-the-year award is immaterial.",
-  "why": "AI: A partner-of-the-year award is immaterial."
- },
- {
-  "t": "2026-12-21T14:39:26+00:00",
   "symbol": "DDOG",
   "headline": "Oliver AI Reports Performance Benchmark Results Against Datadog",
   "url": "https://www.prnewswire.com/news-releases/oliverdb-beats-datadog-on-its-own-benchmark-delivering-twice-the-speed-at-38-lower-costs-302972018.html",
@@ -3998,5 +3978,25 @@
   "confidence": 5,
   "ai_view": "ESG award for an affiliate is not price-moving.",
   "why": "AI: ESG award for an affiliate is not price-moving."
+ },
+ {
+  "t": "2026-12-23T17:02:10+00:00",
+  "symbol": "MT",
+  "headline": "ArcelorMittal Announces Share Transactions by Significant Shareholder",
+  "url": "https://www.globenewswire.com/news-release/2026/12/23/3426872/0/en/notification-of-share-transactions-by-lumen-investments-s-%C3%A0-r-l.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "A major shareholder selling into the existing buyback to keep its stake constant is routine and not new buyback news. It should not move the price.",
+  "why": "AI: A major shareholder selling into the existing buyback to keep its stake constant is routine and not new buyback news. It should not move the price."
+ },
+ {
+  "t": "2026-12-23T17:02:10+00:00",
+  "symbol": "EQT",
+  "headline": "EQT Real Estate Acquires Panattoni Park L\u00f3dz West I",
+  "url": "https://www.finanznachrichten.de/nachrichten-aktien/eqt-ab.htm",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock.",
+  "why": "AI: The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock."
  }
 ]

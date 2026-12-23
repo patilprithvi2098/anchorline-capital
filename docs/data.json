@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T16:57:34+00:00",
+ "generated": "2026-12-23T17:02:14+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-23T16:57:34+00:00",
-  "last_run": "2026-12-23T16:57:32+00:00",
+  "last_success": "2026-12-23T17:02:14+00:00",
+  "last_run": "2026-12-23T17:02:08+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.859,
+  "spy_pct": 5.906,
   "day_pct": 0.0,
-  "spy_now": 729.815,
+  "spy_now": 730.125,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1002,
+ "skipped_total": 1004,
  "history": [
   {
    "t": "2026-12-17T14:30:00+00:00",
@@ -509,6 +509,10 @@
   },
   {
    "t": "2026-12-23T16:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-23T17:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1092,6 +1096,10 @@
   {
    "t": "2026-12-23T16:45:00Z",
    "pct": 5.866
+  },
+  {
+   "t": "2026-12-23T17:00:00Z",
+   "pct": 5.915
   }
  ],
  "positions": [],
@@ -1125,26 +1133,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "JAGX",
-   "headline": "FDA Status Update Regarding Jaguar Animal Health's Canalevia-CA1",
-   "url": "https://www.moomoo.com/stock/JAGX-US?chain_id=Name1K9-3FXPhg.1lhbto0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A108,%22f%22%3A%22www.moomoo.com%2Fcrypto%2FETHSGD-CC%22%7D",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Conditional FDA approval lapsed; bad news.",
-   "why": "AI: Conditional FDA approval lapsed; bad news."
-  },
-  {
-   "t": "2026-12-23T14:36:47+00:00",
-   "symbol": "VBIO",
-   "headline": "Valion Bio Receives Nasdaq Notice of Noncompliance",
-   "url": "https://www.moomoo.com/stock/VBIO-US?chain_id=Name1K9-3FXPhg.1lillm0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSKHY-US%2Fcommunity%22%7D",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Nasdaq noncompliance notice; negative.",
-   "why": "AI: Nasdaq noncompliance notice; negative."
-  },
   {
    "t": "2026-12-23T14:36:47+00:00",
    "symbol": "XXII",
@@ -1924,6 +1912,26 @@
    "confidence": 5,
    "ai_view": "ESG award for an affiliate is not price-moving.",
    "why": "AI: ESG award for an affiliate is not price-moving."
+  },
+  {
+   "t": "2026-12-23T17:02:10+00:00",
+   "symbol": "MT",
+   "headline": "ArcelorMittal Announces Share Transactions by Significant Shareholder",
+   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426872/0/en/notification-of-share-transactions-by-lumen-investments-s-%C3%A0-r-l.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "A major shareholder selling into the existing buyback to keep its stake constant is routine and not new buyback news. It should not move the price.",
+   "why": "AI: A major shareholder selling into the existing buyback to keep its stake constant is routine and not new buyback news. It should not move the price."
+  },
+  {
+   "t": "2026-12-23T17:02:10+00:00",
+   "symbol": "EQT",
+   "headline": "EQT Real Estate Acquires Panattoni Park L\u00f3dz West I",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/eqt-ab.htm",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock.",
+   "why": "AI: The acquisition was made by EQT Real Estate, part of Swedish EQT AB, not EQT Corp the US gas producer. It is also a small logistics deal with no relevance to the stock."
   }
  ],
  "trust": {
@@ -1936,7 +1944,7 @@
   "2026-12-19": 0.0137,
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
-  "2026-12-23": 0.3214
+  "2026-12-23": 0.3311
  },
  "events": [
   {
