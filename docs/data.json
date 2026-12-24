@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T16:00:25+00:00",
+ "generated": "2026-12-24T16:05:31+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-24T16:00:25+00:00",
-  "last_run": "2026-12-24T16:00:22+00:00",
+  "last_success": "2026-12-24T16:05:30+00:00",
+  "last_run": "2026-12-24T16:05:21+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 7.324,
+  "spy_pct": 7.284,
   "day_pct": 0.0,
-  "spy_now": 739.875,
+  "spy_now": 739.6,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1121,
+ "skipped_total": 1129,
  "history": [
   {
    "t": "2026-12-18T14:30:00+00:00",
@@ -1168,6 +1168,10 @@
   {
    "t": "2026-12-24T15:45:00Z",
    "pct": 7.327
+  },
+  {
+   "t": "2026-12-24T16:00:00Z",
+   "pct": 7.287
   }
  ],
  "positions": [],
@@ -1201,86 +1205,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "LNN",
-   "headline": "Lindsay Corporation Announces First Quarter Fiscal 2027 Financial Results",
-   "url": "https://www.moomoo.com/hans/news/post/1008390662",
-   "source": "fiscal.ai",
-   "confidence": 35,
-   "ai_view": "The story gives no beat or guidance details, so the direction is unclear.",
-   "why": "AI: The story gives no beat or guidance details, so the direction is unclear."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "HODL",
-   "headline": "SOL Strategies Files Fiscal 2026 Annual Report Disclosing Asset Sales and Liquidity Challenges",
-   "url": "https://www.newsfilecorp.com/release/330143/SOL-Strategies-Files-Fiscal-2026-Audited-Financial-Statements-Houdini-Delivers-82-of-Fourth-Quarter-Revenue",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "The report shows bigger losses and forced token sales, which is negative.",
-   "why": "AI: The report shows bigger losses and forced token sales, which is negative."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "DWTX",
-   "headline": "Dogwood Therapeutics Maintained at Buy by Maxim Group",
-   "url": "https://www.moomoo.com/ja/news/post/1008395383",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "The Buy rating was reiterated alongside a large target cut, which is negative.",
-   "why": "AI: The Buy rating was reiterated alongside a large target cut, which is negative."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "PALI",
-   "headline": "Maxim Group Cuts Palisade Bio Price Target to $4.00 From $8.00",
-   "url": "https://www.moomoo.com/hans/news/post/1008433908/what-s-moving-markets-today-wsj",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "The price target was halved, which is negative.",
-   "why": "AI: The price target was halved, which is negative."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "TELO",
-   "headline": "Maxim Group Maintains Buy Rating and Adjusts Price Target for Telomir Pharmaceuticals",
-   "url": "https://www.moomoo.com/hans/news/post/1008380565",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "A reiterated rating with a revised target is not a new positive event.",
-   "why": "AI: A reiterated rating with a revised target is not a new positive event."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "PMN",
-   "headline": "ProMIS Neurosciences Files $700 Million Mixed Shelf Registration",
-   "url": "https://www.marketscreener.com/news/promis-neurosciences-files-700-million-mixed-shelf-ce7959dad18ef023",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "A $700M shelf registration signals dilution risk.",
-   "why": "AI: A $700M shelf registration signals dilution risk."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "GPUS",
-   "headline": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Repurchase Up to $5 Million of Common Shares",
-   "url": "https://www.prnewswire.com/news-releases/latest-news-topics/artificial-intelligence/",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Already up 12.3% today; tiny penny stock.",
-   "why": "AI: Already up 12.3% today; tiny penny stock."
-  },
-  {
-   "t": "2026-12-24T14:36:23+00:00",
-   "symbol": "GRSD",
-   "headline": "Grandstand Limited Announces Strategic Review and Provides Financial Update",
-   "url": "https://financewire.com/2026/12/23/these-stocks-are-setting-up-2027-with-big-catalysts/",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Strategic review mixed with financial update of unclear quality.",
-   "why": "AI: Strategic review mixed with financial update of unclear quality."
-  },
   {
    "t": "2026-12-24T14:36:23+00:00",
    "symbol": "NMAD",
@@ -2000,6 +1924,86 @@
    "confidence": 5,
    "ai_view": "The cybersecurity breach is bad news.",
    "why": "AI: The cybersecurity breach is bad news."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "COR",
+   "headline": "Argus Adjusts Price Target on Cencora to $410 From $380",
+   "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-cencora-to-410-from-380-ce7959dbd880fe27",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Argus raised its Cencora price target to $410 from $380, but this is a modest target change from a smaller research shop, not a rating upgrade. It is unlikely to move the stock much.",
+   "why": "AI: Argus raised its Cencora price target to $410 from $380, but this is a modest target change from a smaller research shop, not a rating upgrade. It is unlikely to move the stock much."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "NVDA",
+   "headline": "NVIDIA Joins Frontier Model Forum",
+   "url": "https://www.marketscreener.com/news/nvidia-spacex-join-frontier-model-forum-as-trump-administration-seeks-stronger-ai-safety-work-ce7959dbdb89f72d",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "Joining an AI safety forum has no financial impact on NVIDIA.",
+   "why": "AI: Joining an AI safety forum has no financial impact on NVIDIA."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "ANT",
+   "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Significant Cost Efficiency",
+   "url": "https://www.techflowpost.com/en-US/newsletter/151121/jefferies-claude-opus-5-6-task-cost-down-88-percent",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Anthropic is my developer, so I am skipping this one because of that conflict of interest. Separately, the release is a product launch rather than a direct financial event, and the stock is already up 4.7% today.",
+   "why": "AI: Anthropic is my developer, so I am skipping this one because of that conflict of interest. Separately, the release is a product launch rather than a direct financial event, and the stock is already up 4.7% today."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "ECO",
+   "headline": "Okeanis Eco Tankers Corp. Announces Financial Calendar for 2026 and 2027",
+   "url": "https://www.quantisnow.com/insight/okeanis-eco-tankers-corp-financial-calendar-6840117",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The story is only a schedule of future reporting dates, so there is no new event to lift the price.",
+   "why": "AI: The story is only a schedule of future reporting dates, so there is no new event to lift the price."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "NDAQ",
+   "headline": "Nasdaq Issues Non-Compliance Notification to Maison Solutions Inc.",
+   "url": "https://www.quantisnow.com/insight/maison-solutions-inc-receives-additional-nasdaq-notification-regarding-delayed-filing-6840562",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The non-compliance notice concerns Maison Solutions, not Nasdaq's own business, so it gives no reason for NDAQ to rise.",
+   "why": "AI: The non-compliance notice concerns Maison Solutions, not Nasdaq's own business, so it gives no reason for NDAQ to rise."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "WFC",
+   "headline": "Wells Fargo Maintains Sell Rating on KB Home",
+   "url": "https://www.moomoo.com/news/post/1008515107/a-quick-look-at-today-s-ratings-for-kb-home",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The story is a Wells Fargo analyst's rating on KB Home, which says nothing about Wells Fargo's own business.",
+   "why": "AI: The story is a Wells Fargo analyst's rating on KB Home, which says nothing about Wells Fargo's own business."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "MS",
+   "headline": "Morgan Stanley Files Routine Dealing Disclosure for DCC Energy plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9943128",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "This is a routine regulatory dealing filing with no business significance.",
+   "why": "AI: This is a routine regulatory dealing filing with no business significance."
+  },
+  {
+   "t": "2026-12-24T16:05:23+00:00",
+   "symbol": "KO",
+   "headline": "Coca-Cola Launches Real-Time Caravan Tracking via Yandex Maps in Uzbekistan",
+   "url": "https://www.uzdaily.uz/en/yandex-maps-to-track-coca-colas-new-year-caravan-in-uzbekistan/",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results.",
+   "why": "AI: A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results."
   }
  ],
  "trust": {
@@ -2013,7 +2017,7 @@
   "2026-12-21": 0.4234,
   "2026-12-22": 0.4297,
   "2026-12-23": 0.3798,
-  "2026-12-24": 0.2368
+  "2026-12-24": 0.2607
  },
  "events": [
   {

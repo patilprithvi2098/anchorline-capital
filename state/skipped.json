@@ -1,86 +1,6 @@
 [
  {
   "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "SWK",
-  "headline": "Stanley Black & Decker Announces Release Date for Fourth Quarter and Full Year 2026 Earnings",
-  "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/conference-call-announcements-list/",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Just a date announcement.",
-  "why": "AI: Just a date announcement."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "MCY",
-  "headline": "Mercury Insurance Issues Holiday Liability Guidance",
-  "url": "https://www.prnewswire.com/news-releases/consumer-products-retail-latest-news/household-consumer-cosmetics-list/",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Consumer advisory, not company news.",
-  "why": "AI: Consumer advisory, not company news."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "IBRX",
-  "headline": "ImmunityBio Founder Dr. Patrick Soon-Shiong to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "url": "https://www.businesswire.com/newsroom/industry/health/oncology",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Conference participation, no news.",
-  "why": "AI: Conference participation, no news."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "MCO",
-  "headline": "Moody's Ratings Affirms Northwestern Mutual's 'Aa1' Rating",
-  "url": "https://www.prnewswire.com/news-releases/for-36th-consecutive-year-northwestern-mutual-earns-the-highest-available-financial-strength-ratings-from-all-four-major-agencies-302973012.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Routine rating affirmation of another firm.",
-  "why": "AI: Routine rating affirmation of another firm."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "HBAN",
-  "headline": "Huntington National Bank Appoints Jim Robinson as Regional President of Southeast Michigan",
-  "url": "https://www.prnewswire.com/news-releases/huntington-bank-names-jim-robinson-president-of-southeast-michigan--northwest-ohio-region-302973611.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Regional hire, immaterial.",
-  "why": "AI: Regional hire, immaterial."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "HBAN",
-  "headline": "The Huntington National Bank Acts as Sole Lender for Unifi, Inc. Credit Facility",
-  "url": "https://www.businesswire.com/newsroom/subject/funding",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Small credit facility, immaterial.",
-  "why": "AI: Small credit facility, immaterial."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "BLLN",
-  "headline": "BillionToOne Management to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-  "url": "https://www.globenewswire.com/news-release/2026/12/22/3425919/0/en/billiontoone-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Conference participation.",
-  "why": "AI: Conference participation."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "BNS",
-  "headline": "Scotia Global Asset Management Announces Estimated Year-End Cash Distributions for Scotia ETFs",
-  "url": "https://www.newswire.ca/news-releases/scotia-global-asset-management-announces-estimated-year-end-cash-distributions-for-the-scotia-etfs-894566155.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "ETF distribution notice, immaterial.",
-  "why": "AI: ETF distribution notice, immaterial."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
   "symbol": "BNS",
   "headline": "Scotiabank CEO Scott Thomson to Participate in RBC Capital Markets 2027 Canadian Bank CEO Conference",
   "url": "https://www.newswire.ca/fr/news-releases/le-president-et-chef-de-la-direction-de-la-banque-scotia-scott-thomson-prendra-la-parole-a-la-conference-des-chefs-de-direction-de-banques-canadiennes-de-2027-organisee-par-rbc-marches-des-capitaux-850275383.html",
@@ -3998,5 +3918,85 @@
   "confidence": 5,
   "ai_view": "The cybersecurity breach is bad news.",
   "why": "AI: The cybersecurity breach is bad news."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "COR",
+  "headline": "Argus Adjusts Price Target on Cencora to $410 From $380",
+  "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-cencora-to-410-from-380-ce7959dbd880fe27",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Argus raised its Cencora price target to $410 from $380, but this is a modest target change from a smaller research shop, not a rating upgrade. It is unlikely to move the stock much.",
+  "why": "AI: Argus raised its Cencora price target to $410 from $380, but this is a modest target change from a smaller research shop, not a rating upgrade. It is unlikely to move the stock much."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "NVDA",
+  "headline": "NVIDIA Joins Frontier Model Forum",
+  "url": "https://www.marketscreener.com/news/nvidia-spacex-join-frontier-model-forum-as-trump-administration-seeks-stronger-ai-safety-work-ce7959dbdb89f72d",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Joining an AI safety forum has no financial impact on NVIDIA.",
+  "why": "AI: Joining an AI safety forum has no financial impact on NVIDIA."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "ANT",
+  "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Significant Cost Efficiency",
+  "url": "https://www.techflowpost.com/en-US/newsletter/151121/jefferies-claude-opus-5-6-task-cost-down-88-percent",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Anthropic is my developer, so I am skipping this one because of that conflict of interest. Separately, the release is a product launch rather than a direct financial event, and the stock is already up 4.7% today.",
+  "why": "AI: Anthropic is my developer, so I am skipping this one because of that conflict of interest. Separately, the release is a product launch rather than a direct financial event, and the stock is already up 4.7% today."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "ECO",
+  "headline": "Okeanis Eco Tankers Corp. Announces Financial Calendar for 2026 and 2027",
+  "url": "https://www.quantisnow.com/insight/okeanis-eco-tankers-corp-financial-calendar-6840117",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The story is only a schedule of future reporting dates, so there is no new event to lift the price.",
+  "why": "AI: The story is only a schedule of future reporting dates, so there is no new event to lift the price."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "NDAQ",
+  "headline": "Nasdaq Issues Non-Compliance Notification to Maison Solutions Inc.",
+  "url": "https://www.quantisnow.com/insight/maison-solutions-inc-receives-additional-nasdaq-notification-regarding-delayed-filing-6840562",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The non-compliance notice concerns Maison Solutions, not Nasdaq's own business, so it gives no reason for NDAQ to rise.",
+  "why": "AI: The non-compliance notice concerns Maison Solutions, not Nasdaq's own business, so it gives no reason for NDAQ to rise."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "WFC",
+  "headline": "Wells Fargo Maintains Sell Rating on KB Home",
+  "url": "https://www.moomoo.com/news/post/1008515107/a-quick-look-at-today-s-ratings-for-kb-home",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The story is a Wells Fargo analyst's rating on KB Home, which says nothing about Wells Fargo's own business.",
+  "why": "AI: The story is a Wells Fargo analyst's rating on KB Home, which says nothing about Wells Fargo's own business."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "MS",
+  "headline": "Morgan Stanley Files Routine Dealing Disclosure for DCC Energy plc",
+  "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9943128",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "This is a routine regulatory dealing filing with no business significance.",
+  "why": "AI: This is a routine regulatory dealing filing with no business significance."
+ },
+ {
+  "t": "2026-12-24T16:05:23+00:00",
+  "symbol": "KO",
+  "headline": "Coca-Cola Launches Real-Time Caravan Tracking via Yandex Maps in Uzbekistan",
+  "url": "https://www.uzdaily.uz/en/yandex-maps-to-track-coca-colas-new-year-caravan-in-uzbekistan/",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results.",
+  "why": "AI: A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results."
  }
 ]
