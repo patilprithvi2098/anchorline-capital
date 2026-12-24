@@ -1,36 +1,6 @@
 [
  {
   "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "AVGO",
-  "headline": "Wells Fargo Names Broadcom a Top Pick for 2027",
-  "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Top-pick list amid sector-wide export-control selloff; headwind likely dominates.",
-  "why": "AI: Top-pick list amid sector-wide export-control selloff; headwind likely dominates."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "MATR",
-  "headline": "RBC Names Mattr Corp. as a Top 2027 Investment Idea",
-  "url": "https://news.futunn.com/hk/post/1007954947/global-equities-roundup-market-talk",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Top-idea list mention is soft opinion, not a company event.",
-  "why": "AI: Top-idea list mention is soft opinion, not a company event."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "SRFM",
-  "headline": "Surf Air Mobility Announces SurfOS Enterprise Agreement with Flexjet",
-  "url": "https://www.fidelity.com/news/article/default/202612220615BIZWIRE_USPR_____20261222_BW049810",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Contract up to $51M is meaningful but stock already up 25% today, likely priced in.",
-  "why": "AI: Contract up to $51M is meaningful but stock already up 25% today, likely priced in."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
   "symbol": "SER",
   "headline": "Roth Capital Initiates Coverage on Serina Therapeutics With Buy Rating",
   "url": "https://www.marketscreener.com/news/roth-capital-initiates-coverage-on-serina-therapeutics-with-buy-rating-ce7850d3d18ef52d",
@@ -3998,5 +3968,35 @@
   "confidence": 10,
   "ai_view": "The FCA admitted new Barclays securitized derivatives to the Official List, which is a routine administrative listing. It is not a price-moving event.",
   "why": "AI: The FCA admitted new Barclays securitized derivatives to the Official List, which is a routine administrative listing. It is not a price-moving event."
+ },
+ {
+  "t": "2026-12-24T17:05:35+00:00",
+  "symbol": "ORA",
+  "headline": "Orange and Morrison sign definitive agreements for data center joint venture in France",
+  "url": "https://www.globenewswire.com/news-release/2026/12/24/3427290/0/en/orange-orange-and-morrison-sign-definitive-agreements-for-their-data-centre-joint-venture-in-france.html",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "Orange and Morrison signed definitive agreements for a French data center JV, but no size or financial terms are given. It is unlikely to move a large telecom much, and a same-day downgrade offsets it.",
+  "why": "AI: Orange and Morrison signed definitive agreements for a French data center JV, but no size or financial terms are given. It is unlikely to move a large telecom much, and a same-day downgrade offsets it."
+ },
+ {
+  "t": "2026-12-24T17:05:35+00:00",
+  "symbol": "ORA",
+  "headline": "AlphaValue/Baader Europe downgrades Orange to Reduce",
+  "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-orange-to-reduce-ce7959dbd88ff12d",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "AlphaValue/Baader downgraded Orange to Reduce. That is negative news, and we only buy.",
+  "why": "AI: AlphaValue/Baader downgraded Orange to Reduce. That is negative news, and we only buy."
+ },
+ {
+  "t": "2026-12-24T17:05:35+00:00",
+  "symbol": "IRE",
+  "headline": "Astea Financial Restructuring Involves Shareholder Iren S.p.A.",
+  "url": "https://www.milanofinanza.it/news/reti-elettriche-la-crescita-di-dea-spa-passa-dalle-acquisizioni-il-nodo-dei-capitali-per-il-2027-202612241031312657",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Astea's restructuring reassesses Iren's 21.3% stake, which is vague and possibly negative. The stock is also already up 16.6% today, above the 8% cap.",
+  "why": "AI: Astea's restructuring reassesses Iren's 21.3% stake, which is vague and possibly negative. The stock is also already up 16.6% today, above the 8% cap."
  }
 ]
