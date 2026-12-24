@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "BNS",
-  "headline": "Scotiabank CEO Scott Thomson to Participate in RBC Capital Markets 2027 Canadian Bank CEO Conference",
-  "url": "https://www.newswire.ca/fr/news-releases/le-president-et-chef-de-la-direction-de-la-banque-scotia-scott-thomson-prendra-la-parole-a-la-conference-des-chefs-de-direction-de-banques-canadiennes-de-2027-organisee-par-rbc-marches-des-capitaux-850275383.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Conference participation.",
-  "why": "AI: Conference participation."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
-  "symbol": "BMNR",
-  "headline": "Bitmine Immersion Technologies Announces Post-Quantum Institutional Alliance",
-  "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-la-alianza-institucional-poscuantica-302973555.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Vague alliance, no financial impact.",
-  "why": "AI: Vague alliance, no financial impact."
- },
- {
-  "t": "2026-12-22T14:38:06+00:00",
   "symbol": "AVGO",
   "headline": "Wells Fargo Names Broadcom a Top Pick for 2027",
   "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for",
@@ -3998,5 +3978,25 @@
   "confidence": 30,
   "ai_view": "A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results.",
   "why": "AI: A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results."
+ },
+ {
+  "t": "2026-12-24T16:33:06+00:00",
+  "symbol": "DEO",
+  "headline": "Diageo India Opens Applications for 2027 World Class Bartending Competition",
+  "url": "https://www.prnewswire.com/in/news-releases/world-class-by-diageo-returns-in-2027-with-more-to-discover-across-south-asias-cocktail-scene-302974793.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Diageo India opening applications for a bartending competition is a routine marketing event. It is not material to the share price.",
+  "why": "AI: Diageo India opening applications for a bartending competition is a routine marketing event. It is not material to the share price."
+ },
+ {
+  "t": "2026-12-24T16:33:06+00:00",
+  "symbol": "BCS",
+  "headline": "Barclays Bank PLC Securities Admitted to Official List by FCA",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70464440-financial-conduct-authority-notice-of-admission-to-the-official-list-015.htm",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The FCA admitted new Barclays securitized derivatives to the Official List, which is a routine administrative listing. It is not a price-moving event.",
+  "why": "AI: The FCA admitted new Barclays securitized derivatives to the Official List, which is a routine administrative listing. It is not a price-moving event."
  }
 ]
