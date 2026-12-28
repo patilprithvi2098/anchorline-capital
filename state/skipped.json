@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-23T14:36:47+00:00",
-  "symbol": "LIND",
-  "headline": "Lindblad Expeditions Announces Addition of Two New Expedition Ships",
-  "url": "https://www.newswire.ca/news-releases/lindblad-expeditions-expands-fleet-with-new-purpose-built-polar-class-expedition-ships-819938254.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Charters for two ships add long-term capacity but are not a near-term catalyst.",
-  "why": "AI: Charters for two ships add long-term capacity but are not a near-term catalyst."
- },
- {
-  "t": "2026-12-23T14:36:47+00:00",
-  "symbol": "WWD",
-  "headline": "Woodward, Inc. Completes Sale of Woodward HRT, Inc. Product Lines",
-  "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Completion of a previously announced ~$240M product line sale; small and already known.",
-  "why": "AI: Completion of a previously announced ~$240M product line sale; small and already known."
- },
- {
-  "t": "2026-12-23T14:36:47+00:00",
   "symbol": "TDG",
   "headline": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
   "url": "https://pressreleasehub.pa.media/article/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-92423.html",
@@ -3998,5 +3978,25 @@
   "confidence": 5,
   "ai_view": "ECARX received a Nasdaq notice for falling below the $1.00 minimum bid price. This is negative news, not a reason for the price to rise.",
   "why": "AI: ECARX received a Nasdaq notice for falling below the $1.00 minimum bid price. This is negative news, not a reason for the price to rise."
+ },
+ {
+  "t": "2026-12-28T18:04:04+00:00",
+  "symbol": "LIVN",
+  "headline": "LivaNova PLC to Present at 45th Annual J.P. Morgan Healthcare Conference",
+  "url": "https://ayondo.com/en/bwr/GB00BYMT0J19/livanova/livanova-to-present-at-jp-morgan-healthcare-conference-in-january-20261228850488r1",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine announcement of a future conference presentation with no new financial or business news, so no catalyst to lift the price today.",
+  "why": "AI: Routine announcement of a future conference presentation with no new financial or business news, so no catalyst to lift the price today."
+ },
+ {
+  "t": "2026-12-28T18:04:04+00:00",
+  "symbol": "SAP",
+  "headline": "BlackRock, Inc. Increases Voting Rights in SAP SE",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-sap-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854623",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A routine regulatory filing showing BlackRock's voting stake rose to 6.66%, which is passive index ownership and not a company-level catalyst.",
+  "why": "AI: A routine regulatory filing showing BlackRock's voting stake rose to 6.66%, which is passive index ownership and not a company-level catalyst."
  }
 ]
