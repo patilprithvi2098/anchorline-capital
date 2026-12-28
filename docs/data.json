@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T15:30:03+00:00",
+ "generated": "2026-12-28T15:34:45+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-28T15:30:01+00:00",
-  "last_run": "2026-12-28T15:29:56+00:00",
+  "last_success": "2026-12-28T15:34:45+00:00",
+  "last_run": "2026-12-28T15:34:36+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.925,
+  "spy_pct": 6.923,
   "day_pct": 0.0,
-  "spy_now": 737.37,
+  "spy_now": 737.17,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1257,
+ "skipped_total": 1261,
  "history": [
   {
    "t": "2026-12-22T14:30:00+00:00",
@@ -1056,6 +1056,10 @@
   {
    "t": "2026-12-28T15:15:00Z",
    "pct": 6.952
+  },
+  {
+   "t": "2026-12-28T15:30:00Z",
+   "pct": 6.924
   }
  ],
  "positions": [],
@@ -1089,46 +1093,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "HSHP",
-   "headline": "Himalaya Shipping Ltd. Issues Shareholder Disclosure Notification",
-   "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Routine shareholding notice.",
-   "why": "AI: Routine shareholding notice."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "BNR",
-   "headline": "Brenntag SE Receives Notification of Major Holdings from BlackRock, Inc.",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-brenntag-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854152",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Routine holdings notification; the stock is down.",
-   "why": "AI: Routine holdings notification; the stock is down."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "NDAQ",
-   "headline": "Nasdaq Issues Non-Compliance Notice to ECARX Holdings Inc.",
-   "url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Notice concerning another company; irrelevant to Nasdaq.",
-   "why": "AI: Notice concerning another company; irrelevant to Nasdaq."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "ANT",
-   "headline": "Anthropic, PBC Announces Granting of Subscription Rights",
-   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261228001131",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Subscription rights issuance is dilutive.",
-   "why": "AI: Subscription rights issuance is dilutive."
-  },
   {
    "t": "2026-12-28T14:37:30+00:00",
    "symbol": "NEO",
@@ -1888,6 +1852,46 @@
    "confidence": 5,
    "ai_view": "Charity fundraising is immaterial.",
    "why": "AI: Charity fundraising is immaterial."
+  },
+  {
+   "t": "2026-12-28T15:34:41+00:00",
+   "symbol": "DRTS",
+   "headline": "Alpha Tau Medical Receives Marketing Approval for Alpha DaRT in Israel for Pancreatic Cancer",
+   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The Israeli marketing approval is a real event, but the stock is already up 8.0% today, so the move is likely priced in. Israel is also a small market.",
+   "why": "AI: The Israeli marketing approval is a real event, but the stock is already up 8.0% today, so the move is likely priced in. Israel is also a small market."
+  },
+  {
+   "t": "2026-12-28T15:34:41+00:00",
+   "symbol": "ITRN",
+   "headline": "Ituran Location and Control Ltd. to Present at the 29th Annual Needham Growth Conference",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261228ln26972/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Conference participation is routine and not a price-moving event.",
+   "why": "AI: Conference participation is routine and not a price-moving event."
+  },
+  {
+   "t": "2026-12-28T15:34:41+00:00",
+   "symbol": "VIST",
+   "headline": "Vista Energy, S.A.B. de C.V. Files Form 6-K with the SEC",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/oel-gas.htm",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "A generic 6-K filing with no disclosed content gives no catalyst.",
+   "why": "AI: A generic 6-K filing with no disclosed content gives no catalyst."
+  },
+  {
+   "t": "2026-12-28T15:34:41+00:00",
+   "symbol": "SPOT",
+   "headline": "Fast Moving Consumer Goods, Inc. Sponsors 'Behind The Bottle' Podcast Episode on Spotify",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476016-behind-the-bottle-caliente-spirits-fest-podcast-now-streaming-on-spotify-sponsored-by-fast-moving-consumer-goods-inc-200.htm",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "A third party sponsoring a podcast episode is immaterial to Spotify.",
+   "why": "AI: A third party sponsoring a podcast episode is immaterial to Spotify."
   }
  ],
  "trust": {
@@ -1902,7 +1906,7 @@
   "2026-12-22": 0.4297,
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
-  "2026-12-28": 0.2798
+  "2026-12-28": 0.2933
  },
  "events": [
   {

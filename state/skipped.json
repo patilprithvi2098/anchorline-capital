@@ -1,46 +1,6 @@
 [
  {
   "t": "2026-12-22T17:04:02+00:00",
-  "symbol": "ALV",
-  "headline": "Autoliv Price Target Reduced by Analyst",
-  "url": "https://www.moomoo.com/hant/news/post/1008314471",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "The analyst cut the price target from $135 to $130, which is negative.",
-  "why": "AI: The analyst cut the price target from $135 to $130, which is negative."
- },
- {
-  "t": "2026-12-22T17:04:02+00:00",
-  "symbol": "ING",
-  "headline": "ING Bank \u015al\u0105ski S.A. Completes 8th Tranche of Share Buy-Back Program",
-  "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-292026-informacje-dotyczace-odkupu-viii-transzy-akcji-wlasnych",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Routine buyback tranche at ING's Polish unit, only 13,600 shares; immaterial to ING.",
-  "why": "AI: Routine buyback tranche at ING's Polish unit, only 13,600 shares; immaterial to ING."
- },
- {
-  "t": "2026-12-22T17:04:02+00:00",
-  "symbol": "ENO",
-  "headline": "AlphaValue/Baader Europe Reiterates Sell Rating on Elecnor, S.A.",
-  "url": "https://de.marketscreener.com/kurs/aktie/ELECNOR-S-A-4011267/news/Elecnor-S-A-AlphaValue-Baader-Europe-bekraftigt-seine-Verkaufsbewertung-54999536/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "Reiterated sell rating is negative and old news, and the ticker may be mismatched.",
-  "why": "AI: Reiterated sell rating is negative and old news, and the ticker may be mismatched."
- },
- {
-  "t": "2026-12-22T17:04:02+00:00",
-  "symbol": "CAST",
-  "headline": "Capricorn Discloses New Short Position in Castellum AB",
-  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_cf6dba38-6a22-48c1-8c99-701545cbbed2",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "A new short position is bearish, and the ticker may be mismatched.",
-  "why": "AI: A new short position is bearish, and the ticker may be mismatched."
- },
- {
-  "t": "2026-12-22T17:04:02+00:00",
   "symbol": "VCRE",
   "headline": "Voleon Capital Discloses New Short Position in Vicore Pharma",
   "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_438e5449-d22f-4d0b-a84a-0e8a2a82352c",
@@ -3998,5 +3958,45 @@
   "confidence": 5,
   "ai_view": "Charity fundraising is immaterial.",
   "why": "AI: Charity fundraising is immaterial."
+ },
+ {
+  "t": "2026-12-28T15:34:41+00:00",
+  "symbol": "DRTS",
+  "headline": "Alpha Tau Medical Receives Marketing Approval for Alpha DaRT in Israel for Pancreatic Cancer",
+  "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The Israeli marketing approval is a real event, but the stock is already up 8.0% today, so the move is likely priced in. Israel is also a small market.",
+  "why": "AI: The Israeli marketing approval is a real event, but the stock is already up 8.0% today, so the move is likely priced in. Israel is also a small market."
+ },
+ {
+  "t": "2026-12-28T15:34:41+00:00",
+  "symbol": "ITRN",
+  "headline": "Ituran Location and Control Ltd. to Present at the 29th Annual Needham Growth Conference",
+  "url": "https://www.morningstar.com/news/pr-newswire/20261228ln26972/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Conference participation is routine and not a price-moving event.",
+  "why": "AI: Conference participation is routine and not a price-moving event."
+ },
+ {
+  "t": "2026-12-28T15:34:41+00:00",
+  "symbol": "VIST",
+  "headline": "Vista Energy, S.A.B. de C.V. Files Form 6-K with the SEC",
+  "url": "https://www.finanznachrichten.de/nachrichten-branche/oel-gas.htm",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "A generic 6-K filing with no disclosed content gives no catalyst.",
+  "why": "AI: A generic 6-K filing with no disclosed content gives no catalyst."
+ },
+ {
+  "t": "2026-12-28T15:34:41+00:00",
+  "symbol": "SPOT",
+  "headline": "Fast Moving Consumer Goods, Inc. Sponsors 'Behind The Bottle' Podcast Episode on Spotify",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476016-behind-the-bottle-caliente-spirits-fest-podcast-now-streaming-on-spotify-sponsored-by-fast-moving-consumer-goods-inc-200.htm",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "A third party sponsoring a podcast episode is immaterial to Spotify.",
+  "why": "AI: A third party sponsoring a podcast episode is immaterial to Spotify."
  }
 ]
