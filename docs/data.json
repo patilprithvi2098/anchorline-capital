@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T16:58:50+00:00",
+ "generated": "2026-12-28T17:03:32+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-28T16:58:50+00:00",
-  "last_run": "2026-12-28T16:58:47+00:00",
+  "last_success": "2026-12-28T17:03:32+00:00",
+  "last_run": "2026-12-28T17:03:22+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.971,
+  "spy_pct": 6.939,
   "day_pct": 0.0,
-  "spy_now": 737.48,
+  "spy_now": 737.255,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1263,
+ "skipped_total": 1270,
  "history": [
   {
    "t": "2026-12-22T14:30:00+00:00",
@@ -353,6 +353,10 @@
   },
   {
    "t": "2026-12-28T16:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-28T17:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1099,7 +1103,11 @@
   },
   {
    "t": "2026-12-28T16:45:00Z",
-   "pct": 6.969
+   "pct": 6.996
+  },
+  {
+   "t": "2026-12-28T17:00:00Z",
+   "pct": 6.943
   }
  ],
  "positions": [],
@@ -1133,76 +1141,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "HPQ",
-   "headline": "Bechtle Wins Dataport Framework Contract with HP Inc. as Technology Partner",
-   "url": "https://www.finanzen.net/nachricht/aktien/bechtle-gewinnt-hardware-ausschreibung-von-dataport-16134569",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "HP is only technology partner on Bechtle's contract; immaterial to HP's size.",
-   "why": "AI: HP is only technology partner on Bechtle's contract; immaterial to HP's size."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "AMZN",
-   "headline": "Amazon Integrates AI Shopping Assistants on Platform",
-   "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Product feature, unlikely to move a megacap.",
-   "why": "AI: Product feature, unlikely to move a megacap."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "SKHY",
-   "headline": "SK hynix Finalizes Branding and Development for Next-Generation 3D-Stacked DRAM",
-   "url": "https://www.moomoo.com/news/post/1008643513/sk-hynix-finalizes-shbm-technology-to-seize-the-next-high",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Branding/development update, not material near term.",
-   "why": "AI: Branding/development update, not material near term."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "HSBC",
-   "headline": "HSBC Holdings Repurchases Over 870,000 Shares",
-   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Routine daily buyback execution under existing program.",
-   "why": "AI: Routine daily buyback execution under existing program."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "NMR",
-   "headline": "Marex Agrees to Acquire Nomura Subsidiary Laser Digital",
-   "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Nomura is selling a small digital-asset subsidiary to Marex. The unit is immaterial to Nomura's size and no price is disclosed, so little upside is expected.",
-   "why": "AI: Nomura is selling a small digital-asset subsidiary to Marex. The unit is immaterial to Nomura's size and no price is disclosed, so little upside is expected."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "PFGC",
-   "headline": "Kaskela Law LLC Announces Investigation into Performance Food Group Company",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/28/performance-food-group-co-pfgc-stockholder-alert-kaskela-law-investigation-on",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Routine law firm investigation; no positive catalyst.",
-   "why": "AI: Routine law firm investigation; no positive catalyst."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "NHC",
-   "headline": "Kaskela Law LLC Announces Investigation into National HealthCare Corporation",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/28/national-healthcare-nhc-stockholder-alert-kaskela-law-investigation-on-behalf-of",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Routine law firm investigation; no positive catalyst.",
-   "why": "AI: Routine law firm investigation; no positive catalyst."
-  },
   {
    "t": "2026-12-28T14:37:30+00:00",
    "symbol": "FAF",
@@ -1932,6 +1870,76 @@
    "confidence": 35,
    "ai_view": "Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it.",
    "why": "AI: Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "SRG",
+   "headline": "Snam S.p.A. Agrees to Sell Bioenerys Agri to F2i and Femo Gas Consortium",
+   "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Snam is selling Bioenerys Agri for \u20ac429M, a small portfolio deal unlikely to drive a rally. The stock is already down 5.4% today.",
+   "why": "AI: Snam is selling Bioenerys Agri for \u20ac429M, a small portfolio deal unlikely to drive a rally. The stock is already down 5.4% today."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "BC",
+   "headline": "Banca Akros Maintains 'Accumulate' Rating and \u20ac100 Target Price for Brunello Cucinelli",
+   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-b-cucinelli-akros-conferma-tp-a-100-euro-202612281540014961",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "Banca Akros only reaffirmed its existing rating and target, so this is not new news. The ticker may also be mismatched.",
+   "why": "AI: Banca Akros only reaffirmed its existing rating and target, so this is not new news. The ticker may also be mismatched."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "SPG",
+   "headline": "Springer Nature Reports Cybersecurity Incident and System Shutdown",
+   "url": "https://www.nasdaq.com/articles/springer-nature-temporarily-shuts-down-publishing-platforms-owing-cybersecurity-incident",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The story is about Springer Nature, not the ticker SPG, and it reports bad news (a cyber incident), so the symbol looks mismatched.",
+   "why": "AI: The story is about Springer Nature, not the ticker SPG, and it reports bad news (a cyber incident), so the symbol looks mismatched."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "AMUN",
+   "headline": "Amundi SA Discloses Change in Voting Rights in Deutsche Bank AG",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-deutsche-bank-ag-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854624",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine voting-rights threshold filing with no price catalyst.",
+   "why": "AI: This is a routine voting-rights threshold filing with no price catalyst."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "SAX",
+   "headline": "UBS Group AG Increases Voting Rights in Str\u00f6er SE & Co. KGaA",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-stroeer-se-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854591",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "UBS raising its voting stake to 5.85% is a routine disclosure, likely tied to trading or custody, and not a company event.",
+   "why": "AI: UBS raising its voting stake to 5.85% is a routine disclosure, likely tied to trading or custody, and not a company event."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "FTK",
+   "headline": "flatexDEGIRO SE Reports Weekly Share Buyback Activity",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-1036854613",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The company bought back only 330 shares under its existing program, which is immaterial.",
+   "why": "AI: The company bought back only 330 shares under its existing program, which is immaterial."
+  },
+  {
+   "t": "2026-12-28T17:03:26+00:00",
+   "symbol": "CBK",
+   "headline": "Commerzbank AG: Notification of Major Holdings by Morgan Stanley",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-commerzbank-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854115",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine major-holdings notice for Morgan Stanley with no catalyst.",
+   "why": "AI: This is a routine major-holdings notice for Morgan Stanley with no catalyst."
   }
  ],
  "trust": {
@@ -1946,7 +1954,7 @@
   "2026-12-22": 0.4297,
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
-  "2026-12-28": 0.308
+  "2026-12-28": 0.3295
  },
  "events": [
   {

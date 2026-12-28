@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-22T17:36:30+00:00",
-  "symbol": "BORR",
-  "headline": "Morgan Stanley Adjusts Investment Rating for Borr Drilling",
-  "url": "https://www.moomoo.com/ja/news/post/1008200259",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "The story says Morgan Stanley adjusted its rating but gives no direction or target. It could be a downgrade, and the stock is slightly down today, so there is no clear upside catalyst.",
-  "why": "AI: The story says Morgan Stanley adjusted its rating but gives no direction or target. It could be a downgrade, and the stock is slightly down today, so there is no clear upside catalyst."
- },
- {
-  "t": "2026-12-22T17:36:30+00:00",
-  "symbol": "DOLE",
-  "headline": "Dole plc to Participate in the Stephens Annual Investment Conference",
-  "url": "https://ceo.ca/newsroom?id=6a6ab64232d7",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price.",
-  "why": "AI: Dole is only scheduled to attend an investor conference. That is routine and has no fundamental news likely to lift the price."
- },
- {
-  "t": "2026-12-22T18:04:32+00:00",
-  "symbol": "JAZZ",
-  "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_8dc3f858-e903-4993-8444-4fc9294bd2be",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Routine announcement of a conference appearance. There is no new company-level catalyst.",
-  "why": "AI: Routine announcement of a conference appearance. There is no new company-level catalyst."
- },
- {
-  "t": "2026-12-22T18:04:32+00:00",
-  "symbol": "SU",
-  "headline": "Jefferies Maintains 'Buy' Rating on Schneider Electric",
-  "url": "https://www.finanzen.ch/analyse/schneider-electric-buy-1125662",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "The story is about Schneider Electric, not Suncor (SU), so the ticker is mismatched. A maintained rating is also not a new catalyst.",
-  "why": "AI: The story is about Schneider Electric, not Suncor (SU), so the ticker is mismatched. A maintained rating is also not a new catalyst."
- },
- {
-  "t": "2026-12-22T18:04:32+00:00",
-  "symbol": "AAL",
-  "headline": "Chilean Regulator Takes Legal Action Against Anglo American Over Environmental Concerns",
-  "url": "https://www.marketscreener.com/news/anglo-american-shares-fall-after-chile-files-criminal-complaint-over-mine-spills-ce7959dad98eff2c",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "The story is about Anglo American, not American Airlines (AAL), so the ticker is mismatched. The news is also negative.",
-  "why": "AI: The story is about Anglo American, not American Airlines (AAL), so the ticker is mismatched. The news is also negative."
- },
- {
-  "t": "2026-12-23T14:36:47+00:00",
-  "symbol": "ONDS",
-  "headline": "Ondas Inc. Awarded \u20ac55 Million Contract for Special Mission Aircraft Systems",
-  "url": "https://news.futunn.com/post/1008155389/ondas-secures-approximately-60-million-contract-from-european-nato-member",
-  "source": "fiscal.ai",
-  "confidence": 60,
-  "ai_view": "Ondas won a roughly \u20ac55 million contract for ISR and missile-protection aircraft systems. That is large relative to a small-cap company and should lift the stock, which is only up 1.7% so far.",
-  "why": "Limit: price under $5"
- },
- {
-  "t": "2026-12-23T14:36:47+00:00",
-  "symbol": "CHDN",
-  "headline": "Churchill Downs Incorporated Announces Agreements to Sell Two Casino Resorts for $940 Million",
-  "url": "https://www.globenewswire.com/news-release/2026/12/23/3426685/12388/en/churchill-downs-incorporated-announces-agreements-to-sell-terre-haute-casino-resort-and-del-lago-resort-casino-to-clairvest-group-inc-for-940-million.html",
-  "source": "fiscal.ai",
-  "confidence": 50,
-  "ai_view": "$940M casino sale is meaningful but stock already up 2.9%, likely priced in; asset sale effect unclear.",
-  "why": "AI: $940M casino sale is meaningful but stock already up 2.9%, likely priced in; asset sale effect unclear."
- },
- {
   "t": "2026-12-23T14:36:47+00:00",
   "symbol": "ZETA",
   "headline": "Citigroup Raises Price Target for Zeta Global Holdings Corp.",
@@ -3998,5 +3928,75 @@
   "confidence": 35,
   "ai_view": "Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it.",
   "why": "AI: Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "SRG",
+  "headline": "Snam S.p.A. Agrees to Sell Bioenerys Agri to F2i and Femo Gas Consortium",
+  "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Snam is selling Bioenerys Agri for \u20ac429M, a small portfolio deal unlikely to drive a rally. The stock is already down 5.4% today.",
+  "why": "AI: Snam is selling Bioenerys Agri for \u20ac429M, a small portfolio deal unlikely to drive a rally. The stock is already down 5.4% today."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "BC",
+  "headline": "Banca Akros Maintains 'Accumulate' Rating and \u20ac100 Target Price for Brunello Cucinelli",
+  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-b-cucinelli-akros-conferma-tp-a-100-euro-202612281540014961",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Banca Akros only reaffirmed its existing rating and target, so this is not new news. The ticker may also be mismatched.",
+  "why": "AI: Banca Akros only reaffirmed its existing rating and target, so this is not new news. The ticker may also be mismatched."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "SPG",
+  "headline": "Springer Nature Reports Cybersecurity Incident and System Shutdown",
+  "url": "https://www.nasdaq.com/articles/springer-nature-temporarily-shuts-down-publishing-platforms-owing-cybersecurity-incident",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "The story is about Springer Nature, not the ticker SPG, and it reports bad news (a cyber incident), so the symbol looks mismatched.",
+  "why": "AI: The story is about Springer Nature, not the ticker SPG, and it reports bad news (a cyber incident), so the symbol looks mismatched."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "AMUN",
+  "headline": "Amundi SA Discloses Change in Voting Rights in Deutsche Bank AG",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-deutsche-bank-ag-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854624",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine voting-rights threshold filing with no price catalyst.",
+  "why": "AI: This is a routine voting-rights threshold filing with no price catalyst."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "SAX",
+  "headline": "UBS Group AG Increases Voting Rights in Str\u00f6er SE & Co. KGaA",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-stroeer-se-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036854591",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "UBS raising its voting stake to 5.85% is a routine disclosure, likely tied to trading or custody, and not a company event.",
+  "why": "AI: UBS raising its voting stake to 5.85% is a routine disclosure, likely tied to trading or custody, and not a company event."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "FTK",
+  "headline": "flatexDEGIRO SE Reports Weekly Share Buyback Activity",
+  "url": "https://www.finanzen.at/nachrichten/aktien/eqs-cms-flatexdegiro-se-veroeffentlichung-einer-kapitalmarktinformation-1036854613",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "The company bought back only 330 shares under its existing program, which is immaterial.",
+  "why": "AI: The company bought back only 330 shares under its existing program, which is immaterial."
+ },
+ {
+  "t": "2026-12-28T17:03:26+00:00",
+  "symbol": "CBK",
+  "headline": "Commerzbank AG: Notification of Major Holdings by Morgan Stanley",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-commerzbank-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854115",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine major-holdings notice for Morgan Stanley with no catalyst.",
+  "why": "AI: This is a routine major-holdings notice for Morgan Stanley with no catalyst."
  }
 ]
