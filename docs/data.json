@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T17:31:11+00:00",
+ "generated": "2026-12-28T17:35:50+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-28T17:31:11+00:00",
-  "last_run": "2026-12-28T17:31:07+00:00",
+  "last_success": "2026-12-28T17:35:50+00:00",
+  "last_run": "2026-12-28T17:35:44+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.965,
+  "spy_pct": 6.944,
   "day_pct": 0.0,
-  "spy_now": 737.44,
+  "spy_now": 737.345,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1270,
+ "skipped_total": 1272,
  "history": [
   {
    "t": "2026-12-22T14:30:00+00:00",
@@ -1123,7 +1123,7 @@
   },
   {
    "t": "2026-12-28T17:30:00Z",
-   "pct": 6.965
+   "pct": 6.946
   }
  ],
  "positions": [],
@@ -1157,26 +1157,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "FAF",
-   "headline": "Kaskela Law LLC Announces Investigation into First American Financial Corporation",
-   "url": "https://stockhouse.com/news/press-releases/2026/12/28/first-american-faf-stockholder-alert-kaskela-law-investigation-on-behalf-of-long",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Routine law firm investigation; no positive catalyst.",
-   "why": "AI: Routine law firm investigation; no positive catalyst."
-  },
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "LUV",
-   "headline": "Southwest Airlines Adjusts Flight Operations Following Cuban Airspace Closure",
-   "url": "https://www.finanzen.at/nachrichten/aktien/kuba-angriff-flugverkehr-nach-und-ueber-kuba-ins-stocken-gebracht-1036854200",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Schedule changes from Cuban airspace closure are mildly negative.",
-   "why": "AI: Schedule changes from Cuban airspace closure are mildly negative."
-  },
   {
    "t": "2026-12-28T14:37:30+00:00",
    "symbol": "NRXP",
@@ -1956,6 +1936,26 @@
    "confidence": 20,
    "ai_view": "This is a routine major-holdings notice for Morgan Stanley with no catalyst.",
    "why": "AI: This is a routine major-holdings notice for Morgan Stanley with no catalyst."
+  },
+  {
+   "t": "2026-12-28T17:35:47+00:00",
+   "symbol": "PDD",
+   "headline": "PDD Holdings Inc. Insider Files Form 144",
+   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27515503",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "An executive filed a Form 144 for a proposed share sale. Insider selling is not a positive catalyst.",
+   "why": "AI: An executive filed a Form 144 for a proposed share sale. Insider selling is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-28T17:35:47+00:00",
+   "symbol": "ECX",
+   "headline": "ECARX Receives Nasdaq Minimum Bid Price Notification",
+   "url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "ECARX received a Nasdaq notice for falling below the $1.00 minimum bid price. This is negative news, not a reason for the price to rise.",
+   "why": "AI: ECARX received a Nasdaq notice for falling below the $1.00 minimum bid price. This is negative news, not a reason for the price to rise."
   }
  ],
  "trust": {
@@ -1970,7 +1970,7 @@
   "2026-12-22": 0.4297,
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
-  "2026-12-28": 0.3295
+  "2026-12-28": 0.3389
  },
  "events": [
   {
