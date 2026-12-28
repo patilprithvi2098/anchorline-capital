@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T15:58:05+00:00",
+ "generated": "2026-12-28T16:02:45+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-28T15:58:04+00:00",
-  "last_run": "2026-12-28T15:57:59+00:00",
+  "last_success": "2026-12-28T16:02:45+00:00",
+  "last_run": "2026-12-28T16:02:37+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.754,
+  "spy_pct": 6.751,
   "day_pct": 0.0,
-  "spy_now": 735.98,
+  "spy_now": 736.07,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1261,
+ "skipped_total": 1262,
  "history": [
   {
    "t": "2026-12-22T14:30:00+00:00",
@@ -337,6 +337,10 @@
   },
   {
    "t": "2026-12-28T15:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-28T16:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1068,6 +1072,10 @@
   {
    "t": "2026-12-28T15:45:00Z",
    "pct": 6.754
+  },
+  {
+   "t": "2026-12-28T16:00:00Z",
+   "pct": 6.767
   }
  ],
  "positions": [],
@@ -1101,16 +1109,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-28T14:37:30+00:00",
-   "symbol": "NEO",
-   "headline": "NeoGenomics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-   "url": "https://finviz.com/news/436494/neogenomics-to-participate-in-the-45th-annual-jp-morgan-healthcare-conference",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Conference participation, no new information.",
-   "why": "AI: Conference participation, no new information."
-  },
   {
    "t": "2026-12-28T14:37:30+00:00",
    "symbol": "SNEX",
@@ -1900,6 +1898,16 @@
    "confidence": 5,
    "ai_view": "A third party sponsoring a podcast episode is immaterial to Spotify.",
    "why": "AI: A third party sponsoring a podcast episode is immaterial to Spotify."
+  },
+  {
+   "t": "2026-12-28T16:02:42+00:00",
+   "symbol": "CRWD",
+   "headline": "CrowdStrike Named a Frost Radar\u2122 Visionary Leader in Exposure Discovery, Assessment, and Prioritization",
+   "url": "https://www.morningstar.com/news/business-wire",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "The story is an industry-report recognition (Frost Radar Visionary Leader), which is promotional and not a material financial event. It is unlikely to lift the price beyond the S&P 500.",
+   "why": "AI: The story is an industry-report recognition (Frost Radar Visionary Leader), which is promotional and not a material financial event. It is unlikely to lift the price beyond the S&P 500."
   }
  ],
  "trust": {
@@ -1914,7 +1922,7 @@
   "2026-12-22": 0.4297,
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
-  "2026-12-28": 0.2933
+  "2026-12-28": 0.3006
  },
  "events": [
   {
