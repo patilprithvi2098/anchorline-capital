@@ -1,15 +1,5 @@
 [
  {
-  "t": "2026-12-22T17:04:02+00:00",
-  "symbol": "BSP",
-  "headline": "Bending Spoons S.p.A. General Counsel Sells Shares",
-  "url": "https://news.futunn.com/hk/post/1008035270/bending-spoons-sp-a-insider-sold-shares-worth-913676-according",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "The General Counsel sold about $914K of shares, which is not a positive catalyst.",
-  "why": "AI: The General Counsel sold about $914K of shares, which is not a positive catalyst."
- },
- {
   "t": "2026-12-22T17:36:30+00:00",
   "symbol": "BORR",
   "headline": "Morgan Stanley Adjusts Investment Rating for Borr Drilling",
@@ -3998,5 +3988,15 @@
   "confidence": 30,
   "ai_view": "The story is an industry-report recognition (Frost Radar Visionary Leader), which is promotional and not a material financial event. It is unlikely to lift the price beyond the S&P 500.",
   "why": "AI: The story is an industry-report recognition (Frost Radar Visionary Leader), which is promotional and not a material financial event. It is unlikely to lift the price beyond the S&P 500."
+ },
+ {
+  "t": "2026-12-28T16:35:25+00:00",
+  "symbol": "AFRI",
+  "headline": "Forafric Global Completes Acquisition of AL NASR Industries & Systems",
+  "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612280701BIZWIRE_USPR_____20261228_BW894881",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it.",
+  "why": "AI: Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it."
  }
 ]
