@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "VST",
-  "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
-  "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "The lease was signed by a company in which Vistra holds only a 5% stake, so the effect on VST is indirect.",
-  "why": "AI: The lease was signed by a company in which Vistra holds only a 5% stake, so the effect on VST is indirect."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "NVDA",
-  "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
-  "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap",
-  "source": "fiscal.ai",
-  "confidence": 20,
-  "ai_view": "Stricter supply chain controls are not a revenue catalyst.",
-  "why": "AI: Stricter supply chain controls are not a revenue catalyst."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
   "symbol": "CNQ",
   "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
   "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
@@ -3998,5 +3978,25 @@
   "confidence": 2,
   "ai_view": "Move to OTC is negative.",
   "why": "AI: Move to OTC is negative."
+ },
+ {
+  "t": "2026-12-29T15:32:32+00:00",
+  "symbol": "LSAK",
+  "headline": "Lesaka Technologies, Inc. Commences Share Repurchase Program",
+  "url": "https://www.globenewswire.com/news-release/2026/12/29/3427975/0/en/lesaka-commences-share-repurchase-program.html",
+  "source": "fiscal.ai",
+  "confidence": 45,
+  "ai_view": "Lesaka has begun repurchasing under an existing $15M authorization. The buyback is not new, so the news is incremental, and the stock is already up 2.4%.",
+  "why": "AI: Lesaka has begun repurchasing under an existing $15M authorization. The buyback is not new, so the news is incremental, and the stock is already up 2.4%."
+ },
+ {
+  "t": "2026-12-29T15:32:32+00:00",
+  "symbol": "BWAY",
+  "headline": "BrainsWay Announces Strategic Collaboration and Multisystem Orders with Anchor Minds Health Solutions and Freedom Behavioral Health Solutions",
+  "url": "https://www.globenewswire.com/news-release/2026/12/29/3428008/17676/en/brainsway-announces-strategic-collaboration-and-multisystem-orders-with-anchor-minds-health-solutions-and-freedom-behavioral-health-solutions.html",
+  "source": "fiscal.ai",
+  "confidence": 42,
+  "ai_view": "BrainsWay announced multisystem Deep TMS orders from two small clinic groups, with no deal size disclosed. These look like routine sales orders, and the stock is down 3.1% today.",
+  "why": "AI: BrainsWay announced multisystem Deep TMS orders from two small clinic groups, with no deal size disclosed. These look like routine sales orders, and the stock is down 3.1% today."
  }
 ]
