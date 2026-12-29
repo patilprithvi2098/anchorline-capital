@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T16:00:16+00:00",
+ "generated": "2026-12-29T16:05:01+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-29T16:00:16+00:00",
-  "last_run": "2026-12-29T16:00:13+00:00",
+  "last_success": "2026-12-29T16:05:01+00:00",
+  "last_run": "2026-12-29T16:04:49+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.806,
+  "spy_pct": 6.82,
   "day_pct": 0.0,
-  "spy_now": 736.34,
+  "spy_now": 736.46,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1384,
+ "skipped_total": 1397,
  "history": [
   {
    "t": "2026-12-23T14:30:00+00:00",
@@ -1184,6 +1184,10 @@
   {
    "t": "2026-12-29T15:45:00Z",
    "pct": 6.809
+  },
+  {
+   "t": "2026-12-29T16:00:00Z",
+   "pct": 6.823
   }
  ],
  "positions": [],
@@ -1217,136 +1221,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "MITT",
-   "headline": "Insider Purchases Shares of TPG Mortgage Investment Trust, Inc.",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-tpg-mortgage-investment-trust-kaufte-laut-aktueller-sec-meldung-aktien-im-wert-von-792-7-ce7959dbd081f723",
-   "source": "fiscal.ai",
-   "confidence": 35,
-   "ai_view": "Modest insider buy is a weak signal, not a material company event.",
-   "why": "AI: Modest insider buy is a weak signal, not a material company event."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "NFE",
-   "headline": "New Fortress Energy's FLNG 1 Facility Resumes Operations",
-   "url": "https://finviz.com/news/436563/new-fortress-energys-flng-1-is-back-online-and-producing-lng-offshore-altamira",
-   "source": "fiscal.ai",
-   "confidence": 35,
-   "ai_view": "Restart of a facility is restoration, already partly reflected in +5% move; distressed balance sheet.",
-   "why": "AI: Restart of a facility is restoration, already partly reflected in +5% move; distressed balance sheet."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "MFI",
-   "headline": "Maple Leaf Foods Announces Sudden Passing of President and COO Adam Grogan",
-   "url": "https://www.nasdaq.com/articles/maple-leaf-foods-president-and-coo-adam-grogan-dies",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Death of COO is bad news and stock already up over 8%.",
-   "why": "AI: Death of COO is bad news and stock already up over 8%."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "TZOO",
-   "headline": "Travelzoo Announces Share Repurchase Program",
-   "url": "https://www.prnewswire.com/news-releases/travelzoo-announces-share-repurchase-program-302975083.html",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Buyback is positive but stock already up 12.5% today, likely priced in.",
-   "why": "AI: Buyback is positive but stock already up 12.5% today, likely priced in."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "BHR",
-   "headline": "Braemar Hotels & Resorts Announces Refinancing of the Capital Hilton and Shift in Financing Strategy",
-   "url": "https://www.businesswire.com/newsroom/industry/retail",
-   "source": "fiscal.ai",
-   "confidence": 30,
-   "ai_view": "Routine mortgage refinancing, not a strong catalyst.",
-   "why": "AI: Routine mortgage refinancing, not a strong catalyst."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "GRML",
-   "headline": "Greenland Mines Calls on Chipmakers to Diversify Rare Earth Supply Chains",
-   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427715/0/en/greenland-mines-calls-on-chipmakers-to-back-new-rare-earth-supply-amid-china-export-concerns.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Advocacy statement, no concrete contract or event.",
-   "why": "AI: Advocacy statement, no concrete contract or event."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "AGPU",
-   "headline": "Axe Compute Pays $40 Million Toward Duos Edge AI Purchase Price Liabilities",
-   "url": "https://www.finanznachrichten.de/nachrichten-index/sonstige.htm",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Paying acquisition liabilities is routine and consumes cash.",
-   "why": "AI: Paying acquisition liabilities is routine and consumes cash."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "COHN",
-   "headline": "Cohen & Company Capital Markets Acts as Advisor for EigenQ Business Combination",
-   "url": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Advisory role on a SPAC deal is immaterial.",
-   "why": "AI: Advisory role on a SPAC deal is immaterial."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "SPWH",
-   "headline": "Great Outdoors Group Commences Tender Offer for Sportsman's Warehouse Holdings, Inc.",
-   "url": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Tender offer launch for an already announced deal; price trades near offer, limited upside.",
-   "why": "AI: Tender offer launch for an already announced deal; price trades near offer, limited upside."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "MOBX",
-   "headline": "Mobix Labs Issues Fiscal First-Quarter Revenue Guidance",
-   "url": "https://finviz.com/news/436701/mobix-labs-sees-second-consecutive-quarter-of-growth-up-10-12-on-defense-and-wireless-sensing",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Already up 15.8% today, so the guidance news is likely priced in.",
-   "why": "AI: Already up 15.8% today, so the guidance news is likely priced in."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "PBM",
-   "headline": "Psyence Biomedical Ltd. Subsidiary Signs Definitive U.S. Ibogaine License and Distribution Agreement",
-   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427657/0/en/psyence-biomed-signs-definitive-agreement-securing-u-s-ibogaine-license-supply-and-distribution-rights.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "The deal is between related parties for early-stage drug candidates, so its value is unclear.",
-   "why": "AI: The deal is between related parties for early-stage drug candidates, so its value is unclear."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "ONMD",
-   "headline": "OneMedNet Corporation Announces Full Customer Acceptance of Data Delivery",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Customer acceptance relates to a previously announced agreement, so the news is incremental.",
-   "why": "AI: Customer acceptance relates to a previously announced agreement, so the news is incremental."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "RMCO",
-   "headline": "Royalty Management Holding Corporation Announces Recommencement of Stock Repurchase Program",
-   "url": "https://www.newmediawire.com/news/royalty-management-holding-corporation-announces-recommencement-of-stock-repurchase-program-and-management-participation-in-open-mark-purchases-7092134",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "The $2M buyback over 36 months is small, and the stock is already up 8.9% today.",
-   "why": "AI: The $2M buyback over 36 months is small, and the stock is already up 8.9% today."
-  },
   {
    "t": "2026-12-29T14:35:29+00:00",
    "symbol": "SYPR",
@@ -2016,6 +1890,136 @@
    "confidence": 42,
    "ai_view": "BrainsWay announced multisystem Deep TMS orders from two small clinic groups, with no deal size disclosed. These look like routine sales orders, and the stock is down 3.1% today.",
    "why": "AI: BrainsWay announced multisystem Deep TMS orders from two small clinic groups, with no deal size disclosed. These look like routine sales orders, and the stock is down 3.1% today."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "LMT",
+   "headline": "Lockheed Martin Awarded New Pentagon Contract",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fanalys%2Fmresell-dags-att-lyfta-luren-2026-12-29",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "The story says LMT is one of several contract recipients and gives no size. That is too vague to move a large-cap defense stock.",
+   "why": "AI: The story says LMT is one of several contract recipients and gives no size. That is too vague to move a large-cap defense stock."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "SBUX",
+   "headline": "Starbucks Developing New Food Options to Attract More Customers",
+   "url": "https://www.marketscreener.com/news/starbucks-developing-new-food-options-to-attract-more-customers-ce7959d8da8ff520",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "Vague menu-expansion story with no financial impact quantified.",
+   "why": "AI: Vague menu-expansion story with no financial impact quantified."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "LLY",
+   "headline": "Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufacturing Agreement",
+   "url": "https://www.einnews.com/pr_news/965161023/kfsh-locally-manufactures-two-radiopharmaceuticals-to-support-alzheimer-s-disease-diagnosis",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "This is a small regional manufacturing agreement that won't move Lilly's mega-cap valuation.",
+   "why": "AI: This is a small regional manufacturing agreement that won't move Lilly's mega-cap valuation."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "SPCX",
+   "headline": "SpaceX CEO Elon Musk Denies Reports of Nvidia Chip Discounts",
+   "url": "https://www.moomoo.com/news/post/1008760483/spacex-isn-t-getting-nvidia-discounts-musk-says-why-they",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Musk denying chip-discount reports is not a positive catalyst.",
+   "why": "AI: Musk denying chip-discount reports is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "SPCX",
+   "headline": "SpaceX CEO Elon Musk Scheduled to Testify Before House Panel",
+   "url": "https://www.marketscreener.com/news/musk-amodei-and-altman-to-testify-feb-9-before-house-panel-nyt-reports-ce7959d8da81f527",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Scheduled congressional testimony in February is not a price-lifting event.",
+   "why": "AI: Scheduled congressional testimony in February is not a price-lifting event."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "MRK",
+   "headline": "FDA Accepts Samsung Bioepis' Application for Keytruda Biosimilar",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fanalys%2Fmresell-dags-att-lyfta-luren-2026-12-29",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "FDA review of a Keytruda biosimilar is negative competitive news for Merck.",
+   "why": "AI: FDA review of a Keytruda biosimilar is negative competitive news for Merck."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "KKR",
+   "headline": "KKR Reaffirms Long-Term Support for Xunce Following Shareholder Lock-up Disclosure",
+   "url": "http://www.excite.co.jp/news/article/Jcn_765112573/",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "The story is about a lock-up at a portfolio company and is immaterial to KKR.",
+   "why": "AI: The story is about a lock-up at a portfolio company and is immaterial to KKR."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "COST",
+   "headline": "TRIP Calming Drinks Launches Nationally at Costco",
+   "url": "https://www.prnewswire.com/news-releases/valued-at-800-million-trip-enters-2027-with-396-us-growth-and-a-kendall-jenner-fronted-campaign-302974487.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A small brand launching at Costco is immaterial to Costco.",
+   "why": "AI: A small brand launching at Costco is immaterial to Costco."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "MS",
+   "headline": "Morgan Stanley Selects Industrial Stocks as Top Pick for U.S. Market",
+   "url": "https://www.moomoo.com/ja/news/post/1008756293/bank-of-america-overweights-consumer-discretionary-morgan-stanley-picks-industrials",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is a sector strategy call by Morgan Stanley, not news about Morgan Stanley itself.",
+   "why": "AI: This is a sector strategy call by Morgan Stanley, not news about Morgan Stanley itself."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "CLBT",
+   "headline": "Cellebrite Announces Participation in the 29th Annual Needham Growth Conference",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261229ph27015/cellebrite-announces-participation-in-the-29th-annual-needham-growth-conference",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Conference participation is routine and not a catalyst.",
+   "why": "AI: Conference participation is routine and not a catalyst."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "JNJ",
+   "headline": "Johnson & Johnson MedTech Funds Cardiac Electrophysiology Fellowship Awards",
+   "url": "https://www.prnewswire.com/news-releases/abc-awards-100-000-in-cardiac-electrophysiology-fellowship-funding-302975820.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Funding fellowship awards is immaterial to J&J.",
+   "why": "AI: Funding fellowship awards is immaterial to J&J."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "MMM",
+   "headline": "3M Announces Participation in CES 2027",
+   "url": "https://www.prnewswire.com/news-releases/3m-to-showcase-the-materials-science-driving-advances-in-ai-infrastructure-vehicles-devices-and-space-technology-at-ces-2027-302975806.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A CES appearance is routine with no financial impact.",
+   "why": "AI: A CES appearance is routine with no financial impact."
+  },
+  {
+   "t": "2026-12-29T16:04:52+00:00",
+   "symbol": "GOOG",
+   "headline": "Google Confirms Cyber Intrusion Into Gemini AI Testing Environment",
+   "url": "https://www.marketscreener.com/news/google-hit-by-holiday-cyberattack-targeting-gemini-models-ce7959d8da8fff21",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "A breach that exposed AI model code is bad news.",
+   "why": "AI: A breach that exposed AI model code is bad news."
   }
  ],
  "trust": {
@@ -2031,7 +2035,7 @@
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
-  "2026-12-29": 0.2551
+  "2026-12-29": 0.2874
  },
  "events": [
   {

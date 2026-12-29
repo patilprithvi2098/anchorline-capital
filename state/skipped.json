@@ -1,135 +1,5 @@
 [
  {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "CNQ",
-  "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
-  "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "A small option on infrastructure assets is immaterial for CNQ.",
-  "why": "AI: A small option on infrastructure assets is immaterial for CNQ."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "MS",
-  "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
-  "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Morgan Stanley is only the analyst here; the downgrade is about Reckitt, so there is no event for MS.",
-  "why": "AI: Morgan Stanley is only the analyst here; the downgrade is about Reckitt, so there is no event for MS."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "CP",
-  "headline": "CPKC Announces Results of 2026 Holiday Train Program",
-  "url": "https://www.newswire.ca/news-releases/cpkc-holiday-train-raises-nearly-2-million-to-fight-hunger-across-canada-and-the-u-s--873119897.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "The Holiday Train charity results do not affect the company's financials.",
-  "why": "AI: The Holiday Train charity results do not affect the company's financials."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "PGR",
-  "headline": "Progressive Corporation Insider Executes Stock Sale",
-  "url": "https://www.marketscreener.com/news/progressive-corp-insider-sold-shares-worth-277-781-according-to-a-recent-sec-filing-ce7959dade88f127",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A small insider sale of about $278K is not a positive catalyst.",
-  "why": "AI: A small insider sale of about $278K is not a positive catalyst."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "META",
-  "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
-  "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A potential Dutch ban on its smart glasses is negative news.",
-  "why": "AI: A potential Dutch ban on its smart glasses is negative news."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "IQMX",
-  "headline": "IQM Quantum Computers Plc: Managers' Transactions",
-  "url": "https://www.globenewswire.com/news-release/2026/12/23/3426595/0/en/iqm-quantum-computers-plc-managers-transactions-tremson-capital-management-llc.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "This is a routine insider filing with no stated direction or catalyst.",
-  "why": "AI: This is a routine insider filing with no stated direction or catalyst."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "GEV",
-  "headline": "GE Vernova Receives Analyst Downgrade",
-  "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "An analyst downgrade is negative news.",
-  "why": "AI: An analyst downgrade is negative news."
- },
- {
-  "t": "2026-12-23T16:06:20+00:00",
-  "symbol": "CVS",
-  "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
-  "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-covid-19-and-flu-are-spreading.-heres-how-to-protect-yours-1563993",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "A general health advisory is not a financial event.",
-  "why": "AI: A general health advisory is not a financial event."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "MLTX",
-  "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
-  "url": "https://stockanalysis.com/private/komodo-health/",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Data/technology partnership with Komodo Health is minor and not financially material.",
-  "why": "AI: Data/technology partnership with Komodo Health is minor and not financially material."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "SF",
-  "headline": "Stillfront Group CEO Purchases 100,000 Shares",
-  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_a2dd37fb-57ab-4005-91a6-23d9a6c08566",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Story is about Stillfront Group (Swedish), not the US ticker SF (Stifel). Mismatched symbol and tiny purchase.",
-  "why": "AI: Story is about Stillfront Group (Swedish), not the US ticker SF (Stifel). Mismatched symbol and tiny purchase."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "DB",
-  "headline": "Deutsche Bank AG Issues Regulatory Disclosure Under WpHG",
-  "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Routine WpHG voting rights notification, no price-moving content.",
-  "why": "AI: Routine WpHG voting rights notification, no price-moving content."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "NWL",
-  "headline": "NewPrinces Subsidiary GS Admitted to Italian Cooperative Compliance Regime",
-  "url": "https://www.marketscreener.com/news/newprinces-unit-enters-italian-revenue-agency-s-cooperative-compliance-regime-ce7959dadd8afe25",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "Story concerns NewPrinces, not Newell Brands; tax compliance regime admission is immaterial.",
-  "why": "AI: Story concerns NewPrinces, not Newell Brands; tax compliance regime admission is immaterial."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "SPG",
-  "headline": "SP Group A/S Continues Share Buy-back Programme",
-  "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_2c55ddf6-7e5c-41f3-95a2-0589ac1b3cba",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "SP Group A/S buyback update, not Simon Property Group; routine update of existing program.",
-  "why": "AI: SP Group A/S buyback update, not Simon Property Group; routine update of existing program."
- },
- {
   "t": "2026-12-23T16:34:05+00:00",
   "symbol": "SATS",
   "headline": "SATS ASA Provides Status Update on Share Buyback Program",
@@ -3998,5 +3868,135 @@
   "confidence": 42,
   "ai_view": "BrainsWay announced multisystem Deep TMS orders from two small clinic groups, with no deal size disclosed. These look like routine sales orders, and the stock is down 3.1% today.",
   "why": "AI: BrainsWay announced multisystem Deep TMS orders from two small clinic groups, with no deal size disclosed. These look like routine sales orders, and the stock is down 3.1% today."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "LMT",
+  "headline": "Lockheed Martin Awarded New Pentagon Contract",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Fanalys%2Fmresell-dags-att-lyfta-luren-2026-12-29",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "The story says LMT is one of several contract recipients and gives no size. That is too vague to move a large-cap defense stock.",
+  "why": "AI: The story says LMT is one of several contract recipients and gives no size. That is too vague to move a large-cap defense stock."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "SBUX",
+  "headline": "Starbucks Developing New Food Options to Attract More Customers",
+  "url": "https://www.marketscreener.com/news/starbucks-developing-new-food-options-to-attract-more-customers-ce7959d8da8ff520",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Vague menu-expansion story with no financial impact quantified.",
+  "why": "AI: Vague menu-expansion story with no financial impact quantified."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "LLY",
+  "headline": "Eli Lilly and King Faisal Specialist Hospital (KFSH) Announce Radiopharmaceutical Manufacturing Agreement",
+  "url": "https://www.einnews.com/pr_news/965161023/kfsh-locally-manufactures-two-radiopharmaceuticals-to-support-alzheimer-s-disease-diagnosis",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "This is a small regional manufacturing agreement that won't move Lilly's mega-cap valuation.",
+  "why": "AI: This is a small regional manufacturing agreement that won't move Lilly's mega-cap valuation."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "SPCX",
+  "headline": "SpaceX CEO Elon Musk Denies Reports of Nvidia Chip Discounts",
+  "url": "https://www.moomoo.com/news/post/1008760483/spacex-isn-t-getting-nvidia-discounts-musk-says-why-they",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Musk denying chip-discount reports is not a positive catalyst.",
+  "why": "AI: Musk denying chip-discount reports is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "SPCX",
+  "headline": "SpaceX CEO Elon Musk Scheduled to Testify Before House Panel",
+  "url": "https://www.marketscreener.com/news/musk-amodei-and-altman-to-testify-feb-9-before-house-panel-nyt-reports-ce7959d8da81f527",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Scheduled congressional testimony in February is not a price-lifting event.",
+  "why": "AI: Scheduled congressional testimony in February is not a price-lifting event."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "MRK",
+  "headline": "FDA Accepts Samsung Bioepis' Application for Keytruda Biosimilar",
+  "url": "https://www.avanza.se/nyheter.html?a=%2Fanalys%2Fmresell-dags-att-lyfta-luren-2026-12-29",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "FDA review of a Keytruda biosimilar is negative competitive news for Merck.",
+  "why": "AI: FDA review of a Keytruda biosimilar is negative competitive news for Merck."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "KKR",
+  "headline": "KKR Reaffirms Long-Term Support for Xunce Following Shareholder Lock-up Disclosure",
+  "url": "http://www.excite.co.jp/news/article/Jcn_765112573/",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "The story is about a lock-up at a portfolio company and is immaterial to KKR.",
+  "why": "AI: The story is about a lock-up at a portfolio company and is immaterial to KKR."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "COST",
+  "headline": "TRIP Calming Drinks Launches Nationally at Costco",
+  "url": "https://www.prnewswire.com/news-releases/valued-at-800-million-trip-enters-2027-with-396-us-growth-and-a-kendall-jenner-fronted-campaign-302974487.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A small brand launching at Costco is immaterial to Costco.",
+  "why": "AI: A small brand launching at Costco is immaterial to Costco."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "MS",
+  "headline": "Morgan Stanley Selects Industrial Stocks as Top Pick for U.S. Market",
+  "url": "https://www.moomoo.com/ja/news/post/1008756293/bank-of-america-overweights-consumer-discretionary-morgan-stanley-picks-industrials",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "This is a sector strategy call by Morgan Stanley, not news about Morgan Stanley itself.",
+  "why": "AI: This is a sector strategy call by Morgan Stanley, not news about Morgan Stanley itself."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "CLBT",
+  "headline": "Cellebrite Announces Participation in the 29th Annual Needham Growth Conference",
+  "url": "https://www.morningstar.com/news/pr-newswire/20261229ph27015/cellebrite-announces-participation-in-the-29th-annual-needham-growth-conference",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Conference participation is routine and not a catalyst.",
+  "why": "AI: Conference participation is routine and not a catalyst."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "JNJ",
+  "headline": "Johnson & Johnson MedTech Funds Cardiac Electrophysiology Fellowship Awards",
+  "url": "https://www.prnewswire.com/news-releases/abc-awards-100-000-in-cardiac-electrophysiology-fellowship-funding-302975820.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Funding fellowship awards is immaterial to J&J.",
+  "why": "AI: Funding fellowship awards is immaterial to J&J."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "MMM",
+  "headline": "3M Announces Participation in CES 2027",
+  "url": "https://www.prnewswire.com/news-releases/3m-to-showcase-the-materials-science-driving-advances-in-ai-infrastructure-vehicles-devices-and-space-technology-at-ces-2027-302975806.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A CES appearance is routine with no financial impact.",
+  "why": "AI: A CES appearance is routine with no financial impact."
+ },
+ {
+  "t": "2026-12-29T16:04:52+00:00",
+  "symbol": "GOOG",
+  "headline": "Google Confirms Cyber Intrusion Into Gemini AI Testing Environment",
+  "url": "https://www.marketscreener.com/news/google-hit-by-holiday-cyberattack-targeting-gemini-models-ce7959d8da8fff21",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A breach that exposed AI model code is bad news.",
+  "why": "AI: A breach that exposed AI model code is bad news."
  }
 ]
