@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T18:02:12+00:00",
+ "generated": "2026-12-29T18:06:52+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-29T18:02:12+00:00",
-  "last_run": "2026-12-29T18:02:08+00:00",
+  "last_success": "2026-12-29T18:06:52+00:00",
+  "last_run": "2026-12-29T18:06:45+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.703,
+  "spy_pct": 6.74,
   "day_pct": 0.0,
-  "spy_now": 735.63,
+  "spy_now": 735.89,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1407,
+ "skipped_total": 1408,
  "history": [
   {
    "t": "2026-12-23T14:30:00+00:00",
@@ -1251,7 +1251,7 @@
   },
   {
    "t": "2026-12-29T18:00:00Z",
-   "pct": 6.716
+   "pct": 6.73
   }
  ],
  "positions": [],
@@ -1285,16 +1285,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "LVO",
-   "headline": "LiveOne Announces Rescheduling of Investor Event and Provides Business Updates",
-   "url": "https://www.newswire.com/newsroom/en/sports-leisure-and-entertainment/liveone-nasdaq-lvo-announces-december-30-investor-event-from-aspen-featu-1565700",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A rescheduled call and mixed updates with no clear catalyst.",
-   "why": "AI: A rescheduled call and mixed updates with no clear catalyst."
-  },
   {
    "t": "2026-12-29T14:35:29+00:00",
    "symbol": "ZSQR",
@@ -2084,6 +2074,16 @@
    "confidence": 10,
    "ai_view": "This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner.",
    "why": "AI: This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner."
+  },
+  {
+   "t": "2026-12-29T18:06:50+00:00",
+   "symbol": "RYAAY",
+   "headline": "Ryanair Reports Over 214 Million Passengers in 2026",
+   "url": "https://www.marketscreener.com/news/ryanair-expects-214-million-passengers-in-fy26-ce7959d8d881fe21",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Ryanair reported carrying over 214 million passengers in 2026, a routine annual traffic figure that was largely expected from its monthly reports. It is not a new catalyst, and the stock is already down 1.9% today.",
+   "why": "AI: Ryanair reported carrying over 214 million passengers in 2026, a routine annual traffic figure that was largely expected from its monthly reports. It is not a new catalyst, and the stock is already down 1.9% today."
   }
  ],
  "trust": {
@@ -2099,7 +2099,7 @@
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
-  "2026-12-29": 0.3265
+  "2026-12-29": 0.3339
  },
  "events": [
   {

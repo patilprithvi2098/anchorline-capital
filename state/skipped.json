@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-23T17:34:35+00:00",
-  "symbol": "EEE",
-  "headline": "Empire Metals Limited Receives Conditional Approval for ASX Listing",
-  "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-asx-listing-conditional-approval-and-timetable-up-1563922",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "A conditional ASX listing for Empire Metals is minor and the company likely does not match the ticker. The stock is also already up 7.8% today.",
-  "why": "AI: A conditional ASX listing for Empire Metals is minor and the company likely does not match the ticker. The stock is also already up 7.8% today."
- },
- {
-  "t": "2026-12-23T17:34:35+00:00",
   "symbol": "PAY",
   "headline": "PayPoint plc Announces Director/PDMR Shareholding Notification",
   "url": "https://www.globenewswire.com/news-release/2026/12/23/3426592/0/en/paypoint-plc-director-pdmr-shareholding.html",
@@ -3998,5 +3988,15 @@
   "confidence": 10,
   "ai_view": "This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner.",
   "why": "AI: This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner."
+ },
+ {
+  "t": "2026-12-29T18:06:50+00:00",
+  "symbol": "RYAAY",
+  "headline": "Ryanair Reports Over 214 Million Passengers in 2026",
+  "url": "https://www.marketscreener.com/news/ryanair-expects-214-million-passengers-in-fy26-ce7959d8d881fe21",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Ryanair reported carrying over 214 million passengers in 2026, a routine annual traffic figure that was largely expected from its monthly reports. It is not a new catalyst, and the stock is already down 1.9% today.",
+  "why": "AI: Ryanair reported carrying over 214 million passengers in 2026, a routine annual traffic figure that was largely expected from its monthly reports. It is not a new catalyst, and the stock is already down 1.9% today."
  }
 ]
