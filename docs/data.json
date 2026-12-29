@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T17:29:29+00:00",
+ "generated": "2026-12-29T17:34:11+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-29T17:29:28+00:00",
-  "last_run": "2026-12-29T17:29:24+00:00",
+  "last_success": "2026-12-29T17:34:10+00:00",
+  "last_run": "2026-12-29T17:34:02+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.734,
+  "spy_pct": 6.723,
   "day_pct": 0.0,
-  "spy_now": 735.845,
+  "spy_now": 735.77,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1405,
+ "skipped_total": 1407,
  "history": [
   {
    "t": "2026-12-23T14:30:00+00:00",
@@ -361,6 +361,10 @@
   },
   {
    "t": "2026-12-29T17:15:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-29T17:30:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1227,7 +1231,11 @@
   },
   {
    "t": "2026-12-29T17:15:00Z",
-   "pct": 6.734
+   "pct": 6.716
+  },
+  {
+   "t": "2026-12-29T17:30:00Z",
+   "pct": 6.724
   }
  ],
  "positions": [],
@@ -1261,26 +1269,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "PETS",
-   "headline": "PetMed Express Announces Progress on Strategic Transformation Plan",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428023/10002/en/petmeds-accelerates-transformation-with-30-75-million-sale-leaseback-and-plan-targeting-20-million-of-annualized-cost-reductions.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "Vague progress update, and the stock is already up 10.3% today.",
-   "why": "AI: Vague progress update, and the stock is already up 10.3% today."
-  },
-  {
-   "t": "2026-12-29T14:35:29+00:00",
-   "symbol": "AGIG",
-   "headline": "Abundia Global Impact Group, Inc. Enters Long-Term Strategic Feedstock Agreement with First Star Recycling",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3427994/0/en/abundia-global-impact-group-finalizes-feedstock-supply-for-cedar-port-waste-to-fuels-facility.html",
-   "source": "fiscal.ai",
-   "confidence": 15,
-   "ai_view": "A feedstock supply deal is minor and not a revenue catalyst.",
-   "why": "AI: A feedstock supply deal is minor and not a revenue catalyst."
-  },
   {
    "t": "2026-12-29T14:35:29+00:00",
    "symbol": "LVO",
@@ -2060,6 +2048,26 @@
    "confidence": 10,
    "ai_view": "A fatal crash involving an old ERJ-145 is bad news, not a positive catalyst.",
    "why": "AI: A fatal crash involving an old ERJ-145 is bad news, not a positive catalyst."
+  },
+  {
+   "t": "2026-12-29T17:34:07+00:00",
+   "symbol": "LZM",
+   "headline": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290711BIZWIRE_USPR_____20261228_BW587844",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Lifezone signed an MoA to sell its Kabanga stake for US$831M, but the stock is down 14% today, so the market reads the deal terms negatively. Buying into that reaction is too uncertain.",
+   "why": "AI: Lifezone signed an MoA to sell its Kabanga stake for US$831M, but the stock is down 14% today, so the market reads the deal terms negatively. Buying into that reaction is too uncertain."
+  },
+  {
+   "t": "2026-12-29T17:34:07+00:00",
+   "symbol": "FSTA",
+   "headline": "Fuller, Smith & Turner P.L.C. Announces Share Buyback Update",
+   "url": "https://www.investegate.co.uk/announcement/eqs/fuller-smith-turner--fsta/fuller-smith-turner-plc-transaction-in-ow-/9947039",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner.",
+   "why": "AI: This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner."
   }
  ],
  "trust": {
@@ -2075,7 +2083,7 @@
   "2026-12-23": 0.3798,
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
-  "2026-12-29": 0.3161
+  "2026-12-29": 0.3265
  },
  "events": [
   {

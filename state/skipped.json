@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-23T17:34:35+00:00",
-  "symbol": "CMPS",
-  "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
-  "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-  "source": "fiscal.ai",
-  "confidence": 60,
-  "ai_view": "FDA accepted the COMP360 NDA for treatment-resistant depression and granted Priority Review, which shortens the path to approval. The stock is down 0.6% today, so the news does not look priced in yet.",
-  "why": "Limit: confidence 60 below 62 needed for this source"
- },
- {
-  "t": "2026-12-23T17:34:35+00:00",
-  "symbol": "KNOP",
-  "headline": "Director Trygve Seglem Reports Significant Open-Market Purchases of KNOT Offshore Partners LP Shares",
-  "url": "https://optimistfi.com/insider-buying",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "The director's roughly $50.5M of purchases were spread across 'recent filings', so the news is likely already known. Insider buying is a weak same-day catalyst.",
-  "why": "AI: The director's roughly $50.5M of purchases were spread across 'recent filings', so the news is likely already known. Insider buying is a weak same-day catalyst."
- },
- {
-  "t": "2026-12-23T17:34:35+00:00",
   "symbol": "EEE",
   "headline": "Empire Metals Limited Receives Conditional Approval for ASX Listing",
   "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-asx-listing-conditional-approval-and-timetable-up-1563922",
@@ -3998,5 +3978,25 @@
   "confidence": 10,
   "ai_view": "A fatal crash involving an old ERJ-145 is bad news, not a positive catalyst.",
   "why": "AI: A fatal crash involving an old ERJ-145 is bad news, not a positive catalyst."
+ },
+ {
+  "t": "2026-12-29T17:34:07+00:00",
+  "symbol": "LZM",
+  "headline": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+  "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290711BIZWIRE_USPR_____20261228_BW587844",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Lifezone signed an MoA to sell its Kabanga stake for US$831M, but the stock is down 14% today, so the market reads the deal terms negatively. Buying into that reaction is too uncertain.",
+  "why": "AI: Lifezone signed an MoA to sell its Kabanga stake for US$831M, but the stock is down 14% today, so the market reads the deal terms negatively. Buying into that reaction is too uncertain."
+ },
+ {
+  "t": "2026-12-29T17:34:07+00:00",
+  "symbol": "FSTA",
+  "headline": "Fuller, Smith & Turner P.L.C. Announces Share Buyback Update",
+  "url": "https://www.investegate.co.uk/announcement/eqs/fuller-smith-turner--fsta/fuller-smith-turner-plc-transaction-in-ow-/9947039",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner.",
+  "why": "AI: This is a routine update on an ongoing buyback (40,270 shares), not new news. Also, FSTA is an ETF ticker, not Fuller, Smith & Turner."
  }
 ]
