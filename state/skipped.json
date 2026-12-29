@@ -1,46 +1,6 @@
 [
  {
   "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "SATS",
-  "headline": "SATS ASA Provides Status Update on Share Buyback Program",
-  "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ab9c6256-8810-48f3-9a83-50e0851e53ed",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "SATS ASA buyback status, not EchoStar; routine update.",
-  "why": "AI: SATS ASA buyback status, not EchoStar; routine update."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "CMP",
-  "headline": "Generali Otwarty Fundusz Emerytalny Reduces Stake in Comp S.A.",
-  "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-482026-zawiadomienie-o-zmniejszeniu-udzialu-w-ogolnej-liczbie-glosow-w",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "Comp S.A. (Polish) is not Compass Minerals; stake sale is negative anyway.",
-  "why": "AI: Comp S.A. (Polish) is not Compass Minerals; stake sale is negative anyway."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "CMP",
-  "headline": "Wawer-Welk Fundacja Rodzinna Sells Shares in Comp S.A.",
-  "url": "https://pap-mediaroom.pl/biznes-i-finanse/comp-sa-462026-zawiadomienie-o-zawarciu-transakcji-przez-osobe-blisko-zwiazana-z",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "Insider sale at Comp S.A., unrelated to CMP ticker and not positive.",
-  "why": "AI: Insider sale at Comp S.A., unrelated to CMP ticker and not positive."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
-  "symbol": "SNT",
-  "headline": "Synektik S.A. Board Recommends Dividend and Capital Coverage Plan",
-  "url": "https://pap-mediaroom.pl/biznes-i-finanse/synektik-sa-572026-rekomendacja-zarzadu-spolki-w-sprawie-pokrycia-ujemnego",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "Synektik dividend recommendation, ticker mismatch and routine news.",
-  "why": "AI: Synektik dividend recommendation, ticker mismatch and routine news."
- },
- {
-  "t": "2026-12-23T16:34:05+00:00",
   "symbol": "IBN",
   "headline": "ICICI Life Insurance Recognized as ESG Company of the Year",
   "url": "https://www.prnewswire.com/in/news-releases/icici-life-insurance-wins-esg-company-of-the-year-award-at-india-esg-summit-2026-302974323.html",
@@ -3998,5 +3958,45 @@
   "confidence": 10,
   "ai_view": "A breach that exposed AI model code is bad news.",
   "why": "AI: A breach that exposed AI model code is bad news."
+ },
+ {
+  "t": "2026-12-29T16:33:15+00:00",
+  "symbol": "CRTO",
+  "headline": "Criteo Receives Shareholder Approval for Redomiciliation to the United States",
+  "url": "https://www.morningstar.com/news/pr-newswire/20261229la27160/criteo-receives-shareholder-approval-for-redomiciliation-from-luxembourg-to-the-united-states",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Shareholders approved the planned move of domicile to the US. That was an expected procedural vote, not a new event likely to lift the price today.",
+  "why": "AI: Shareholders approved the planned move of domicile to the US. That was an expected procedural vote, not a new event likely to lift the price today."
+ },
+ {
+  "t": "2026-12-29T16:33:15+00:00",
+  "symbol": "OVS",
+  "headline": "OVS S.p.A. Continues Share Buyback Program",
+  "url": "https://www.milanofinanza.it/fashion/ovs-buyback-per-680-mila-euro-202612291447301020",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "This is a routine update on an existing buyback, about 680,000 euros of shares. That is too small and not new enough to move the price.",
+  "why": "AI: This is a routine update on an existing buyback, about 680,000 euros of shares. That is too small and not new enough to move the price."
+ },
+ {
+  "t": "2026-12-29T16:33:15+00:00",
+  "symbol": "E",
+  "headline": "Eni and partners express concerns over AI gigafactory project sustainability",
+  "url": "https://www.milanofinanza.it/news/tim-la-gigafactory-ai-in-italia-e-a-rischio-ma-per-gli-analisti-non-e-una-cattiva-notizia-202612291400265092",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "The story is only a report that the consortium may reconsider an AI gigafactory project. It is vague and immaterial to Eni, with no clear upside catalyst.",
+  "why": "AI: The story is only a report that the consortium may reconsider an AI gigafactory project. It is vague and immaterial to Eni, with no clear upside catalyst."
+ },
+ {
+  "t": "2026-12-29T16:33:15+00:00",
+  "symbol": "PSQL",
+  "headline": "Needham Adjusts Price Target on Pasqal Holding to $14 From $16, Maintains Buy Rating",
+  "url": "https://www.marketscreener.com/news/needham-adjusts-price-target-on-pasqal-holding-to-14-from-16-maintains-buy-rating-ce7959d8da89f325",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Needham cut its price target from $16 to $14 while keeping Buy. A target cut is not a positive catalyst, and the stock is already down 4.1% today.",
+  "why": "AI: Needham cut its price target from $16 to $14 while keeping Buy. A target cut is not a positive catalyst, and the stock is already down 4.1% today."
  }
 ]
