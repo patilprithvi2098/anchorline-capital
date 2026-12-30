@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T16:29:30+00:00",
+ "generated": "2026-12-30T16:34:12+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-30T16:29:29+00:00",
-  "last_run": "2026-12-30T16:29:25+00:00",
+  "last_success": "2026-12-30T16:34:12+00:00",
+  "last_run": "2026-12-30T16:34:02+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.191,
+  "spy_pct": 6.179,
   "day_pct": 0.0,
-  "spy_now": 732.1,
+  "spy_now": 732.05,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1536,
+ "skipped_total": 1540,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -345,6 +345,10 @@
   },
   {
    "t": "2026-12-30T16:15:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-30T16:30:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1303,7 +1307,11 @@
   },
   {
    "t": "2026-12-30T16:15:00Z",
-   "pct": 6.191
+   "pct": 6.16
+  },
+  {
+   "t": "2026-12-30T16:30:00Z",
+   "pct": 6.178
   }
  ],
  "positions": [],
@@ -1337,46 +1345,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "BY",
-   "headline": "Byline Bancorp Treasurer Discloses Insider Stock Purchase",
-   "url": "https://www.barchart.com/story/news/9473699/byline-bancorp-treasurer-discloses-stock-purchase-made-before-66-5-million-acquisition-announcement",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Small, old insider purchase from late November.",
-   "why": "AI: Small, old insider purchase from late November."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "EMA",
-   "headline": "CIBC Raises Price Target for Emera Incorporated",
-   "url": "https://www.moomoo.com/hans/news/post/1008860673",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Price target raise in a broad update; weak catalyst.",
-   "why": "AI: Price target raise in a broad update; weak catalyst."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "AIDX",
-   "headline": "20/20 Biolabs, Inc. Reports Over $1.0 Million in Fourth Quarter 2026 Orders",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428521/0/en/20-20-biolabs-reports-more-than-1-0-million-in-fourth-quarter-2026-orders-more-than-150-growth-over-the-prior-year-period.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Already up over 1700% today.",
-   "why": "AI: Already up over 1700% today."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "ONCY",
-   "headline": "Oncolytics Biotech Announces Two Poster Presentations at 2027 SITC Spring Scientific Meeting",
-   "url": "https://www.newswire.com/newsroom/en/biotechnology/oncolytics-biotechr-announces-two-poster-presentations-at-the-sitc-spring-scientific-meetin-1566003",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Poster announcement, and the stock shows an abnormal 3767% move.",
-   "why": "AI: Poster announcement, and the stock shows an abnormal 3767% move."
-  },
   {
    "t": "2026-12-30T14:36:16+00:00",
    "symbol": "MPT",
@@ -2136,6 +2104,46 @@
    "confidence": 20,
    "ai_view": "The court let class action claims proceed against Cigna, which is negative news.",
    "why": "AI: The court let class action claims proceed against Cigna, which is negative news."
+  },
+  {
+   "t": "2026-12-30T16:34:07+00:00",
+   "symbol": "OTLY",
+   "headline": "Notice Convening the Extraordinary General Meeting of Oatly Group AB (publ)",
+   "url": "https://ayondo.com/en/market-news/newswire?isin=KYG0136M1197",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The story is only a procedural notice convening an EGM and gives no specific positive catalyst. Nothing in it should lift the price.",
+   "why": "AI: The story is only a procedural notice convening an EGM and gives no specific positive catalyst. Nothing in it should lift the price."
+  },
+  {
+   "t": "2026-12-30T16:34:07+00:00",
+   "symbol": "AIR",
+   "headline": "Icelandair Exercises Rights to Buy Four More Airbus Jets",
+   "url": "https://www.marketscreener.com/news/icelandair-exercises-rights-to-buy-four-more-airbus-jets-ce7959d8d089f420",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Icelandair ordered four A321XLR jets from Airbus, but the ticker AIR is AAR Corp, not Airbus. Even for Airbus, four jets is immaterial.",
+   "why": "AI: Icelandair ordered four A321XLR jets from Airbus, but the ticker AIR is AAR Corp, not Airbus. Even for Airbus, four jets is immaterial."
+  },
+  {
+   "t": "2026-12-30T16:34:07+00:00",
+   "symbol": "CCEP",
+   "headline": "Invesco Ltd. Reduces Holding in Coca-Cola Europacific Partners plc",
+   "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-europacific-partners-di---ccep/holding-s-in-company/9948835",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Invesco cut its stake in CCEP to below 5%, which is a routine filing. It is not a positive catalyst.",
+   "why": "AI: Invesco cut its stake in CCEP to below 5%, which is a routine filing. It is not a positive catalyst."
+  },
+  {
+   "t": "2026-12-30T16:34:07+00:00",
+   "symbol": "STM",
+   "headline": "Stabilus SE: Director's Dealing by Dr. Michael B\u00fcchsner",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-stabilus-se-dr-michal-buechsner-buy-1036856364",
+   "source": "fiscal.ai",
+   "confidence": 15,
+   "ai_view": "The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing.",
+   "why": "AI: The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing."
   }
  ],
  "trust": {
@@ -2152,7 +2160,7 @@
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
-  "2026-12-30": 0.2926
+  "2026-12-30": 0.3075
  },
  "events": [
   {

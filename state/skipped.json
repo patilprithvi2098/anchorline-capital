@@ -1,46 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "TGS",
-  "headline": "TGS Awarded OBN Contract in West Africa",
-  "url": "https://live.euronext.com/en/markets/oslo/equities/company-news",
-  "source": "fiscal.ai",
-  "confidence": 45,
-  "ai_view": "Contract with no stated value; likely routine for TGS.",
-  "why": "AI: Contract with no stated value; likely routine for TGS."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "ULTA",
-  "headline": "Argus Adjusts Price Target on Ulta Beauty to $715 From $600, Maintains Buy Rating",
-  "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-ulta-beauty-to-715-from-600-maintains-buy-rating-ce7959dbde80f724",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Argus target raise with maintained Buy is a minor analyst note, not a major upgrade.",
-  "why": "AI: Argus target raise with maintained Buy is a minor analyst note, not a major upgrade."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "IMAX",
-  "headline": "IMAX Reports Global Box Office Milestone for 'Dune: Part Three'",
-  "url": "https://www.moomoo.com/t/news/post/1008664369/UZfaEfEn7e",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Box office milestone for one film is incremental and likely expected.",
-  "why": "AI: Box office milestone for one film is incremental and likely expected."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "EW",
-  "headline": "Argus Adjusts Price Target on Edwards Lifesciences to $125 From $115, Maintains Buy Rating",
-  "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-edwards-lifesciences-to-125-from-115-maintains-buy-rating-ce7959dbd189f52c",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Minor Argus target raise with maintained rating; weak catalyst.",
-  "why": "AI: Minor Argus target raise with maintained rating; weak catalyst."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "AMC",
   "headline": "AMC Entertainment Sets New All-Time Revenue Records Over Christmas Holiday",
   "url": "https://finviz.com/news/436493/amc-theatres-celebrates-a-record-breaking-christmas-setting-all-time-revenue-records-for-christmas-eve-christmas-day-and-the-day-after-christmas",
@@ -3998,5 +3958,45 @@
   "confidence": 20,
   "ai_view": "The court let class action claims proceed against Cigna, which is negative news.",
   "why": "AI: The court let class action claims proceed against Cigna, which is negative news."
+ },
+ {
+  "t": "2026-12-30T16:34:07+00:00",
+  "symbol": "OTLY",
+  "headline": "Notice Convening the Extraordinary General Meeting of Oatly Group AB (publ)",
+  "url": "https://ayondo.com/en/market-news/newswire?isin=KYG0136M1197",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "The story is only a procedural notice convening an EGM and gives no specific positive catalyst. Nothing in it should lift the price.",
+  "why": "AI: The story is only a procedural notice convening an EGM and gives no specific positive catalyst. Nothing in it should lift the price."
+ },
+ {
+  "t": "2026-12-30T16:34:07+00:00",
+  "symbol": "AIR",
+  "headline": "Icelandair Exercises Rights to Buy Four More Airbus Jets",
+  "url": "https://www.marketscreener.com/news/icelandair-exercises-rights-to-buy-four-more-airbus-jets-ce7959d8d089f420",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Icelandair ordered four A321XLR jets from Airbus, but the ticker AIR is AAR Corp, not Airbus. Even for Airbus, four jets is immaterial.",
+  "why": "AI: Icelandair ordered four A321XLR jets from Airbus, but the ticker AIR is AAR Corp, not Airbus. Even for Airbus, four jets is immaterial."
+ },
+ {
+  "t": "2026-12-30T16:34:07+00:00",
+  "symbol": "CCEP",
+  "headline": "Invesco Ltd. Reduces Holding in Coca-Cola Europacific Partners plc",
+  "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-europacific-partners-di---ccep/holding-s-in-company/9948835",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Invesco cut its stake in CCEP to below 5%, which is a routine filing. It is not a positive catalyst.",
+  "why": "AI: Invesco cut its stake in CCEP to below 5%, which is a routine filing. It is not a positive catalyst."
+ },
+ {
+  "t": "2026-12-30T16:34:07+00:00",
+  "symbol": "STM",
+  "headline": "Stabilus SE: Director's Dealing by Dr. Michael B\u00fcchsner",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-stabilus-se-dr-michal-buechsner-buy-1036856364",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing.",
+  "why": "AI: The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing."
  }
 ]
