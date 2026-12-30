@@ -1,36 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "AMC",
-  "headline": "AMC Entertainment Sets New All-Time Revenue Records Over Christmas Holiday",
-  "url": "https://finviz.com/news/436493/amc-theatres-celebrates-a-record-breaking-christmas-setting-all-time-revenue-records-for-christmas-eve-christmas-day-and-the-day-after-christmas",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Holiday records are a few days of revenue for a heavily indebted company; weak, possibly expected catalyst.",
-  "why": "AI: Holiday records are a few days of revenue for a heavily indebted company; weak, possibly expected catalyst."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "GDDY",
-  "headline": "Wall Street Zen Upgrades GoDaddy to Buy",
-  "url": "https://stocktwits.com/symbol/GDDY/news",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Wall Street Zen is an algorithmic rating site, not a major upgrade.",
-  "why": "AI: Wall Street Zen is an algorithmic rating site, not a major upgrade."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "CLSK",
-  "headline": "CleanSpark Plans Strategic Shift for Sandersville Site",
-  "url": "https://www.moomoo.com/hant/news/post/1008649399",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Long-dated site transition plan for FY2028; not a near-term catalyst.",
-  "why": "AI: Long-dated site transition plan for FY2028; not a near-term catalyst."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "NVO",
   "headline": "Weight Watchers Adds Novo Nordisk's Glemway to Clinical Program",
   "url": "https://www.globenewswire.com/news-release/2026/12/28/3427679/0/en/weight-watchers-expands-clinical-offerings-with-access-to-novo-s-newly-fda-approved-glemway.html",
@@ -3998,5 +3968,35 @@
   "confidence": 15,
   "ai_view": "The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing.",
   "why": "AI: The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing."
+ },
+ {
+  "t": "2026-12-30T17:02:24+00:00",
+  "symbol": "TGS",
+  "headline": "TGS Secures Ocean Bottom Node (OBN) Contract in Latin America",
+  "url": "https://www.marinetechnologynews.com/news/lines-seismic-campaign-latin-668468",
+  "source": "fiscal.ai",
+  "confidence": 40,
+  "ai_view": "TGS won an OBN contract in Latin America, but the story gives no contract value and work only starts in Q2 2027. A routine award like this is unlikely to move the stock materially. The ticker TGS may also map to Transportadora de Gas del Sur on the US listing, not TGS ASA.",
+  "why": "AI: TGS won an OBN contract in Latin America, but the story gives no contract value and work only starts in Q2 2027. A routine award like this is unlikely to move the stock materially. The ticker TGS may also map to Transportadora de Gas del Sur on the US listing, not TGS ASA."
+ },
+ {
+  "t": "2026-12-30T17:02:24+00:00",
+  "symbol": "SBS",
+  "headline": "S\u00e3o Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
+  "url": "https://noticiasdaspraias.com/2026/12/30/sabesp-realiza-forca-tarefa-24-horas-por-dia-para-evitar-falta-de-agua-no-litoral-norte/",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "The state formed a holiday task force to monitor water supply. This is routine and has no financial impact.",
+  "why": "AI: The state formed a holiday task force to monitor water supply. This is routine and has no financial impact."
+ },
+ {
+  "t": "2026-12-30T17:02:24+00:00",
+  "symbol": "SBS",
+  "headline": "Sabesp Addresses Pipeline Leak Affecting Water Supply in S\u00e3o Paulo Metropolitan Region",
+  "url": "https://jornaldebarueri.com.br/cotidiano/vazamento-adutora-sabesp-barueri-regiao",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "A pipeline leak is causing service interruptions. That is negative operational news, not a catalyst to lift the price.",
+  "why": "AI: A pipeline leak is causing service interruptions. That is negative operational news, not a catalyst to lift the price."
  }
 ]

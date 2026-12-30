@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T16:57:46+00:00",
+ "generated": "2026-12-30T17:02:28+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-30T16:57:46+00:00",
-  "last_run": "2026-12-30T16:57:41+00:00",
+  "last_success": "2026-12-30T17:02:28+00:00",
+  "last_run": "2026-12-30T17:02:20+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.137,
+  "spy_pct": 6.134,
   "day_pct": 0.0,
-  "spy_now": 731.755,
+  "spy_now": 731.67,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1540,
+ "skipped_total": 1543,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -353,6 +353,10 @@
   },
   {
    "t": "2026-12-30T16:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-30T17:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1319,7 +1323,11 @@
   },
   {
    "t": "2026-12-30T16:45:00Z",
-   "pct": 6.144
+   "pct": 6.125
+  },
+  {
+   "t": "2026-12-30T17:00:00Z",
+   "pct": 6.13
   }
  ],
  "positions": [],
@@ -1353,36 +1361,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "MPT",
-   "headline": "Medical Properties Trust Declares Quarterly Dividend",
-   "url": "https://www.marketscreener.com/news/medical-properties-trust-declares-quarterly-dividend-to-be-paid-in-cash-and-stock-ce7959d8dd80f525",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine dividend declaration, partly in stock; not a positive surprise.",
-   "why": "AI: Routine dividend declaration, partly in stock; not a positive surprise."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "AMTX",
-   "headline": "Aemetis Begins Operations at First Renewable Natural Gas Fueling Station",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428493/0/en/aemetis-begins-operation-of-first-rng-fueling-station.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Single fueling station launch, minor and immaterial.",
-   "why": "AI: Single fueling station launch, minor and immaterial."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "OZ",
-   "headline": "Belpointe PREP, LLC Announces VIV Apartment Community Surpasses 90% Leased",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428451/0/en/belpointe-oz-announces-viv-surpasses-90-leased-as-property-nears-stabilization.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Single property leasing milestone, minor.",
-   "why": "AI: Single property leasing milestone, minor."
-  },
   {
    "t": "2026-12-30T14:36:16+00:00",
    "symbol": "SES",
@@ -2152,6 +2130,36 @@
    "confidence": 15,
    "ai_view": "The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing.",
    "why": "AI: The insider share purchase is at Stabilus SE, not STMicroelectronics, so the ticker is mismatched. It is also a small director dealing."
+  },
+  {
+   "t": "2026-12-30T17:02:24+00:00",
+   "symbol": "TGS",
+   "headline": "TGS Secures Ocean Bottom Node (OBN) Contract in Latin America",
+   "url": "https://www.marinetechnologynews.com/news/lines-seismic-campaign-latin-668468",
+   "source": "fiscal.ai",
+   "confidence": 40,
+   "ai_view": "TGS won an OBN contract in Latin America, but the story gives no contract value and work only starts in Q2 2027. A routine award like this is unlikely to move the stock materially. The ticker TGS may also map to Transportadora de Gas del Sur on the US listing, not TGS ASA.",
+   "why": "AI: TGS won an OBN contract in Latin America, but the story gives no contract value and work only starts in Q2 2027. A routine award like this is unlikely to move the stock materially. The ticker TGS may also map to Transportadora de Gas del Sur on the US listing, not TGS ASA."
+  },
+  {
+   "t": "2026-12-30T17:02:24+00:00",
+   "symbol": "SBS",
+   "headline": "S\u00e3o Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
+   "url": "https://noticiasdaspraias.com/2026/12/30/sabesp-realiza-forca-tarefa-24-horas-por-dia-para-evitar-falta-de-agua-no-litoral-norte/",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "The state formed a holiday task force to monitor water supply. This is routine and has no financial impact.",
+   "why": "AI: The state formed a holiday task force to monitor water supply. This is routine and has no financial impact."
+  },
+  {
+   "t": "2026-12-30T17:02:24+00:00",
+   "symbol": "SBS",
+   "headline": "Sabesp Addresses Pipeline Leak Affecting Water Supply in S\u00e3o Paulo Metropolitan Region",
+   "url": "https://jornaldebarueri.com.br/cotidiano/vazamento-adutora-sabesp-barueri-regiao",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "A pipeline leak is causing service interruptions. That is negative operational news, not a catalyst to lift the price.",
+   "why": "AI: A pipeline leak is causing service interruptions. That is negative operational news, not a catalyst to lift the price."
   }
  ],
  "trust": {
@@ -2168,7 +2176,7 @@
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
-  "2026-12-30": 0.3075
+  "2026-12-30": 0.3201
  },
  "events": [
   {
