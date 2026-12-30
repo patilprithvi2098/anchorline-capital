@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T15:28:30+00:00",
+ "generated": "2026-12-30T15:33:10+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-30T15:28:29+00:00",
-  "last_run": "2026-12-30T15:28:26+00:00",
+  "last_success": "2026-12-30T15:33:10+00:00",
+  "last_run": "2026-12-30T15:33:02+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.691,
+  "spy_pct": 6.549,
   "day_pct": 0.0,
-  "spy_now": 735.55,
+  "spy_now": 734.68,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1525,
+ "skipped_total": 1528,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -329,6 +329,10 @@
   },
   {
    "t": "2026-12-30T15:15:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-30T15:30:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1271,7 +1275,11 @@
   },
   {
    "t": "2026-12-30T15:15:00Z",
-   "pct": 6.729
+   "pct": 6.647
+  },
+  {
+   "t": "2026-12-30T15:30:00Z",
+   "pct": 6.553
   }
  ],
  "positions": [],
@@ -1305,36 +1313,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "ANT",
-   "headline": "Rosenblatt Securities Raises Anthropic Price Target to $165",
-   "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-anthropic-to-165-from-145-maintains-buy-rating-ce7959d8d189f02d",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Routine PT raise while maintaining Buy; not a major upgrade.",
-   "why": "AI: Routine PT raise while maintaining Buy; not a major upgrade."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "IPAR",
-   "headline": "Jefferies Updates Outlook on Interparfums, Inc.",
-   "url": "https://www.moomoo.com/hans/news/post/1008857696",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "PT raise with maintained rating; modest catalyst.",
-   "why": "AI: PT raise with maintained rating; modest catalyst."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "KTOS",
-   "headline": "Kratos Defense & Security Solutions Receives $84.6 Million Order",
-   "url": "https://www.wallstreet-online.de/aktien/branche",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "$84.6M order is small relative to Kratos's size.",
-   "why": "AI: $84.6M order is small relative to Kratos's size."
-  },
   {
    "t": "2026-12-30T14:36:16+00:00",
    "symbol": "MNOV",
@@ -2104,6 +2082,36 @@
    "confidence": 5,
    "ai_view": "Rights offering is dilutive; bad news.",
    "why": "AI: Rights offering is dilutive; bad news."
+  },
+  {
+   "t": "2026-12-30T15:33:07+00:00",
+   "symbol": "DB",
+   "headline": "Deutsche Bank Appointed as Primary Dealer for Greek Government Bonds in 2027",
+   "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Being named one of 18 primary dealers for Greek bonds is a routine, immaterial designation for Deutsche Bank. It is not likely to move the price.",
+   "why": "AI: Being named one of 18 primary dealers for Greek bonds is a routine, immaterial designation for Deutsche Bank. It is not likely to move the price."
+  },
+  {
+   "t": "2026-12-30T15:33:07+00:00",
+   "symbol": "SLGL",
+   "headline": "Sol-Gel Technologies Ltd. Announces Corporate Name Change to Sol-Gel Therapeutics Ltd.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428533/0/en/sol-gel-announces-corporate-name-change-to-sol-gel-therapeutics-and-upcoming-presentation-at-the-2027-dermatology-summit.html",
+   "source": "fiscal.ai",
+   "confidence": 8,
+   "ai_view": "A corporate name change is cosmetic and has no fundamental impact. There is no catalyst here.",
+   "why": "AI: A corporate name change is cosmetic and has no fundamental impact. There is no catalyst here."
+  },
+  {
+   "t": "2026-12-30T15:33:07+00:00",
+   "symbol": "GLE",
+   "headline": "Societe Generale Appointed as Primary Dealer for Greek Government Bonds in 2027",
+   "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+   "source": "fiscal.ai",
+   "confidence": 8,
+   "ai_view": "Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price.",
+   "why": "AI: Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price."
   }
  ],
  "trust": {
@@ -2120,7 +2128,7 @@
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
-  "2026-12-30": 0.2585
+  "2026-12-30": 0.2704
  },
  "events": [
   {

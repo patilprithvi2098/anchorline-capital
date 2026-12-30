@@ -1,36 +1,6 @@
 [
  {
   "t": "2026-12-24T16:05:23+00:00",
-  "symbol": "NDAQ",
-  "headline": "Nasdaq Issues Non-Compliance Notification to Maison Solutions Inc.",
-  "url": "https://www.quantisnow.com/insight/maison-solutions-inc-receives-additional-nasdaq-notification-regarding-delayed-filing-6840562",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "The non-compliance notice concerns Maison Solutions, not Nasdaq's own business, so it gives no reason for NDAQ to rise.",
-  "why": "AI: The non-compliance notice concerns Maison Solutions, not Nasdaq's own business, so it gives no reason for NDAQ to rise."
- },
- {
-  "t": "2026-12-24T16:05:23+00:00",
-  "symbol": "WFC",
-  "headline": "Wells Fargo Maintains Sell Rating on KB Home",
-  "url": "https://www.moomoo.com/news/post/1008515107/a-quick-look-at-today-s-ratings-for-kb-home",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "The story is a Wells Fargo analyst's rating on KB Home, which says nothing about Wells Fargo's own business.",
-  "why": "AI: The story is a Wells Fargo analyst's rating on KB Home, which says nothing about Wells Fargo's own business."
- },
- {
-  "t": "2026-12-24T16:05:23+00:00",
-  "symbol": "MS",
-  "headline": "Morgan Stanley Files Routine Dealing Disclosure for DCC Energy plc",
-  "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9943128",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "This is a routine regulatory dealing filing with no business significance.",
-  "why": "AI: This is a routine regulatory dealing filing with no business significance."
- },
- {
-  "t": "2026-12-24T16:05:23+00:00",
   "symbol": "KO",
   "headline": "Coca-Cola Launches Real-Time Caravan Tracking via Yandex Maps in Uzbekistan",
   "url": "https://www.uzdaily.uz/en/yandex-maps-to-track-coca-colas-new-year-caravan-in-uzbekistan/",
@@ -3998,5 +3968,35 @@
   "confidence": 5,
   "ai_view": "Rights offering is dilutive; bad news.",
   "why": "AI: Rights offering is dilutive; bad news."
+ },
+ {
+  "t": "2026-12-30T15:33:07+00:00",
+  "symbol": "DB",
+  "headline": "Deutsche Bank Appointed as Primary Dealer for Greek Government Bonds in 2027",
+  "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Being named one of 18 primary dealers for Greek bonds is a routine, immaterial designation for Deutsche Bank. It is not likely to move the price.",
+  "why": "AI: Being named one of 18 primary dealers for Greek bonds is a routine, immaterial designation for Deutsche Bank. It is not likely to move the price."
+ },
+ {
+  "t": "2026-12-30T15:33:07+00:00",
+  "symbol": "SLGL",
+  "headline": "Sol-Gel Technologies Ltd. Announces Corporate Name Change to Sol-Gel Therapeutics Ltd.",
+  "url": "https://www.globenewswire.com/news-release/2026/12/30/3428533/0/en/sol-gel-announces-corporate-name-change-to-sol-gel-therapeutics-and-upcoming-presentation-at-the-2027-dermatology-summit.html",
+  "source": "fiscal.ai",
+  "confidence": 8,
+  "ai_view": "A corporate name change is cosmetic and has no fundamental impact. There is no catalyst here.",
+  "why": "AI: A corporate name change is cosmetic and has no fundamental impact. There is no catalyst here."
+ },
+ {
+  "t": "2026-12-30T15:33:07+00:00",
+  "symbol": "GLE",
+  "headline": "Societe Generale Appointed as Primary Dealer for Greek Government Bonds in 2027",
+  "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
+  "source": "fiscal.ai",
+  "confidence": 8,
+  "ai_view": "Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price.",
+  "why": "AI: Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price."
  }
 ]
