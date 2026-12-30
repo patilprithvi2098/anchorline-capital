@@ -1,26 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "NVO",
-  "headline": "Weight Watchers Adds Novo Nordisk's Glemway to Clinical Program",
-  "url": "https://www.globenewswire.com/news-release/2026/12/28/3427679/0/en/weight-watchers-expands-clinical-offerings-with-access-to-novo-s-newly-fda-approved-glemway.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Minor distribution channel addition, immaterial for Novo.",
-  "why": "AI: Minor distribution channel addition, immaterial for Novo."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "PNW",
-  "headline": "Barclays Adjusts Price Target on Pinnacle West Capital to $102 From $94",
-  "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-pinnacle-west-capital-to-102-from-94-ce7959dbde8bf721",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Small target raise from Barclays on a utility; not a major upgrade.",
-  "why": "AI: Small target raise from Barclays on a utility; not a major upgrade."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "DNTH",
   "headline": "Wedbush Raises Price Target on Dianthus Therapeutics to $132 From $122",
   "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-dianthus-therapeutics-to-132-from-122-keeps-outperform-rating-ce7959dbde8ff726",
@@ -3998,5 +3978,25 @@
   "confidence": 20,
   "ai_view": "A pipeline leak is causing service interruptions. That is negative operational news, not a catalyst to lift the price.",
   "why": "AI: A pipeline leak is causing service interruptions. That is negative operational news, not a catalyst to lift the price."
+ },
+ {
+  "t": "2026-12-30T17:07:07+00:00",
+  "symbol": "STLA",
+  "headline": "Stellantis to Sell 49% Stake in Battery Manufacturing JV to Samsung SDI",
+  "url": "https://www.marketscreener.com/news/stellantis-to-sell-49-stake-in-battery-manufacturing-jv-to-samsung-sdi-ce7959d8df8cf72c",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Stellantis is selling its 49% StarPlus battery JV stake to Samsung SDI for $812M, which is small relative to the company and amounts to an EV pullback. The stock is down 1.9% today and the ticker price looks off, so the case for a buy is unclear.",
+  "why": "AI: Stellantis is selling its 49% StarPlus battery JV stake to Samsung SDI for $812M, which is small relative to the company and amounts to an EV pullback. The stock is down 1.9% today and the ticker price looks off, so the case for a buy is unclear."
+ },
+ {
+  "t": "2026-12-30T17:07:07+00:00",
+  "symbol": "BAER",
+  "headline": "Julius Baer Settles Long-Standing Madoff-Related Legal Dispute",
+  "url": "https://www.newsmax.com/finance/streettalk/julius-baer-bernie-madoff-clients/2026/12/30/id/1281135/",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "The ticker trades at $0.14 and is down 5.1%, so it is likely not the Swiss Julius Baer listing. A small $22.75M settlement of an old Madoff dispute is not a material catalyst.",
+  "why": "AI: The ticker trades at $0.14 and is down 5.1%, so it is likely not the Swiss Julius Baer listing. A small $22.75M settlement of an old Madoff dispute is not a material catalyst."
  }
 ]
