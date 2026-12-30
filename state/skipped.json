@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "TNXP",
-  "headline": "Tonix Pharmaceuticals Announces New Payer Coverage Agreement for TONMYA",
-  "url": "https://ir.tonixpharma.com/news-events/press-releases/detail/1655/tonix-pharmaceuticals-announces-another-major-payer",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Coverage for 16 million more lives with an unnamed PBM is incremental; flat reaction suggests a limited move.",
-  "why": "AI: Coverage for 16 million more lives with an unnamed PBM is incremental; flat reaction suggests a limited move."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "BBVA",
   "headline": "BBVA Reports Progress on Share Buyback Program",
   "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
@@ -3998,5 +3988,15 @@
   "confidence": 10,
   "ai_view": "Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares.",
   "why": "AI: Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares."
+ },
+ {
+  "t": "2026-12-30T18:03:17+00:00",
+  "symbol": "AAL",
+  "headline": "Anglo American Commits $100 Million in Relief Funding Following Los Bronces Mine Spill",
+  "url": "https://www.marketscreener.com/news/anglo-american-to-provide-100-million-in-relief-funding-after-chilean-mine-spill-ce7959d8d08bf026",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about Anglo American paying $100M in relief after a mine spill, with Los Bronces still shut down. That is bad news for Anglo American, and the ticker AAL here appears to be American Airlines, so there is no positive catalyst for this stock.",
+  "why": "AI: The story is about Anglo American paying $100M in relief after a mine spill, with Los Bronces still shut down. That is bad news for Anglo American, and the ticker AAL here appears to be American Airlines, so there is no positive catalyst for this stock."
  }
 ]

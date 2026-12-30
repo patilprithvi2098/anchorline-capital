@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T17:58:39+00:00",
+ "generated": "2026-12-30T18:03:20+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-30T17:58:38+00:00",
-  "last_run": "2026-12-30T17:58:34+00:00",
+  "last_success": "2026-12-30T18:03:20+00:00",
+  "last_run": "2026-12-30T18:03:12+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.881,
+  "spy_pct": 5.933,
   "day_pct": 0.0,
-  "spy_now": 729.965,
+  "spy_now": 730.375,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1548,
+ "skipped_total": 1549,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -369,6 +369,10 @@
   },
   {
    "t": "2026-12-30T17:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-30T18:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1351,7 +1355,11 @@
   },
   {
    "t": "2026-12-30T17:45:00Z",
-   "pct": 5.882
+   "pct": 5.886
+  },
+  {
+   "t": "2026-12-30T18:00:00Z",
+   "pct": 5.931
   }
  ],
  "positions": [],
@@ -1385,16 +1393,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "NODK",
-   "headline": "NI Holdings CEO Cindy Launer Resigns Following Board Disagreement",
-   "url": "https://www.marketscreener.com/news/financial-shares-slip-financials-roundup-ce7959d8dd80f723",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "CEO departure after a board disagreement is not positive.",
-   "why": "AI: CEO departure after a board disagreement is not positive."
-  },
   {
    "t": "2026-12-30T14:36:16+00:00",
    "symbol": "BALY",
@@ -2184,6 +2182,16 @@
    "confidence": 10,
    "ai_view": "Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares.",
    "why": "AI: Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares."
+  },
+  {
+   "t": "2026-12-30T18:03:17+00:00",
+   "symbol": "AAL",
+   "headline": "Anglo American Commits $100 Million in Relief Funding Following Los Bronces Mine Spill",
+   "url": "https://www.marketscreener.com/news/anglo-american-to-provide-100-million-in-relief-funding-after-chilean-mine-spill-ce7959d8d08bf026",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The story is about Anglo American paying $100M in relief after a mine spill, with Los Bronces still shut down. That is bad news for Anglo American, and the ticker AAL here appears to be American Airlines, so there is no positive catalyst for this stock.",
+   "why": "AI: The story is about Anglo American paying $100M in relief after a mine spill, with Los Bronces still shut down. That is bad news for Anglo American, and the ticker AAL here appears to be American Airlines, so there is no positive catalyst for this stock."
   }
  ],
  "trust": {
@@ -2200,7 +2208,7 @@
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
-  "2026-12-30": 0.3432
+  "2026-12-30": 0.3509
  },
  "events": [
   {
