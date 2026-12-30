@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T17:30:20+00:00",
+ "generated": "2026-12-30T17:35:03+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-30T17:30:19+00:00",
-  "last_run": "2026-12-30T17:30:15+00:00",
+  "last_success": "2026-12-30T17:35:03+00:00",
+  "last_run": "2026-12-30T17:34:53+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.098,
+  "spy_pct": 6.086,
   "day_pct": 0.0,
-  "spy_now": 731.4,
+  "spy_now": 731.36,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1545,
+ "skipped_total": 1548,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -1340,6 +1340,10 @@
   {
    "t": "2026-12-30T17:15:00Z",
    "pct": 6.109
+  },
+  {
+   "t": "2026-12-30T17:30:00Z",
+   "pct": 6.083
   }
  ],
  "positions": [],
@@ -1373,36 +1377,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "NNDM",
-   "headline": "Nano Dimension Announces Results of 2026 Annual General Meeting of Shareholders",
-   "url": "https://www.morningstar.com/news/globe-newswire/9902939/nano-dimension-announces-results-of-2026-annual-general-meeting-of-shareholders",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine AGM results; no price catalyst.",
-   "why": "AI: Routine AGM results; no price catalyst."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "MKLY",
-   "headline": "McKinley Acquisition Corp Enters Amendment No. 1 to Business Combination Agreement",
-   "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612291744RTRSNEWSCOMBINED_FWN484050_1",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "SPAC trades near trust value; the amended equity value is unlikely to move it.",
-   "why": "AI: SPAC trades near trust value; the amended equity value is unlikely to move it."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "TLRY",
-   "headline": "Tilray Brands, Inc. Announces Date for Fiscal Second Quarter 2027 Financial Results",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428458/0/en/tilray-brands-to-announce-second-quarter-fiscal-year-2027-financial-results-on-january-7-2027.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Only an earnings-date announcement.",
-   "why": "AI: Only an earnings-date announcement."
-  },
   {
    "t": "2026-12-30T14:36:16+00:00",
    "symbol": "NODK",
@@ -2172,6 +2146,36 @@
    "confidence": 20,
    "ai_view": "The ticker trades at $0.14 and is down 5.1%, so it is likely not the Swiss Julius Baer listing. A small $22.75M settlement of an old Madoff dispute is not a material catalyst.",
    "why": "AI: The ticker trades at $0.14 and is down 5.1%, so it is likely not the Swiss Julius Baer listing. A small $22.75M settlement of an old Madoff dispute is not a material catalyst."
+  },
+  {
+   "t": "2026-12-30T17:34:59+00:00",
+   "symbol": "LZM",
+   "headline": "Lifezone Metals Enters Binding Agreement to Sell 84% Stake in Tembo Nickel Project for $831 Million",
+   "url": "https://www.marketscreener.com/news/lifezone-metals-to-sell-tanzania-nickel-project-stake-for-831-million-shares-up-pre-bell-ce7959d8db81fe22",
+   "source": "fiscal.ai",
+   "confidence": 55,
+   "ai_view": "Lifezone signed a binding deal to sell 84% of Tembo Nickel to Lygend for $831 million, a large cash value relative to its small market cap. The stock is down 4% today, so the news may not be fully priced in yet.",
+   "why": "Limit: price under $5"
+  },
+  {
+   "t": "2026-12-30T17:34:59+00:00",
+   "symbol": "CAML",
+   "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine disclosure of a 3.66% holding and is not a company-level catalyst.",
+   "why": "AI: This is a routine disclosure of a 3.66% holding and is not a company-level catalyst."
+  },
+  {
+   "t": "2026-12-30T17:34:59+00:00",
+   "symbol": "BCS",
+   "headline": "Barclays PLC Increases Stake in Changfeng Pharmaceutical",
+   "url": "https://www.moomoo.com/hans/news/post/1008851907",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares.",
+   "why": "AI: Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares."
   }
  ],
  "trust": {
@@ -2188,7 +2192,7 @@
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
-  "2026-12-30": 0.331
+  "2026-12-30": 0.3432
  },
  "events": [
   {

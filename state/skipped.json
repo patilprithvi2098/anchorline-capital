@@ -1,36 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "DNTH",
-  "headline": "Wedbush Raises Price Target on Dianthus Therapeutics to $132 From $122",
-  "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-dianthus-therapeutics-to-132-from-122-keeps-outperform-rating-ce7959dbde8ff726",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Target raise with rating unchanged; minor.",
-  "why": "AI: Target raise with rating unchanged; minor."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "AU",
-  "headline": "AngloGold Ashanti Awarded 12 Gold Exploration Blocks in Egypt",
-  "url": "https://canadaafrica.ca/blogs/daily-news-summary/canada-africa-daily-news-2026-12-28",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Exploration blocks are early stage and immaterial near term.",
-  "why": "AI: Exploration blocks are early stage and immaterial near term."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "RFL",
-  "headline": "Rafael Holdings Announces FDA Acceptance and Priority Review for Remibetadex NDA",
-  "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "NDA acceptance with priority review is positive but procedural, and the stock is falling 6.6%, suggesting the market isn't rewarding it.",
-  "why": "AI: NDA acceptance with priority review is positive but procedural, and the stock is falling 6.6%, suggesting the market isn't rewarding it."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "TNXP",
   "headline": "Tonix Pharmaceuticals Announces New Payer Coverage Agreement for TONMYA",
   "url": "https://ir.tonixpharma.com/news-events/press-releases/detail/1655/tonix-pharmaceuticals-announces-another-major-payer",
@@ -3998,5 +3968,35 @@
   "confidence": 20,
   "ai_view": "The ticker trades at $0.14 and is down 5.1%, so it is likely not the Swiss Julius Baer listing. A small $22.75M settlement of an old Madoff dispute is not a material catalyst.",
   "why": "AI: The ticker trades at $0.14 and is down 5.1%, so it is likely not the Swiss Julius Baer listing. A small $22.75M settlement of an old Madoff dispute is not a material catalyst."
+ },
+ {
+  "t": "2026-12-30T17:34:59+00:00",
+  "symbol": "LZM",
+  "headline": "Lifezone Metals Enters Binding Agreement to Sell 84% Stake in Tembo Nickel Project for $831 Million",
+  "url": "https://www.marketscreener.com/news/lifezone-metals-to-sell-tanzania-nickel-project-stake-for-831-million-shares-up-pre-bell-ce7959d8db81fe22",
+  "source": "fiscal.ai",
+  "confidence": 55,
+  "ai_view": "Lifezone signed a binding deal to sell 84% of Tembo Nickel to Lygend for $831 million, a large cash value relative to its small market cap. The stock is down 4% today, so the news may not be fully priced in yet.",
+  "why": "Limit: price under $5"
+ },
+ {
+  "t": "2026-12-30T17:34:59+00:00",
+  "symbol": "CAML",
+  "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
+  "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine disclosure of a 3.66% holding and is not a company-level catalyst.",
+  "why": "AI: This is a routine disclosure of a 3.66% holding and is not a company-level catalyst."
+ },
+ {
+  "t": "2026-12-30T17:34:59+00:00",
+  "symbol": "BCS",
+  "headline": "Barclays PLC Increases Stake in Changfeng Pharmaceutical",
+  "url": "https://www.moomoo.com/hans/news/post/1008851907",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares.",
+  "why": "AI: Barclays raising its stake in another company is an immaterial filing and should not move Barclays' own shares."
  }
 ]
