@@ -1177,6 +1177,11 @@
    "t": "2026-12-29T13:32:06+00:00",
    "kind": "report",
    "text": "Daily report sent (0 buys, 0 sells)."
+  },
+  {
+   "t": "2026-12-30T13:33:17+00:00",
+   "kind": "report",
+   "text": "Daily report sent (0 buys, 0 sells)."
   }
  ],
  "buys": {
@@ -1192,11 +1197,11 @@
   "2026-12-28": [],
   "2026-12-29": []
  },
- "last_run": "2026-12-30T13:22:45+00:00",
+ "last_run": "2026-12-30T13:33:12+00:00",
  "start_equity": 100000.0,
  "start_date": "2026-12-16",
  "spy_start": 689.42,
- "last_success": "2026-12-30T13:22:49+00:00",
+ "last_success": "2026-12-30T13:33:17+00:00",
  "last_error": "",
  "news_cursor": "2026-12-29T18:25:20+00:00",
  "assets": {
@@ -2637,5 +2642,5 @@
   "RYAAY": true
  },
  "skipped_total": 1408,
- "last_report_date": "2026-12-29"
+ "last_report_date": "2026-12-30"
 }
