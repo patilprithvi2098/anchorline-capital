@@ -1,85 +1,5 @@
 [
  {
-  "t": "2026-12-24T16:05:23+00:00",
-  "symbol": "KO",
-  "headline": "Coca-Cola Launches Real-Time Caravan Tracking via Yandex Maps in Uzbekistan",
-  "url": "https://www.uzdaily.uz/en/yandex-maps-to-track-coca-colas-new-year-caravan-in-uzbekistan/",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results.",
-  "why": "AI: A holiday caravan promotion in Uzbekistan is immaterial to Coca-Cola's results."
- },
- {
-  "t": "2026-12-24T16:33:06+00:00",
-  "symbol": "DEO",
-  "headline": "Diageo India Opens Applications for 2027 World Class Bartending Competition",
-  "url": "https://www.prnewswire.com/in/news-releases/world-class-by-diageo-returns-in-2027-with-more-to-discover-across-south-asias-cocktail-scene-302974793.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Diageo India opening applications for a bartending competition is a routine marketing event. It is not material to the share price.",
-  "why": "AI: Diageo India opening applications for a bartending competition is a routine marketing event. It is not material to the share price."
- },
- {
-  "t": "2026-12-24T16:33:06+00:00",
-  "symbol": "BCS",
-  "headline": "Barclays Bank PLC Securities Admitted to Official List by FCA",
-  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70464440-financial-conduct-authority-notice-of-admission-to-the-official-list-015.htm",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "The FCA admitted new Barclays securitized derivatives to the Official List, which is a routine administrative listing. It is not a price-moving event.",
-  "why": "AI: The FCA admitted new Barclays securitized derivatives to the Official List, which is a routine administrative listing. It is not a price-moving event."
- },
- {
-  "t": "2026-12-24T17:05:35+00:00",
-  "symbol": "ORA",
-  "headline": "Orange and Morrison sign definitive agreements for data center joint venture in France",
-  "url": "https://www.globenewswire.com/news-release/2026/12/24/3427290/0/en/orange-orange-and-morrison-sign-definitive-agreements-for-their-data-centre-joint-venture-in-france.html",
-  "source": "fiscal.ai",
-  "confidence": 40,
-  "ai_view": "Orange and Morrison signed definitive agreements for a French data center JV, but no size or financial terms are given. It is unlikely to move a large telecom much, and a same-day downgrade offsets it.",
-  "why": "AI: Orange and Morrison signed definitive agreements for a French data center JV, but no size or financial terms are given. It is unlikely to move a large telecom much, and a same-day downgrade offsets it."
- },
- {
-  "t": "2026-12-24T17:05:35+00:00",
-  "symbol": "ORA",
-  "headline": "AlphaValue/Baader Europe downgrades Orange to Reduce",
-  "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-orange-to-reduce-ce7959dbd88ff12d",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "AlphaValue/Baader downgraded Orange to Reduce. That is negative news, and we only buy.",
-  "why": "AI: AlphaValue/Baader downgraded Orange to Reduce. That is negative news, and we only buy."
- },
- {
-  "t": "2026-12-24T17:05:35+00:00",
-  "symbol": "IRE",
-  "headline": "Astea Financial Restructuring Involves Shareholder Iren S.p.A.",
-  "url": "https://www.milanofinanza.it/news/reti-elettriche-la-crescita-di-dea-spa-passa-dalle-acquisizioni-il-nodo-dei-capitali-per-il-2027-202612241031312657",
-  "source": "fiscal.ai",
-  "confidence": 15,
-  "ai_view": "Astea's restructuring reassesses Iren's 21.3% stake, which is vague and possibly negative. The stock is also already up 16.6% today, above the 8% cap.",
-  "why": "AI: Astea's restructuring reassesses Iren's 21.3% stake, which is vague and possibly negative. The stock is also already up 16.6% today, above the 8% cap."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "CDLR",
-  "headline": "Cadeler plc Secures New Offshore Wind Foundation Installation Contract in Europe",
-  "url": "https://ayondo.com/en/bwr/US12738K1097/cadeler/cadeler-secures-significant-foundation-transport-and-installation-contract-with-undisclosed-client-20261227170319r1",
-  "source": "fiscal.ai",
-  "confidence": 55,
-  "ai_view": "Cadeler won a new offshore wind foundation installation contract in Europe, which the story calls a significant expansion of that business. New contract revenue should lift the stock, which is flat today, though no contract value is given.",
-  "why": "Limit: confidence 55 below 62 needed for this source"
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "SGRY",
-  "headline": "Surgery Partners Special Committee Determines UnitedHealth Group Proposal Likely to Result in Superior Offer",
-  "url": "https://finviz.com/news/436499/surgery-partners-special-committee-of-the-board-of-directors-determines-unsolicited-proposal-from-unitedhealth-group-reasonably-likely-to-result-in-a-superior-proposal",
-  "source": "fiscal.ai",
-  "confidence": 48,
-  "ai_view": "Committee deeming the UnitedHealth bid likely superior is positive, but the stock barely moved, suggesting the bid was already known and priced in.",
-  "why": "AI: Committee deeming the UnitedHealth bid likely superior is positive, but the stock barely moved, suggesting the bid was already known and priced in."
- },
- {
   "t": "2026-12-28T14:37:30+00:00",
   "symbol": "TGS",
   "headline": "TGS Awarded OBN Contract in West Africa",
@@ -3998,5 +3918,85 @@
   "confidence": 8,
   "ai_view": "Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price.",
   "why": "AI: Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "INTC",
+  "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+  "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Only a vague hint that Intel is considering buying a startup; acquirers rarely rise on such news.",
+  "why": "AI: Only a vague hint that Intel is considering buying a startup; acquirers rarely rise on such news."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "PG",
+  "headline": "Procter & Gamble Acquires Skincare Brand Drmtlgy",
+  "url": "https://www.milanofinanza.it/fashion/procter-gamble-rileva-la-label-di-skincare-drmtlgy-202612301137257872",
+  "source": "fiscal.ai",
+  "confidence": 30,
+  "ai_view": "Small skincare brand purchase is immaterial to P&G's size and unlikely to move the stock.",
+  "why": "AI: Small skincare brand purchase is immaterial to P&G's size and unlikely to move the stock."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "SPCX",
+  "headline": "SpaceX Reportedly Used Anthropic AI Models to Train Grok",
+  "url": "https://www.marketscreener.com/news/spacex-covertly-used-anthropic-ai-models-to-train-grok-ce7959d8d180f22c",
+  "source": "fiscal.ai",
+  "confidence": 25,
+  "ai_view": "Report about AI model training is not a positive company-level catalyst and the stock is down today.",
+  "why": "AI: Report about AI model training is not a positive company-level catalyst and the stock is down today."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "MFC",
+  "headline": "Manulife Investments Announces 2026 Annual Reinvested Distributions for ETFs and Mutual Funds",
+  "url": "https://www.newswire.ca/news-releases/manulife-investments-announces-final-reinvested-capital-gains-distributions-for-manulife-exchange-traded-funds-and-etf-series-of-manulife-funds-891374378.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine ETF and mutual fund distribution notice with no impact on Manulife's earnings.",
+  "why": "AI: This is a routine ETF and mutual fund distribution notice with no impact on Manulife's earnings."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "META",
+  "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+  "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "An executive apology over remarks is negative or neutral news, not a catalyst for the stock to rise.",
+  "why": "AI: An executive apology over remarks is negative or neutral news, not a catalyst for the stock to rise."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "BNS",
+  "headline": "Dynamic Announces Final Year-End Reinvested Distributions for Active ETFs",
+  "url": "https://www.newswire.ca/fr/news-releases/dynamique-annonce-les-montants-finaux-des-distributions-reinvesties-de-fin-d-annee-des-fnb-actifs-dynamique-et-de-la-serie-fnb-801650793.html",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "This is a routine ETF distribution notice and is immaterial to the bank.",
+  "why": "AI: This is a routine ETF distribution notice and is immaterial to the bank."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "HUM",
+  "headline": "Humana Faces Ongoing Class Action Litigation Over Website Tracking Practices",
+  "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "Ongoing privacy class action litigation is bad, old news.",
+  "why": "AI: Ongoing privacy class action litigation is bad, old news."
+ },
+ {
+  "t": "2026-12-30T16:05:34+00:00",
+  "symbol": "CI",
+  "headline": "Cigna Faces Ongoing Class Action Lawsuit Over Data Privacy Allegations",
+  "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "The court let class action claims proceed against Cigna, which is negative news.",
+  "why": "AI: The court let class action claims proceed against Cigna, which is negative news."
  }
 ]

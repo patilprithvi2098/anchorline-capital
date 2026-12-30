@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T16:00:57+00:00",
+ "generated": "2026-12-30T16:05:41+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-30T16:00:57+00:00",
-  "last_run": "2026-12-30T16:00:52+00:00",
+  "last_success": "2026-12-30T16:05:41+00:00",
+  "last_run": "2026-12-30T16:05:30+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 6.431,
+  "spy_pct": 6.385,
   "day_pct": 0.0,
-  "spy_now": 733.76,
+  "spy_now": 733.435,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1528,
+ "skipped_total": 1536,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -1292,6 +1292,10 @@
   {
    "t": "2026-12-30T15:45:00Z",
    "pct": 6.378
+  },
+  {
+   "t": "2026-12-30T16:00:00Z",
+   "pct": 6.385
   }
  ],
  "positions": [],
@@ -1325,86 +1329,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "MNOV",
-   "headline": "Maxim Group and Roth Capital Partners Downgrade MediciNova",
-   "url": "https://www.marketscreener.com/news/maxim-downgrades-medicinova-to-hold-from-buy-ce7959d8da8aff21",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Downgrades after trial results are bad news.",
-   "why": "AI: Downgrades after trial results are bad news."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "DXLG",
-   "headline": "Destination XL Group Shareholders Reject Merger Proposal Following FullBeauty Termination",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/destination-xl-group-shareholders-reject-share-issuance-proposal-for-fullbeauty-merger-1036856386",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Merger terminated; bad news.",
-   "why": "AI: Merger terminated; bad news."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "GCTS",
-   "headline": "GCT Semiconductor Signs Letter of Intent with Munitus Edge for Advanced Security Integration",
-   "url": "https://ittech-pulse.com/news/gct-semiconductor-munitus-edge-5g-security-post-quantum-encryption/",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Non-binding LOI to explore security integration; no financial terms, unlikely to move price.",
-   "why": "AI: Non-binding LOI to explore security integration; no financial terms, unlikely to move price."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "USIO",
-   "headline": "Usio, Inc. Announces Partnership with College Football Bowl Organizations",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428219/22940/en/usio-powers-college-football-bowl-season-with-bowl-branded-prepaid-mastercard-cards.html",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Small promotional partnership with no disclosed financial size.",
-   "why": "AI: Small promotional partnership with no disclosed financial size."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "FRD",
-   "headline": "Friedman Industries Expands Credit Facility to $225 Million",
-   "url": "https://www.marketscreener.com/news/friedman-industries-expands-credit-facility-to-225-million-ce7959d8de8bf327",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Credit facility expansion is routine financing.",
-   "why": "AI: Credit facility expansion is routine financing."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "UAMY",
-   "headline": "United States Antimony Corporation Issues 2026 Shareholder Letter Detailing Operational Milestones",
-   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/united-states-antimony-letter-to-shareholders-1566982",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Year-end letter recapping 2026 milestones; no new event.",
-   "why": "AI: Year-end letter recapping 2026 milestones; no new event."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "LMRI",
-   "headline": "Lumexa Imaging Opens Four New Outpatient Imaging Centers in December",
-   "url": "https://pluang.com/en/news-feed/lumexa-imaging-catat-pembukaan-pusat-baru-terbanyak-2026",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Incremental center openings, not material news.",
-   "why": "AI: Incremental center openings, not material news."
-  },
-  {
-   "t": "2026-12-30T14:36:16+00:00",
-   "symbol": "FRMI",
-   "headline": "Fermi Inc. Enters Amended and Restated Ground Lease for Project Matador",
-   "url": "https://finviz.com/news/436936/fermi-signs-amended-and-restated-ground-lease-with-the-texas-tech-university-system-for-project-matador-in-amarillo-texas",
-   "source": "fiscal.ai",
-   "confidence": 25,
-   "ai_view": "Amended ground lease is administrative.",
-   "why": "AI: Amended ground lease is administrative."
-  },
   {
    "t": "2026-12-30T14:36:16+00:00",
    "symbol": "BY",
@@ -2124,6 +2048,86 @@
    "confidence": 8,
    "ai_view": "Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price.",
    "why": "AI: Primary dealer status for Greek bonds is a routine designation shared with many banks. It is immaterial to Societe Generale's price."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "INTC",
+   "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+   "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Only a vague hint that Intel is considering buying a startup; acquirers rarely rise on such news.",
+   "why": "AI: Only a vague hint that Intel is considering buying a startup; acquirers rarely rise on such news."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "PG",
+   "headline": "Procter & Gamble Acquires Skincare Brand Drmtlgy",
+   "url": "https://www.milanofinanza.it/fashion/procter-gamble-rileva-la-label-di-skincare-drmtlgy-202612301137257872",
+   "source": "fiscal.ai",
+   "confidence": 30,
+   "ai_view": "Small skincare brand purchase is immaterial to P&G's size and unlikely to move the stock.",
+   "why": "AI: Small skincare brand purchase is immaterial to P&G's size and unlikely to move the stock."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "SPCX",
+   "headline": "SpaceX Reportedly Used Anthropic AI Models to Train Grok",
+   "url": "https://www.marketscreener.com/news/spacex-covertly-used-anthropic-ai-models-to-train-grok-ce7959d8d180f22c",
+   "source": "fiscal.ai",
+   "confidence": 25,
+   "ai_view": "Report about AI model training is not a positive company-level catalyst and the stock is down today.",
+   "why": "AI: Report about AI model training is not a positive company-level catalyst and the stock is down today."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "MFC",
+   "headline": "Manulife Investments Announces 2026 Annual Reinvested Distributions for ETFs and Mutual Funds",
+   "url": "https://www.newswire.ca/news-releases/manulife-investments-announces-final-reinvested-capital-gains-distributions-for-manulife-exchange-traded-funds-and-etf-series-of-manulife-funds-891374378.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine ETF and mutual fund distribution notice with no impact on Manulife's earnings.",
+   "why": "AI: This is a routine ETF and mutual fund distribution notice with no impact on Manulife's earnings."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "META",
+   "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+   "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "An executive apology over remarks is negative or neutral news, not a catalyst for the stock to rise.",
+   "why": "AI: An executive apology over remarks is negative or neutral news, not a catalyst for the stock to rise."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "BNS",
+   "headline": "Dynamic Announces Final Year-End Reinvested Distributions for Active ETFs",
+   "url": "https://www.newswire.ca/fr/news-releases/dynamique-annonce-les-montants-finaux-des-distributions-reinvesties-de-fin-d-annee-des-fnb-actifs-dynamique-et-de-la-serie-fnb-801650793.html",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "This is a routine ETF distribution notice and is immaterial to the bank.",
+   "why": "AI: This is a routine ETF distribution notice and is immaterial to the bank."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "HUM",
+   "headline": "Humana Faces Ongoing Class Action Litigation Over Website Tracking Practices",
+   "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "Ongoing privacy class action litigation is bad, old news.",
+   "why": "AI: Ongoing privacy class action litigation is bad, old news."
+  },
+  {
+   "t": "2026-12-30T16:05:34+00:00",
+   "symbol": "CI",
+   "headline": "Cigna Faces Ongoing Class Action Lawsuit Over Data Privacy Allegations",
+   "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The court let class action claims proceed against Cigna, which is negative news.",
+   "why": "AI: The court let class action claims proceed against Cigna, which is negative news."
   }
  ],
  "trust": {
@@ -2140,7 +2144,7 @@
   "2026-12-24": 0.2824,
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
-  "2026-12-30": 0.2704
+  "2026-12-30": 0.2926
  },
  "events": [
   {
