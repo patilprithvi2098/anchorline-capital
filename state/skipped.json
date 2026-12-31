@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-28T15:34:41+00:00",
-  "symbol": "DRTS",
-  "headline": "Alpha Tau Medical Receives Marketing Approval for Alpha DaRT in Israel for Pancreatic Cancer",
-  "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "The Israeli marketing approval is a real event, but the stock is already up 8.0% today, so the move is likely priced in. Israel is also a small market.",
-  "why": "AI: The Israeli marketing approval is a real event, but the stock is already up 8.0% today, so the move is likely priced in. Israel is also a small market."
- },
- {
-  "t": "2026-12-28T15:34:41+00:00",
-  "symbol": "ITRN",
-  "headline": "Ituran Location and Control Ltd. to Present at the 29th Annual Needham Growth Conference",
-  "url": "https://www.morningstar.com/news/pr-newswire/20261228ln26972/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Conference participation is routine and not a price-moving event.",
-  "why": "AI: Conference participation is routine and not a price-moving event."
- },
- {
-  "t": "2026-12-28T15:34:41+00:00",
-  "symbol": "VIST",
-  "headline": "Vista Energy, S.A.B. de C.V. Files Form 6-K with the SEC",
-  "url": "https://www.finanznachrichten.de/nachrichten-branche/oel-gas.htm",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "A generic 6-K filing with no disclosed content gives no catalyst.",
-  "why": "AI: A generic 6-K filing with no disclosed content gives no catalyst."
- },
- {
-  "t": "2026-12-28T15:34:41+00:00",
-  "symbol": "SPOT",
-  "headline": "Fast Moving Consumer Goods, Inc. Sponsors 'Behind The Bottle' Podcast Episode on Spotify",
-  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476016-behind-the-bottle-caliente-spirits-fest-podcast-now-streaming-on-spotify-sponsored-by-fast-moving-consumer-goods-inc-200.htm",
-  "source": "fiscal.ai",
-  "confidence": 5,
-  "ai_view": "A third party sponsoring a podcast episode is immaterial to Spotify.",
-  "why": "AI: A third party sponsoring a podcast episode is immaterial to Spotify."
- },
- {
   "t": "2026-12-28T16:02:42+00:00",
   "symbol": "CRWD",
   "headline": "CrowdStrike Named a Frost Radar\u2122 Visionary Leader in Exposure Discovery, Assessment, and Prioritization",
@@ -3998,5 +3958,45 @@
   "confidence": 10,
   "ai_view": "Technical outage is bad news.",
   "why": "AI: Technical outage is bad news."
+ },
+ {
+  "t": "2026-12-31T17:06:11+00:00",
+  "symbol": "SBS",
+  "headline": "SABESP Reports Record Sanitation Investments and Social Tariff Expansion",
+  "url": "https://jornalcomunicacaoativa.com.br/2026/12/investimento-historico-no-saneamento-de-sp-e-acompanhado-por-avancos-sociais-e-tarifa-abaixo-do-que-seria-cobrado-com-a-sabesp-estatal/",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "This is a recap of investment over the past two years with no new financial surprise, so it gives no near-term catalyst.",
+  "why": "AI: This is a recap of investment over the past two years with no new financial surprise, so it gives no near-term catalyst."
+ },
+ {
+  "t": "2026-12-31T17:06:11+00:00",
+  "symbol": "BG",
+  "headline": "BAWAG Group AG: Director's Dealings Notification",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497985-pta-dd-bawag-group-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The story is about BAWAG Group, not Bunge (BG), so the ticker looks mismatched. A CEO moving shares to a family foundation is not a catalyst anyway.",
+  "why": "AI: The story is about BAWAG Group, not Bunge (BG), so the ticker looks mismatched. A CEO moving shares to a family foundation is not a catalyst anyway."
+ },
+ {
+  "t": "2026-12-31T17:06:11+00:00",
+  "symbol": "EQT",
+  "headline": "EQT Portfolio Company Cerba HealthCare to Change Ownership",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498345-eqt-portfolio-company-cerba-healthcare-to-change-ownership-008.htm",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "The ticker EQT is the US gas producer, not the Swedish EQT AB private equity firm that owns Cerba. The story is vague and not a catalyst for this stock.",
+  "why": "AI: The ticker EQT is the US gas producer, not the Swedish EQT AB private equity firm that owns Cerba. The story is vague and not a catalyst for this stock."
+ },
+ {
+  "t": "2026-12-31T17:06:11+00:00",
+  "symbol": "ELPC",
+  "headline": "Copel Implements Satellite Communication for Service Vehicles",
+  "url": "https://www.minutorural.com.br/noticia/22750/copel-instala-comunicacao-via-satelite-em-1-280-veiculos-para-agilizar-atendimento-no-parana",
+  "source": "fiscal.ai",
+  "confidence": 5,
+  "ai_view": "A minor operational technology rollout like this is immaterial to the share price.",
+  "why": "AI: A minor operational technology rollout like this is immaterial to the share price."
  }
 ]

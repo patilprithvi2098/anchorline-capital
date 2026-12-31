@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T17:01:35+00:00",
+ "generated": "2026-12-31T17:06:16+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-31T17:01:34+00:00",
-  "last_run": "2026-12-31T17:01:30+00:00",
+  "last_success": "2026-12-31T17:06:16+00:00",
+  "last_run": "2026-12-31T17:06:07+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.592,
+  "spy_pct": 4.615,
   "day_pct": 0.0,
-  "spy_now": 721.12,
+  "spy_now": 721.235,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1657,
+ "skipped_total": 1661,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -1555,7 +1555,7 @@
   },
   {
    "t": "2026-12-31T17:00:00Z",
-   "pct": 4.673
+   "pct": 4.582
   }
  ],
  "positions": [],
@@ -1589,46 +1589,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "TRNR",
-   "headline": "Interactive Strength Inc. Completes Acquisition of STEPR, Inc.",
-   "url": "https://markets.businessinsider.com/newsroom/en/healthcare-and-pharmaceutical/trnr-completes-acquisition-of-stepr-increasing-2026-pro-forma-revenue-1567094-n7sn2a",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Completion of previously announced small acquisition; not new.",
-   "why": "AI: Completion of previously announced small acquisition; not new."
-  },
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "SXTP",
-   "headline": "60 Degrees Pharmaceuticals Announces FDA Meeting to Discuss Potential Conditional Approval of Tafenoquine for Canine Babesiosis",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428499/0/en/60-degrees-pharmaceuticals-announces-fda-meeting-to-discuss-potential-conditional-approval-of-tafenoquine-for-canine-babesiosis.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Only a presubmission meeting, not approval.",
-   "why": "AI: Only a presubmission meeting, not approval."
-  },
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "AMIX",
-   "headline": "Autonomix Medical Granted U.S. Patent Covering Foundational Neural Sensing Technology",
-   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428842/0/en/autonomix-medical-granted-u-s-patent-covering-foundational-neural-sensing-technology.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Patent grant rarely moves price meaningfully.",
-   "why": "AI: Patent grant rarely moves price meaningfully."
-  },
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "TCRX",
-   "headline": "Wedbush Adjusts Price Target on TScan Therapeutics to $5 From $1, Maintains Neutral Rating",
-   "url": "https://de.marketscreener.com/boerse-nachrichten/tscan-therapeutics-inc-wedbush-bekraeftigt-seine-neutrale-bewertung-ce7959d8d180f027",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Neutral rating maintained; target below price context, stock down 12%.",
-   "why": "AI: Neutral rating maintained; target below price context, stock down 12%."
-  },
   {
    "t": "2026-12-31T14:35:49+00:00",
    "symbol": "QNME",
@@ -2388,6 +2348,46 @@
    "confidence": 10,
    "ai_view": "Technical outage is bad news.",
    "why": "AI: Technical outage is bad news."
+  },
+  {
+   "t": "2026-12-31T17:06:11+00:00",
+   "symbol": "SBS",
+   "headline": "SABESP Reports Record Sanitation Investments and Social Tariff Expansion",
+   "url": "https://jornalcomunicacaoativa.com.br/2026/12/investimento-historico-no-saneamento-de-sp-e-acompanhado-por-avancos-sociais-e-tarifa-abaixo-do-que-seria-cobrado-com-a-sabesp-estatal/",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "This is a recap of investment over the past two years with no new financial surprise, so it gives no near-term catalyst.",
+   "why": "AI: This is a recap of investment over the past two years with no new financial surprise, so it gives no near-term catalyst."
+  },
+  {
+   "t": "2026-12-31T17:06:11+00:00",
+   "symbol": "BG",
+   "headline": "BAWAG Group AG: Director's Dealings Notification",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497985-pta-dd-bawag-group-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The story is about BAWAG Group, not Bunge (BG), so the ticker looks mismatched. A CEO moving shares to a family foundation is not a catalyst anyway.",
+   "why": "AI: The story is about BAWAG Group, not Bunge (BG), so the ticker looks mismatched. A CEO moving shares to a family foundation is not a catalyst anyway."
+  },
+  {
+   "t": "2026-12-31T17:06:11+00:00",
+   "symbol": "EQT",
+   "headline": "EQT Portfolio Company Cerba HealthCare to Change Ownership",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498345-eqt-portfolio-company-cerba-healthcare-to-change-ownership-008.htm",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "The ticker EQT is the US gas producer, not the Swedish EQT AB private equity firm that owns Cerba. The story is vague and not a catalyst for this stock.",
+   "why": "AI: The ticker EQT is the US gas producer, not the Swedish EQT AB private equity firm that owns Cerba. The story is vague and not a catalyst for this stock."
+  },
+  {
+   "t": "2026-12-31T17:06:11+00:00",
+   "symbol": "ELPC",
+   "headline": "Copel Implements Satellite Communication for Service Vehicles",
+   "url": "https://www.minutorural.com.br/noticia/22750/copel-instala-comunicacao-via-satelite-em-1-280-veiculos-para-agilizar-atendimento-no-parana",
+   "source": "fiscal.ai",
+   "confidence": 5,
+   "ai_view": "A minor operational technology rollout like this is immaterial to the share price.",
+   "why": "AI: A minor operational technology rollout like this is immaterial to the share price."
   }
  ],
  "trust": {
@@ -2405,7 +2405,7 @@
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
   "2026-12-30": 0.3509,
-  "2026-12-31": 0.2534
+  "2026-12-31": 0.2676
  },
  "events": [
   {
