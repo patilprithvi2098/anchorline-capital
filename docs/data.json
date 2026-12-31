@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T17:57:26+00:00",
+ "generated": "2026-12-31T18:02:05+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-31T17:57:26+00:00",
-  "last_run": "2026-12-31T17:57:23+00:00",
+  "last_success": "2026-12-31T18:02:05+00:00",
+  "last_run": "2026-12-31T18:01:59+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.391,
+  "spy_pct": 4.474,
   "day_pct": 0.0,
-  "spy_now": 719.7,
+  "spy_now": 720.26,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1664,
+ "skipped_total": 1665,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -477,6 +477,10 @@
   },
   {
    "t": "2026-12-31T17:45:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-31T18:00:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1579,7 +1583,11 @@
   },
   {
    "t": "2026-12-31T17:45:00Z",
-   "pct": 4.369
+   "pct": 4.521
+  },
+  {
+   "t": "2026-12-31T18:00:00Z",
+   "pct": 4.465
   }
  ],
  "positions": [],
@@ -1613,16 +1621,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "NVNO",
-   "headline": "enVVeno Medical Corporation Plans to Expedite enVVe Development",
-   "url": "https://investbamboo.com/stocks/nasdaq/nvno",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Vague plan to accelerate development, no concrete new milestone.",
-   "why": "AI: Vague plan to accelerate development, no concrete new milestone."
-  },
   {
    "t": "2026-12-31T14:35:49+00:00",
    "symbol": "DFNS",
@@ -2412,6 +2410,16 @@
    "confidence": 10,
    "ai_view": "Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst.",
    "why": "AI: Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst."
+  },
+  {
+   "t": "2026-12-31T18:02:03+00:00",
+   "symbol": "SAN",
+   "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+   "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+   "source": "fiscal.ai",
+   "confidence": 20,
+   "ai_view": "The story is a routine confirmation that a hybrid instrument tied to the Mobico acquisition will be redeemed. It is not a material company-level catalyst for Santander's stock, which is also down 1.5% today.",
+   "why": "AI: The story is a routine confirmation that a hybrid instrument tied to the Mobico acquisition will be redeemed. It is not a material company-level catalyst for Santander's stock, which is also down 1.5% today."
   }
  ],
  "trust": {
@@ -2429,7 +2437,7 @@
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
   "2026-12-30": 0.3509,
-  "2026-12-31": 0.2806
+  "2026-12-31": 0.288
  },
  "events": [
   {

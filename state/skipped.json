@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-28T17:03:26+00:00",
-  "symbol": "BC",
-  "headline": "Banca Akros Maintains 'Accumulate' Rating and \u20ac100 Target Price for Brunello Cucinelli",
-  "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-b-cucinelli-akros-conferma-tp-a-100-euro-202612281540014961",
-  "source": "fiscal.ai",
-  "confidence": 25,
-  "ai_view": "Banca Akros only reaffirmed its existing rating and target, so this is not new news. The ticker may also be mismatched.",
-  "why": "AI: Banca Akros only reaffirmed its existing rating and target, so this is not new news. The ticker may also be mismatched."
- },
- {
-  "t": "2026-12-28T17:03:26+00:00",
   "symbol": "SPG",
   "headline": "Springer Nature Reports Cybersecurity Incident and System Shutdown",
   "url": "https://www.nasdaq.com/articles/springer-nature-temporarily-shuts-down-publishing-platforms-owing-cybersecurity-incident",
@@ -3998,5 +3988,15 @@
   "confidence": 10,
   "ai_view": "Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst.",
   "why": "AI: Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst."
+ },
+ {
+  "t": "2026-12-31T18:02:03+00:00",
+  "symbol": "SAN",
+  "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+  "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+  "source": "fiscal.ai",
+  "confidence": 20,
+  "ai_view": "The story is a routine confirmation that a hybrid instrument tied to the Mobico acquisition will be redeemed. It is not a material company-level catalyst for Santander's stock, which is also down 1.5% today.",
+  "why": "AI: The story is a routine confirmation that a hybrid instrument tied to the Mobico acquisition will be redeemed. It is not a material company-level catalyst for Santander's stock, which is also down 1.5% today."
  }
 ]
