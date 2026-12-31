@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T17:15:31+00:00",
+ "generated": "2026-12-31T17:20:08+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-31T17:15:30+00:00",
-  "last_run": "2026-12-31T17:15:26+00:00",
+  "last_success": "2026-12-31T17:20:08+00:00",
+  "last_run": "2026-12-31T17:20:03+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,7 +31,7 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.499,
+  "spy_pct": 4.465,
   "day_pct": 0.0,
   "spy_now": 720.44,
   "spy_start": 689.42
@@ -1560,6 +1560,10 @@
   {
    "t": "2026-12-31T17:00:00Z",
    "pct": 4.505
+  },
+  {
+   "t": "2026-12-31T17:15:00Z",
+   "pct": 4.469
   }
  ],
  "positions": [],
