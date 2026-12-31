@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T15:27:56+00:00",
+ "generated": "2026-12-31T15:32:36+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-31T15:27:56+00:00",
-  "last_run": "2026-12-31T15:27:51+00:00",
+  "last_success": "2026-12-31T15:32:36+00:00",
+  "last_run": "2026-12-31T15:32:30+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 5.219,
+  "spy_pct": 5.139,
   "day_pct": 0.0,
-  "spy_now": 725.61,
+  "spy_now": 724.85,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1642,
+ "skipped_total": 1643,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -437,6 +437,10 @@
   },
   {
    "t": "2026-12-31T15:15:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-31T15:30:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1499,7 +1503,11 @@
   },
   {
    "t": "2026-12-31T15:15:00Z",
-   "pct": 5.232
+   "pct": 5.19
+  },
+  {
+   "t": "2026-12-31T15:30:00Z",
+   "pct": 5.144
   }
  ],
  "positions": [],
@@ -1533,16 +1541,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "CNS",
-   "headline": "Cohen & Steers, Inc. Files Form 8.3 Disclosure Regarding Prologis, Inc.",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497463-cohen-steers-capital-management-inc-form-8-3-prologis-inc-008.htm",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Routine position disclosure about another company.",
-   "why": "AI: Routine position disclosure about another company."
-  },
   {
    "t": "2026-12-31T14:35:49+00:00",
    "symbol": "BCE",
@@ -2332,6 +2330,16 @@
    "confidence": 5,
    "ai_view": "Placement by Total Metals; TT is Trane, mismatched ticker.",
    "why": "AI: Placement by Total Metals; TT is Trane, mismatched ticker."
+  },
+  {
+   "t": "2026-12-31T15:32:34+00:00",
+   "symbol": "UBS",
+   "headline": "UBS Asset Management Files Regulatory Disclosure Regarding DCC Energy Stake",
+   "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9951380",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine Form 8.3 disclosure of UBS Asset Management's holding in DCC. It is not a material event for UBS and should not lift its share price.",
+   "why": "AI: Routine Form 8.3 disclosure of UBS Asset Management's holding in DCC. It is not a material event for UBS and should not lift its share price."
   }
  ],
  "trust": {
@@ -2349,7 +2357,7 @@
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
   "2026-12-30": 0.3509,
-  "2026-12-31": 0.2058
+  "2026-12-31": 0.2128
  },
  "events": [
   {

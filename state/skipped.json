@@ -1,16 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "GCO",
-  "headline": "Genesco Inc. to Present at 2027 ICR Conference",
-  "url": "https://ayondo.com/en/bwr/US3715321028/genesco/genesco-inc-to-present-at-2027-icr-conference-on-january-11-2027-20261227820200r1",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Routine conference participation.",
-  "why": "AI: Routine conference participation."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "XIFR",
   "headline": "XPLR Infrastructure CFO Jessica Geoffroy Resigns; Brian Chung Named Successor",
   "url": "https://www.marketscreener.com/news/xplr-infrastructure-cfo-jessica-geoffroy-resigns-brian-chung-named-successor-ce7959dbd188f424",
@@ -3998,5 +3988,15 @@
   "confidence": 5,
   "ai_view": "Placement by Total Metals; TT is Trane, mismatched ticker.",
   "why": "AI: Placement by Total Metals; TT is Trane, mismatched ticker."
+ },
+ {
+  "t": "2026-12-31T15:32:34+00:00",
+  "symbol": "UBS",
+  "headline": "UBS Asset Management Files Regulatory Disclosure Regarding DCC Energy Stake",
+  "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9951380",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine Form 8.3 disclosure of UBS Asset Management's holding in DCC. It is not a material event for UBS and should not lift its share price.",
+  "why": "AI: Routine Form 8.3 disclosure of UBS Asset Management's holding in DCC. It is not a material event for UBS and should not lift its share price."
  }
 ]
