@@ -1,35 +1,5 @@
 [
  {
-  "t": "2026-12-28T16:02:42+00:00",
-  "symbol": "CRWD",
-  "headline": "CrowdStrike Named a Frost Radar\u2122 Visionary Leader in Exposure Discovery, Assessment, and Prioritization",
-  "url": "https://www.morningstar.com/news/business-wire",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "The story is an industry-report recognition (Frost Radar Visionary Leader), which is promotional and not a material financial event. It is unlikely to lift the price beyond the S&P 500.",
-  "why": "AI: The story is an industry-report recognition (Frost Radar Visionary Leader), which is promotional and not a material financial event. It is unlikely to lift the price beyond the S&P 500."
- },
- {
-  "t": "2026-12-28T16:35:25+00:00",
-  "symbol": "AFRI",
-  "headline": "Forafric Global Completes Acquisition of AL NASR Industries & Systems",
-  "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612280701BIZWIRE_USPR_____20261228_BW894881",
-  "source": "fiscal.ai",
-  "confidence": 35,
-  "ai_view": "Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it.",
-  "why": "AI: Forafric completed its purchase of AL NASR Industries as a defense platform in Morocco. Completing an already-announced deal is not new information, and the stock is down today with no clear catalyst to lift it."
- },
- {
-  "t": "2026-12-28T17:03:26+00:00",
-  "symbol": "SRG",
-  "headline": "Snam S.p.A. Agrees to Sell Bioenerys Agri to F2i and Femo Gas Consortium",
-  "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
-  "source": "fiscal.ai",
-  "confidence": 30,
-  "ai_view": "Snam is selling Bioenerys Agri for \u20ac429M, a small portfolio deal unlikely to drive a rally. The stock is already down 5.4% today.",
-  "why": "AI: Snam is selling Bioenerys Agri for \u20ac429M, a small portfolio deal unlikely to drive a rally. The stock is already down 5.4% today."
- },
- {
   "t": "2026-12-28T17:03:26+00:00",
   "symbol": "BC",
   "headline": "Banca Akros Maintains 'Accumulate' Rating and \u20ac100 Target Price for Brunello Cucinelli",
@@ -3998,5 +3968,35 @@
   "confidence": 5,
   "ai_view": "A minor operational technology rollout like this is immaterial to the share price.",
   "why": "AI: A minor operational technology rollout like this is immaterial to the share price."
+ },
+ {
+  "t": "2026-12-31T17:33:59+00:00",
+  "symbol": "RZLV",
+  "headline": "Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook",
+  "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+  "source": "fiscal.ai",
+  "confidence": 35,
+  "ai_view": "Preliminary results claim revenue growth and ~$500M exit ARR, but the figure looks like a reiteration of prior targets, the details are vague, and the stock is down 4% on a late New Year's Eve release. Too uncertain for a sub-$2 stock.",
+  "why": "AI: Preliminary results claim revenue growth and ~$500M exit ARR, but the figure looks like a reiteration of prior targets, the details are vague, and the stock is down 4% on a late New Year's Eve release. Too uncertain for a sub-$2 stock."
+ },
+ {
+  "t": "2026-12-31T17:33:59+00:00",
+  "symbol": "PAY",
+  "headline": "PayPoint plc Receives Notification of Major Holding",
+  "url": "https://www.globenewswire.com/news-release/2026/12/30/3428453/0/en/holding-s-in-shares.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine regulatory holding notice; ticker mapping to US-listed PAY (Paymentus) is also mismatched with PayPoint plc. No price catalyst.",
+  "why": "AI: Routine regulatory holding notice; ticker mapping to US-listed PAY (Paymentus) is also mismatched with PayPoint plc. No price catalyst."
+ },
+ {
+  "t": "2026-12-31T17:33:59+00:00",
+  "symbol": "PAG",
+  "headline": "Paragon Banking Group PLC Announces Total Voting Rights",
+  "url": "https://www.investegate.co.uk/announcement/rns/paragon-banking-group--pag/total-voting-rights/9951328",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst.",
+  "why": "AI: Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst."
  }
 ]

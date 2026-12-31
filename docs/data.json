@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T17:29:23+00:00",
+ "generated": "2026-12-31T17:34:04+00:00",
  "practice": true,
  "status": {
   "code": "running",
   "label": "Running normally",
-  "last_success": "2026-12-31T17:29:22+00:00",
-  "last_run": "2026-12-31T17:29:18+00:00",
+  "last_success": "2026-12-31T17:34:04+00:00",
+  "last_run": "2026-12-31T17:33:55+00:00",
   "last_error": ""
  },
  "limits": {
@@ -31,13 +31,13 @@
   "start_equity": 100000.0,
   "start_date": "2026-12-16",
   "total_pct": 0.052,
-  "spy_pct": 4.537,
+  "spy_pct": 4.481,
   "day_pct": 0.0,
-  "spy_now": 720.7,
+  "spy_now": 720.28,
   "spy_start": 689.42
  },
  "contact": "anchorline.pilot1998@gmail.com",
- "skipped_total": 1661,
+ "skipped_total": 1664,
  "history": [
   {
    "t": "2026-12-24T14:30:00+00:00",
@@ -469,6 +469,10 @@
   },
   {
    "t": "2026-12-31T17:15:00+00:00",
+   "pct": 0.052
+  },
+  {
+   "t": "2026-12-31T17:30:00+00:00",
    "pct": 0.052
   }
  ],
@@ -1563,7 +1567,11 @@
   },
   {
    "t": "2026-12-31T17:15:00Z",
-   "pct": 4.544
+   "pct": 4.557
+  },
+  {
+   "t": "2026-12-31T17:30:00Z",
+   "pct": 4.481
   }
  ],
  "positions": [],
@@ -1597,36 +1605,6 @@
   }
  ],
  "skipped": [
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "QNME",
-   "headline": "Quanome Technologies Announces Data Center Expansion to Support AI Compute Pipeline",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428173/0/en/quanome-advances-plans-for-scalable-multi-site-data-center-access-in-florida-and-massachusetts-to-support-over-300-million-in-contracted-and-proposed-ai-computing-demand.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Only potential contracts; vague.",
-   "why": "AI: Only potential contracts; vague."
-  },
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "LYNX",
-   "headline": "Lynx Resources Reports High-Grade Lead-Silver Channel Sample Results at Turner's Ridge Property",
-   "url": "https://www.newsfilecorp.com/news/mining-metals",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Early channel samples; limited significance.",
-   "why": "AI: Early channel samples; limited significance."
-  },
-  {
-   "t": "2026-12-31T14:35:49+00:00",
-   "symbol": "SRXH",
-   "headline": "SRX Global Announces Plan to Separate EMJX Platform",
-   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428223/0/en/srx-global-announces-intent-to-pursue-distribution-of-emjx-shares-to-srx-stockholders.html",
-   "source": "fiscal.ai",
-   "confidence": 20,
-   "ai_view": "Spin-off intention for a sub-$1 stock with no terms or timing; impact unclear.",
-   "why": "AI: Spin-off intention for a sub-$1 stock with no terms or timing; impact unclear."
-  },
   {
    "t": "2026-12-31T14:35:49+00:00",
    "symbol": "NVNO",
@@ -2396,6 +2374,36 @@
    "confidence": 5,
    "ai_view": "A minor operational technology rollout like this is immaterial to the share price.",
    "why": "AI: A minor operational technology rollout like this is immaterial to the share price."
+  },
+  {
+   "t": "2026-12-31T17:33:59+00:00",
+   "symbol": "RZLV",
+   "headline": "Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+   "source": "fiscal.ai",
+   "confidence": 35,
+   "ai_view": "Preliminary results claim revenue growth and ~$500M exit ARR, but the figure looks like a reiteration of prior targets, the details are vague, and the stock is down 4% on a late New Year's Eve release. Too uncertain for a sub-$2 stock.",
+   "why": "AI: Preliminary results claim revenue growth and ~$500M exit ARR, but the figure looks like a reiteration of prior targets, the details are vague, and the stock is down 4% on a late New Year's Eve release. Too uncertain for a sub-$2 stock."
+  },
+  {
+   "t": "2026-12-31T17:33:59+00:00",
+   "symbol": "PAY",
+   "headline": "PayPoint plc Receives Notification of Major Holding",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428453/0/en/holding-s-in-shares.html",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine regulatory holding notice; ticker mapping to US-listed PAY (Paymentus) is also mismatched with PayPoint plc. No price catalyst.",
+   "why": "AI: Routine regulatory holding notice; ticker mapping to US-listed PAY (Paymentus) is also mismatched with PayPoint plc. No price catalyst."
+  },
+  {
+   "t": "2026-12-31T17:33:59+00:00",
+   "symbol": "PAG",
+   "headline": "Paragon Banking Group PLC Announces Total Voting Rights",
+   "url": "https://www.investegate.co.uk/announcement/rns/paragon-banking-group--pag/total-voting-rights/9951328",
+   "source": "fiscal.ai",
+   "confidence": 10,
+   "ai_view": "Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst.",
+   "why": "AI: Routine voting rights disclosure for Paragon Banking; PAG ticker appears mismatched (Penske Automotive). No catalyst."
   }
  ],
  "trust": {
@@ -2413,7 +2421,7 @@
   "2026-12-28": 0.3483,
   "2026-12-29": 0.3339,
   "2026-12-30": 0.3509,
-  "2026-12-31": 0.2676
+  "2026-12-31": 0.2806
  },
  "events": [
   {
