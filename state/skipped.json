@@ -1,56 +1,6 @@
 [
  {
   "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "XIFR",
-  "headline": "XPLR Infrastructure CFO Jessica Geoffroy Resigns; Brian Chung Named Successor",
-  "url": "https://www.marketscreener.com/news/xplr-infrastructure-cfo-jessica-geoffroy-resigns-brian-chung-named-successor-ce7959dbd188f424",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "CFO change is not a positive catalyst.",
-  "why": "AI: CFO change is not a positive catalyst."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "CLYM",
-  "headline": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference",
-  "url": "https://www.globenewswire.com/news-release/2026/12/28/3427663/0/en/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference.html",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Routine conference participation.",
-  "why": "AI: Routine conference participation."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "IRWD",
-  "headline": "Ironwood Pharmaceuticals Appoints Ted Myles as COO and CFO",
-  "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Executive appointment is not a price catalyst.",
-  "why": "AI: Executive appointment is not a price catalyst."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "CCL",
-  "headline": "Carnival Corporation Shares Decline Following U.S. Airstrikes in Cuba",
-  "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Bad news: shares fell after US airstrikes in Cuba.",
-  "why": "AI: Bad news: shares fell after US airstrikes in Cuba."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
-  "symbol": "NCLH",
-  "headline": "Norwegian Cruise Line Holdings Shares Decline Following U.S. Airstrikes in Cuba",
-  "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727",
-  "source": "fiscal.ai",
-  "confidence": 10,
-  "ai_view": "Bad news from Cuba airstrikes.",
-  "why": "AI: Bad news from Cuba airstrikes."
- },
- {
-  "t": "2026-12-28T14:37:30+00:00",
   "symbol": "RCL",
   "headline": "Cruise and Airline Stocks Decline Following U.S. Military Strike Against Cuba",
   "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727",
@@ -3998,5 +3948,55 @@
   "confidence": 10,
   "ai_view": "Routine Form 8.3 disclosure of UBS Asset Management's holding in DCC. It is not a material event for UBS and should not lift its share price.",
   "why": "AI: Routine Form 8.3 disclosure of UBS Asset Management's holding in DCC. It is not a material event for UBS and should not lift its share price."
+ },
+ {
+  "t": "2026-12-31T16:05:20+00:00",
+  "symbol": "BAM",
+  "headline": "Brookfield Asset Management Participates in CDK Global Recapitalization",
+  "url": "https://www.businesswire.com/newsroom",
+  "source": "fiscal.ai",
+  "confidence": 15,
+  "ai_view": "Brookfield acted as equity sponsor in CDK's recapitalization. This is a routine deal and is not material to BAM's earnings.",
+  "why": "AI: Brookfield acted as equity sponsor in CDK's recapitalization. This is a routine deal and is not material to BAM's earnings."
+ },
+ {
+  "t": "2026-12-31T16:05:20+00:00",
+  "symbol": "BLK",
+  "headline": "BlackRock, Inc. Files Major Holdings Notification for LEG Immobilien SE",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036857600",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Routine voting-rights disclosure about a stake in LEG Immobilien. It has no material impact on BlackRock's own stock.",
+  "why": "AI: Routine voting-rights disclosure about a stake in LEG Immobilien. It has no material impact on BlackRock's own stock."
+ },
+ {
+  "t": "2026-12-31T16:05:20+00:00",
+  "symbol": "SPGI",
+  "headline": "S&P Global Energy Publishes 2026 Energy Storage Inverter (PCS) Report",
+  "url": "https://www.prnewswire.com/news-releases/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage-302976910.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "Publishing a routine industry research report is not a price-moving company event.",
+  "why": "AI: Publishing a routine industry research report is not a price-moving company event."
+ },
+ {
+  "t": "2026-12-31T16:05:20+00:00",
+  "symbol": "IQMX",
+  "headline": "IQM Quantum Computers Plc Transfers Own Shares Following Warrant Exercise",
+  "url": "https://www.globenewswire.com/news-release/2026/12/31/3428834/0/en/transfer-of-iqm-quantum-computers-plc-s-own-shares-during-week-53-2026.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "A small transfer of shares for a warrant exercise (about $1.7M) is routine and slightly dilutive, not a positive catalyst.",
+  "why": "AI: A small transfer of shares for a warrant exercise (about $1.7M) is routine and slightly dilutive, not a positive catalyst."
+ },
+ {
+  "t": "2026-12-31T16:05:20+00:00",
+  "symbol": "JPM",
+  "headline": "J.P. Morgan Asset Management Announces Final December 2026 Distributions for JPMorgan ETFs",
+  "url": "https://www.globenewswire.com/news-release/2026/12/31/3428888/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-pour-les-fnb-jpmorgan.html",
+  "source": "fiscal.ai",
+  "confidence": 10,
+  "ai_view": "These are routine ETF distribution announcements, which are fund-related and not a company-level catalyst for JPM.",
+  "why": "AI: These are routine ETF distribution announcements, which are fund-related and not a company-level catalyst for JPM."
  }
 ]
